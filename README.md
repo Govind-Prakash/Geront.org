@@ -4,30 +4,47 @@
 
 # Geront.org
 
-Source for [geront.org](https://geront.org) — the home of the Geront project on healthy aging and gerontology research.
+Source for [geront.org](https://geront.org) — the aging research intelligence layer.
 
-## About
-
-Geront.org is the public face of the Geront initiative. It brings together research notes, project updates, and resources on aging science, and serves as the gateway to the wider Geront ecosystem of tools and applications.
-
-## Contents
-
-- `index.html` — site entry point
-- `images/` — banners, logos, and site assets
-
-## Tech Stack
-
-Static site built with HTML, CSS, and JavaScript. No build step required — files can be served directly.
-
-## Related Projects
-
-- [gerontapp](https://github.com/Govind-Prakash/gerontapp) — cross-platform iOS/Android app for the Geront ecosystem
-- [govind.geront.org](https://github.com/Govind-Prakash/govind.geront.org) — personal site under the geront.org domain
-- [LeukAI](https://github.com/Govind-Prakash/LeukAI) — AI-driven AML prediction project
+A map of every researcher, lab, institute, paper, grant, trial, and conference in the aging field, with an LLM that answers questions by citing the field's own literature.
 
 ## Status
 
-Early development — site scaffolding in progress.
+**Phase 0 — Clean slate.** Next.js scaffold is live; section stubs are in place; data pipelines come online in Phase 1.
+
+See `../PLAN.md` for the full roadmap.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router) + TypeScript + Tailwind v4
+- **Hosting:** Vercel
+- **Database:** Supabase (Postgres + pgvector) — Phase 1+
+- **Auth:** ORCID OAuth via Auth.js — Phase 2+
+- **LLM:** Anthropic Claude API with prompt caching — Phase 4+
+- **Pipelines:** Python scripts on scheduled GitHub Actions
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Opens at [http://localhost:3000](http://localhost:3000).
+
+Other commands:
+
+```bash
+npm run build   # production build
+npm run start   # run production build locally
+npm run lint    # ESLint
+```
+
+## Related Projects
+
+- [gerontapp](https://github.com/Govind-Prakash/gerontapp) — currently shelved, see `PLAN.md` §10
+- [govind.geront.org](https://github.com/Govind-Prakash/govind.geront.org) — personal site under the geront.org domain
+- [LeukAI](https://github.com/Govind-Prakash/LeukAI) — AI-driven AML prediction project
 
 ## License
 
