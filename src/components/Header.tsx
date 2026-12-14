@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const PRIMARY = [
   { href: "/researchers", label: "Researchers" },
@@ -29,8 +31,15 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/80 backdrop-blur dark:border-zinc-800 dark:bg-black/80">
       <div className="mx-auto max-w-7xl px-6 py-3 flex items-center justify-between gap-6">
-        <Link href="/" className="font-semibold tracking-tight text-lg">
-          Geront
+        <Link href="/" aria-label="Geront home" className="flex items-center">
+          <Image
+            src="/geront-images/geront.org.png"
+            alt="Geront"
+            width={876}
+            height={200}
+            priority
+            className="h-7 w-auto dark:invert"
+          />
         </Link>
 
         <nav className="hidden md:flex items-center gap-6 text-sm text-zinc-600 dark:text-zinc-400">
@@ -75,13 +84,19 @@ export function Header() {
           </div>
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
+          <div className="hidden md:block">
+            <ThemeToggle />
+          </div>
           <Link
             href="/ask"
             className="hidden md:inline-flex items-center rounded-md bg-zinc-900 px-3 py-1.5 text-sm font-medium text-white hover:bg-zinc-700 dark:bg-zinc-100 dark:text-black dark:hover:bg-zinc-300"
           >
             Ask Geront
           </Link>
+          <div className="md:hidden">
+            <ThemeToggle />
+          </div>
           <button
             type="button"
             aria-label="Toggle menu"

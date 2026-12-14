@@ -1,35 +1,78 @@
 import Link from "next/link";
+import {
+  Users,
+  Microscope,
+  Building2,
+  Factory,
+  CalendarDays,
+  Video,
+  Briefcase,
+  FlaskConical,
+  Clock,
+  Database,
+  Coins,
+  Tag,
+  Mail,
+  Sparkles,
+  type LucideIcon,
+} from "lucide-react";
 import { WorldMap } from "@/components/WorldMap";
 import { INSTITUTES } from "@/data/institutes";
 import { UPCOMING_CONFERENCES } from "@/data/conferences";
 
-const SECTIONS = [
-  { href: "/researchers", title: "Researchers", desc: "Every aging researcher, auto-populated from OpenAlex. Faceted by topic, model organism, methods, and institute." },
-  { href: "/institutes", title: "Institutes", desc: "Buck, Max Planck Aging, Leibniz FLI, ERIBA, Nathan Shock Centers — every dedicated aging research center." },
-  { href: "/companies", title: "Companies", desc: "Altos, Calico, NewLimit, Loyal, Retro, BioAge — the longevity biotech landscape." },
-  { href: "/conferences", title: "Conferences & Deadlines", desc: "ARDD, GSA, Cold Spring Harbor Aging, Gordon Research Conference — with abstract and travel-grant deadlines." },
-  { href: "/seminars", title: "Seminars", desc: "Weekly aging-field Zoom talks, aggregated. iCal subscribe." },
-  { href: "/trials", title: "Clinical Trials", desc: "Gerotherapeutic trials from ClinicalTrials.gov — rapamycin, metformin, senolytics, GLP-1s and more." },
-  { href: "/clocks", title: "Aging Clocks", desc: "Horvath, Hannum, GrimAge, PhenoAge, DunedinPACE — every published aging clock with benchmarks." },
-  { href: "/funding", title: "Funding", desc: "NIH RePORTER and EU CORDIS — where the aging money flows, visualized." },
-  { href: "/data", title: "Datasets", desc: "GTEx, UK Biobank, Tabula Muris Senis, Dog Aging Project — the field's public data." },
-  { href: "/jobs", title: "Jobs", desc: "Academic postdoc and industry positions in aging research, auto-aggregated." },
-  { href: "/topics", title: "Topics", desc: "Senolytics, epigenetic clocks, autophagy, mitochondria, telomeres — one page per topic." },
-  { href: "/digest", title: "Weekly Digest", desc: "LLM-summarized new aging papers, every week." },
+type Category = "people" | "events" | "data" | "discover";
+
+const CATEGORY_STYLE: Record<Category, string> = {
+  people: "border-l-emerald-500 dark:border-l-emerald-400",
+  events: "border-l-amber-500 dark:border-l-amber-400",
+  data: "border-l-indigo-500 dark:border-l-indigo-400",
+  discover: "border-l-rose-500 dark:border-l-rose-400",
+};
+
+const CATEGORY_ICON_STYLE: Record<Category, string> = {
+  people: "text-emerald-600 dark:text-emerald-400",
+  events: "text-amber-600 dark:text-amber-400",
+  data: "text-indigo-600 dark:text-indigo-400",
+  discover: "text-rose-600 dark:text-rose-400",
+};
+
+const SECTIONS: {
+  href: string;
+  title: string;
+  desc: string;
+  category: Category;
+  Icon: LucideIcon;
+}[] = [
+  { href: "/researchers", title: "Researchers", desc: "Every aging researcher, auto-populated from OpenAlex. Faceted by topic, model organism, methods, and institute.", category: "people", Icon: Users },
+  { href: "/labs", title: "Labs", desc: "Research groups clustered from PI and co-author networks.", category: "people", Icon: Microscope },
+  { href: "/institutes", title: "Institutes", desc: "Buck, Max Planck Aging, Leibniz FLI, ERIBA, Nathan Shock Centers — every dedicated aging research center.", category: "people", Icon: Building2 },
+  { href: "/companies", title: "Companies", desc: "Altos, Calico, NewLimit, Loyal, Retro, BioAge — the longevity biotech landscape.", category: "people", Icon: Factory },
+  { href: "/conferences", title: "Conferences & Deadlines", desc: "ARDD, GSA, Cold Spring Harbor Aging, Gordon Research Conference — with abstract and travel-grant deadlines.", category: "events", Icon: CalendarDays },
+  { href: "/seminars", title: "Seminars", desc: "Weekly aging-field Zoom talks, aggregated. iCal subscribe.", category: "events", Icon: Video },
+  { href: "/jobs", title: "Jobs", desc: "Academic postdoc and industry positions in aging research.", category: "events", Icon: Briefcase },
+  { href: "/trials", title: "Clinical Trials", desc: "Gerotherapeutic trials from ClinicalTrials.gov — rapamycin, metformin, senolytics, GLP-1s and more.", category: "data", Icon: FlaskConical },
+  { href: "/clocks", title: "Aging Clocks", desc: "Horvath, Hannum, GrimAge, PhenoAge, DunedinPACE — every published aging clock with benchmarks.", category: "data", Icon: Clock },
+  { href: "/data", title: "Datasets", desc: "GTEx, UK Biobank, Tabula Muris Senis, Dog Aging Project — the field's public data.", category: "data", Icon: Database },
+  { href: "/funding", title: "Funding", desc: "NIH RePORTER and EU CORDIS — where the aging money flows, visualized.", category: "data", Icon: Coins },
+  { href: "/topics", title: "Topics", desc: "Senolytics, epigenetic clocks, autophagy, mitochondria, telomeres — one page per topic.", category: "discover", Icon: Tag },
+  { href: "/digest", title: "Weekly Digest", desc: "LLM-summarized new aging papers, every week.", category: "discover", Icon: Mail },
+  { href: "/ask", title: "Ask Geront", desc: "RAG over the aging literature. Ask anything, get cited answers.", category: "discover", Icon: Sparkles },
 ];
+
+const AMBER_PULSE =
+  "relative inline-block h-2 w-2 rounded-full bg-amber-500 before:absolute before:inset-0 before:rounded-full before:bg-amber-500/40 before:animate-ping";
 
 export default function Home() {
   return (
     <div>
-      <section className="mx-auto max-w-6xl px-6 pt-14 pb-10">
+      <section className="mx-auto max-w-6xl px-6 pt-16 pb-10">
         <div className="text-center">
-          <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-tight">
-            The aging research intelligence layer.
+          <h1 className="font-display text-5xl sm:text-6xl leading-[1.05] tracking-tight">
+            The map of aging research.
           </h1>
-          <p className="mt-5 max-w-2xl mx-auto text-lg text-zinc-600 dark:text-zinc-400">
-            A map of every researcher, lab, institute, paper, grant, trial, and
-            conference in the aging field — with an LLM that answers questions
-            by citing the field&apos;s own literature.
+          <p className="mt-5 max-w-xl mx-auto text-base sm:text-lg text-zinc-600 dark:text-zinc-400">
+            Every researcher, lab, institute, clock, and trial — with an LLM
+            that answers questions by citing the field&apos;s own literature.
           </p>
           <div className="mt-7 flex items-center justify-center gap-3">
             <Link
@@ -47,37 +90,40 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="mt-10">
+        <div className="mt-12">
           <WorldMap />
         </div>
 
-        <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
-          <Stat value={INSTITUTES.length.toString() + "+"} label="Institutes mapped" />
-          <Stat value={UPCOMING_CONFERENCES.length.toString()} label="Conferences this year" />
-          <Stat value="10K+" label="Researchers (Phase 1)" soon />
-          <Stat value="50K+" label="Papers indexed (Phase 4)" soon />
+        <div className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-6 divide-x divide-zinc-200 dark:divide-zinc-800">
+          <Stat value={INSTITUTES.length.toString()} label="Institutes mapped" />
+          <Stat value={UPCOMING_CONFERENCES.length.toString()} label="Upcoming conferences" />
+          <Stat label="Researchers" status="Building" />
+          <Stat label="Paper corpus" status="Building" />
         </div>
       </section>
 
       <section className="mx-auto max-w-6xl px-6 pb-24">
-        <h2 className="text-sm font-medium uppercase tracking-wider text-zinc-500 mb-5">
+        <h2 className="text-xs font-medium uppercase tracking-wider text-zinc-500 mb-5">
           Explore the graph
         </h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {SECTIONS.map((s) => (
+          {SECTIONS.map(({ href, title, desc, category, Icon }) => (
             <Link
-              key={s.href}
-              href={s.href}
-              className="group rounded-xl border border-zinc-200 dark:border-zinc-800 p-5 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors"
+              key={href}
+              href={href}
+              className={`group rounded-xl border border-zinc-200 dark:border-zinc-800 border-l-4 ${CATEGORY_STYLE[category]} p-5 bg-white dark:bg-zinc-950 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors`}
             >
               <div className="flex items-center justify-between">
-                <h3 className="text-base font-semibold">{s.title}</h3>
-                <span className="text-zinc-400 group-hover:text-zinc-900 dark:group-hover:text-zinc-100">
+                <div className="flex items-center gap-2">
+                  <Icon className={`h-4 w-4 ${CATEGORY_ICON_STYLE[category]}`} />
+                  <h3 className="text-base font-semibold">{title}</h3>
+                </div>
+                <span className="text-zinc-400 transition-transform group-hover:translate-x-0.5 group-hover:text-zinc-900 dark:group-hover:text-zinc-100">
                   →
                 </span>
               </div>
               <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                {s.desc}
+                {desc}
               </p>
             </Link>
           ))}
@@ -87,13 +133,31 @@ export default function Home() {
   );
 }
 
-function Stat({ value, label, soon }: { value: string; label: string; soon?: boolean }) {
+function Stat({
+  value,
+  label,
+  status,
+}: {
+  value?: string;
+  label: string;
+  status?: string;
+}) {
   return (
-    <div className="rounded-lg border border-zinc-200 dark:border-zinc-800 p-4">
-      <div className="text-2xl font-semibold">{value}</div>
-      <div className="mt-1 text-xs text-zinc-500">
+    <div className="px-4 first:pl-0 last:pr-0">
+      {value ? (
+        <div className="font-display text-4xl sm:text-5xl leading-none">
+          {value}
+        </div>
+      ) : (
+        <div className="flex items-center gap-2 h-10 sm:h-12">
+          <span className={AMBER_PULSE} />
+          <span className="text-sm font-medium text-zinc-700 dark:text-zinc-300">
+            {status}
+          </span>
+        </div>
+      )}
+      <div className="mt-2 text-xs uppercase tracking-wider text-zinc-500">
         {label}
-        {soon && <span className="ml-1 text-zinc-400">(soon)</span>}
       </div>
     </div>
   );
