@@ -14,7 +14,7 @@ export default function Page() {
   const countries = Object.keys(byCountry).sort();
 
   return (
-    <div className="mx-auto max-w-5xl px-6 py-12">
+    <div className="mx-auto max-w-6xl px-6 py-12">
       <SectionHeader
         eyebrow="People"
         title="Institutes & Universities"

@@ -15,7 +15,7 @@ export default function Page() {
   );
 
   return (
-    <div className="mx-auto max-w-5xl px-6 py-12">
+    <div className="mx-auto max-w-6xl px-6 py-12">
       <SectionHeader
         eyebrow="Events"
         title="Conferences & Deadlines"
