@@ -78,6 +78,43 @@ export function findInstituteForResearcher(
   return best;
 }
 
+export function findInstituteForLab(
+  lab: Lab,
+  institutes: Institute[]
+): Institute | null {
+  let best: Institute | null = null;
+  let bestScore = 0;
+  for (const inst of institutes) {
+    const score = tokenOverlap(lab.institute, inst.name);
+    if (score > bestScore && score >= AFFILIATION_MATCH_THRESHOLD) {
+      best = inst;
+      bestScore = score;
+    }
+  }
+  return best;
+}
+
+export function findResearcherByName(
+  name: string,
+  researchers: Researcher[]
+): Researcher | null {
+  // "James Kirkland" → first exact-case-insensitive match, then token-overlap
+  const n = name.trim().toLowerCase();
+  const exact = researchers.find((r) => r.name.toLowerCase() === n);
+  if (exact) return exact;
+  // fallback: token overlap >= 0.75
+  let best: Researcher | null = null;
+  let bestScore = 0;
+  for (const r of researchers) {
+    const score = tokenOverlap(name, r.name);
+    if (score > bestScore && score >= 0.75) {
+      best = r;
+      bestScore = score;
+    }
+  }
+  return best;
+}
+
 // ---------- Topic → Entities ----------
 
 // Lightweight synonym expansion so "senolytics" also matches "senescence"

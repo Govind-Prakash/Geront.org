@@ -1,9 +1,21 @@
+import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
 import { LABS } from "@/data/labs";
+import { INSTITUTES } from "@/data/institutes";
+import { RESEARCHERS } from "@/data/researchers";
+import { findInstituteForLab, findResearcherByName } from "@/lib/matching";
 
 export const metadata = { title: "Labs" };
 
 export default function Page() {
+  const rows = LABS.map((l) => {
+    const institute = findInstituteForLab(l, INSTITUTES);
+    // PI may be "Steve Horvath" or "Vera Gorbunova / Andrei Seluanov" — try first segment
+    const primaryPi = l.pi.split("/")[0].trim();
+    const researcher = findResearcherByName(primaryPi, RESEARCHERS);
+    return { lab: l, institute, researcher };
+  });
+
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
       <SectionHeader
@@ -24,14 +36,35 @@ export default function Page() {
             </tr>
           </thead>
           <tbody className="divide-y divide-zinc-200 dark:divide-zinc-800">
-            {LABS.map((l) => (
+            {rows.map(({ lab: l, institute, researcher }) => (
               <tr key={l.slug} className="hover:bg-zinc-50 dark:hover:bg-zinc-900/60">
                 <td className="py-4 pr-4 align-top">
                   <div className="font-medium">{l.name}</div>
-                  <div className="text-xs text-zinc-500 mt-0.5">PI · {l.pi}</div>
+                  <div className="text-xs text-zinc-500 mt-0.5">
+                    PI ·{" "}
+                    {researcher ? (
+                      <Link
+                        href={`/researchers/${researcher.slug}`}
+                        className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
+                      >
+                        {l.pi}
+                      </Link>
+                    ) : (
+                      l.pi
+                    )}
+                  </div>
                 </td>
                 <td className="py-4 pr-4 align-top text-zinc-600 dark:text-zinc-400 hidden md:table-cell">
-                  {l.institute}
+                  {institute ? (
+                    <Link
+                      href={`/institutes/${institute.slug}`}
+                      className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
+                    >
+                      {l.institute}
+                    </Link>
+                  ) : (
+                    l.institute
+                  )}
                   <div className="text-xs text-zinc-500 mt-0.5">{l.country}</div>
                 </td>
                 <td className="py-4 pr-4 align-top hidden lg:table-cell">

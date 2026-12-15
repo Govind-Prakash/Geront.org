@@ -36,7 +36,7 @@ async function fetchWorks(authorId) {
   url.searchParams.set("filter", `author.id:${authorId}`);
   url.searchParams.set("sort", "cited_by_count:desc");
   url.searchParams.set("per_page", String(PER_PAGE));
-  url.searchParams.set("select", "id,title,publication_year,doi,cited_by_count,primary_location,host_venue");
+  url.searchParams.set("select", "id,title,publication_year,doi,cited_by_count,primary_location");
   url.searchParams.set("mailto", MAILTO);
 
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
@@ -51,7 +51,7 @@ async function fetchWorks(authorId) {
         year: w.publication_year ?? null,
         doi: w.doi?.replace("https://doi.org/", "") || null,
         citedBy: w.cited_by_count ?? 0,
-        venue: w.primary_location?.source?.display_name || w.host_venue?.display_name || null,
+        venue: w.primary_location?.source?.display_name || null,
       }));
     }
     if (res.status === 429 && attempt < MAX_RETRIES) {

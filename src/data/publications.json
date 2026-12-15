@@ -1,0 +1,3374 @@
+{
+  "lindsay-wu": {
+    "works": [
+      {
+        "openAlexId": "W2042438674",
+        "title": "The Ratio of Macronutrients, Not Caloric Intake, Dictates Cardiometabolic Health, Aging, and Longevity in Ad Libitum-Fed Mice",
+        "year": 2014,
+        "doi": "10.1016/j.cmet.2014.02.009",
+        "citedBy": 987,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2791288341",
+        "title": "Impairment of an Endothelial NAD+-H2S Signaling Network Is a Reversible Cause of Vascular Aging",
+        "year": 2018,
+        "doi": "10.1016/j.cell.2018.02.008",
+        "citedBy": 494,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W3005675840",
+        "title": "NAD+ Repletion Rescues Female Fertility during Reproductive Aging",
+        "year": 2020,
+        "doi": "10.1016/j.celrep.2020.01.058",
+        "citedBy": 358,
+        "venue": "Cell Reports"
+      },
+      {
+        "openAlexId": "W2003585722",
+        "title": "IRS1-Independent Defects Define Major Nodes of Insulin Resistance",
+        "year": 2008,
+        "doi": "10.1016/j.cmet.2008.04.005",
+        "citedBy": 351,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2110720693",
+        "title": "SIRT2 induces the checkpoint kinase BubR1 to increase lifespan",
+        "year": 2014,
+        "doi": "10.15252/embj.201386907",
+        "citedBy": 271,
+        "venue": "The EMBO Journal"
+      },
+      {
+        "openAlexId": "W1963802628",
+        "title": "Pigment Epithelium-Derived Factor Contributes to Insulin Resistance in Obesity",
+        "year": 2009,
+        "doi": "10.1016/j.cmet.2009.06.001",
+        "citedBy": 196,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W1995378042",
+        "title": "Hepatic fat loss in advanced nonalcoholic steatohepatitis: Are alterations in serum adiponectin the cause?",
+        "year": 2012,
+        "doi": "10.1002/hep.26072",
+        "citedBy": 183,
+        "venue": "Hepatology"
+      },
+      {
+        "openAlexId": "W2129464752",
+        "title": "Intrinsic Depot-Specific Differences in the Secretome of Adipose Tissue, Preadipocytes, and Adipose Tissue–Derived Microvascular Endothelial Cells",
+        "year": 2010,
+        "doi": "10.2337/db10-0483",
+        "citedBy": 148,
+        "venue": "Diabetes"
+      },
+      {
+        "openAlexId": "W1965437905",
+        "title": "Identification of fatty acid binding protein 4 as an adipokine that regulates insulin secretion during obesity",
+        "year": 2014,
+        "doi": "10.1016/j.molmet.2014.02.005",
+        "citedBy": 137,
+        "venue": "Molecular Metabolism"
+      },
+      {
+        "openAlexId": "W2607156441",
+        "title": "Inhibition of hepatic lipogenesis enhances liver tumorigenesis by increasing antioxidant defence and promoting cell survival",
+        "year": 2017,
+        "doi": "10.1038/ncomms14689",
+        "citedBy": 97,
+        "venue": "Nature Communications"
+      },
+      {
+        "openAlexId": "W2322348567",
+        "title": "Restoration of normal embryogenesis by mitochondrial supplementation in pig oocytes exhibiting mitochondrial DNA deficiency",
+        "year": 2016,
+        "doi": "10.1038/srep23229",
+        "citedBy": 95,
+        "venue": "Scientific Reports"
+      },
+      {
+        "openAlexId": "W2338708728",
+        "title": "Ultrastructure of the liver microcirculation influences hepatic and systemic insulin activity and provides a mechanism for age‐related insulin resistance",
+        "year": 2016,
+        "doi": "10.1111/acel.12481",
+        "citedBy": 84,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2046834353",
+        "title": "Silicon nitride as a versatile growth substrate for microspectroscopic imaging and mapping of individual cells",
+        "year": 2010,
+        "doi": "10.1039/c001499k",
+        "citedBy": 84,
+        "venue": "Molecular BioSystems"
+      },
+      {
+        "openAlexId": "W2890685630",
+        "title": "Dynamic Acetylation of Phosphoenolpyruvate Carboxykinase Toggles Enzyme Activity between Gluconeogenic and Anaplerotic Reactions",
+        "year": 2018,
+        "doi": "10.1016/j.molcel.2018.07.031",
+        "citedBy": 79,
+        "venue": "Molecular Cell"
+      },
+      {
+        "openAlexId": "W4414085717",
+        "title": "Emerging strategies, applications and challenges of targeting NAD+ in the clinic",
+        "year": 2025,
+        "doi": "10.1038/s43587-025-00947-6",
+        "citedBy": 71,
+        "venue": "Nature Aging"
+      },
+      {
+        "openAlexId": "W2780952483",
+        "title": "Quantifying the cellular NAD+ metabolome using a tandem liquid chromatography mass spectrometry approach",
+        "year": 2017,
+        "doi": "10.1007/s11306-017-1310-z",
+        "citedBy": 70,
+        "venue": "Metabolomics"
+      },
+      {
+        "openAlexId": "W2269164085",
+        "title": "Carcinogenic Chromium(VI) Compounds Formed by Intracellular Oxidation of Chromium(III) Dietary Supplements by Adipocytes",
+        "year": 2015,
+        "doi": "10.1002/anie.201509065",
+        "citedBy": 67,
+        "venue": "Angewandte Chemie International Edition"
+      },
+      {
+        "openAlexId": "W2094714976",
+        "title": "Geroncogenesis: Metabolic Changes during Aging as a Driver of Tumorigenesis",
+        "year": 2014,
+        "doi": "10.1016/j.ccr.2013.12.005",
+        "citedBy": 65,
+        "venue": "Cancer Cell"
+      },
+      {
+        "openAlexId": "W4234967234",
+        "title": "Impairment of an Endothelial NAD+-H2S Signaling Network Is a Reversible Cause of Vascular Aging",
+        "year": 2019,
+        "doi": "10.1016/j.cell.2019.01.026",
+        "citedBy": 52,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W4384641241",
+        "title": "Host–microbiome interactions in nicotinamide mononucleotide (NMN) deamidation",
+        "year": 2023,
+        "doi": "10.1002/1873-3468.14698",
+        "citedBy": 44,
+        "venue": "FEBS Letters"
+      }
+    ]
+  },
+  "andrea-maier": {
+    "works": [
+      {
+        "openAlexId": "W2988310131",
+        "title": "Cellular Senescence: Defining a Path Forward",
+        "year": 2019,
+        "doi": "10.1016/j.cell.2019.10.005",
+        "citedBy": 3663,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2940158243",
+        "title": "Sarcopenia and its association with falls and fractures in older adults: A systematic review and meta‐analysis",
+        "year": 2019,
+        "doi": "10.1002/jcsm.12411",
+        "citedBy": 1309,
+        "venue": "Journal of Cachexia Sarcopenia and Muscle"
+      },
+      {
+        "openAlexId": "W4386334003",
+        "title": "Biomarkers of aging for the identification and evaluation of longevity interventions",
+        "year": 2023,
+        "doi": "10.1016/j.cell.2023.08.003",
+        "citedBy": 821,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W1989199273",
+        "title": "Accuracy of direct segmental multi-frequency bioimpedance analysis in the assessment of total body and segmental body composition in middle-aged adult population",
+        "year": 2011,
+        "doi": "10.1016/j.clnu.2011.04.001",
+        "citedBy": 791,
+        "venue": "Clinical Nutrition"
+      },
+      {
+        "openAlexId": "W4393120004",
+        "title": "The Conceptual Definition of Sarcopenia: Delphi Consensus from the Global Leadership Initiative in Sarcopenia (GLIS)",
+        "year": 2024,
+        "doi": "10.1093/ageing/afae052",
+        "citedBy": 781,
+        "venue": "Age and Ageing"
+      },
+      {
+        "openAlexId": "W2989832452",
+        "title": "Muscle mass, strength, and physical performance predicting activities of daily living: a meta‐analysis",
+        "year": 2019,
+        "doi": "10.1002/jcsm.12502",
+        "citedBy": 774,
+        "venue": "Journal of Cachexia Sarcopenia and Muscle"
+      },
+      {
+        "openAlexId": "W3088862363",
+        "title": "Markers of inflammation and their association with muscle strength and mass: A systematic review and meta-analysis",
+        "year": 2020,
+        "doi": "10.1016/j.arr.2020.101185",
+        "citedBy": 747,
+        "venue": "Ageing Research Reviews"
+      },
+      {
+        "openAlexId": "W2126725714",
+        "title": "Handgrip strength as a predictor of functional, psychological and social health. A prospective population-based study among the oldest old",
+        "year": 2010,
+        "doi": "10.1093/ageing/afq022",
+        "citedBy": 737,
+        "venue": "Age and Ageing"
+      },
+      {
+        "openAlexId": "W4362674168",
+        "title": "Heterogeneous aging across multiple organ systems and prediction of chronic disease and mortality",
+        "year": 2023,
+        "doi": "10.1038/s41591-023-02296-6",
+        "citedBy": 712,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W3186944329",
+        "title": "Sarcopenia Is Associated with Mortality in Adults: A Systematic Review and Meta-Analysis",
+        "year": 2021,
+        "doi": "10.1159/000517099",
+        "citedBy": 537,
+        "venue": "Gerontology"
+      },
+      {
+        "openAlexId": "W4409533117",
+        "title": "From geroscience to precision geromedicine: Understanding and managing aging",
+        "year": 2025,
+        "doi": "10.1016/j.cell.2025.03.011",
+        "citedBy": 524,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2145338083",
+        "title": "Handgrip strength and mortality in the oldest old population: the Leiden 85-plus study",
+        "year": 2010,
+        "doi": "10.1503/cmaj.091278",
+        "citedBy": 470,
+        "venue": "Canadian Medical Association Journal"
+      },
+      {
+        "openAlexId": "W4391821966",
+        "title": "Validation of biomarkers of aging",
+        "year": 2024,
+        "doi": "10.1038/s41591-023-02784-9",
+        "citedBy": 418,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W3019409866",
+        "title": "Frailty, Sarcopenia, and Malnutrition Frequently (Co-)occur in Hospitalized Older Adults: A Systematic Review and Meta-analysis",
+        "year": 2020,
+        "doi": "10.1016/j.jamda.2020.03.006",
+        "citedBy": 415,
+        "venue": "Journal of the American Medical Directors Association"
+      },
+      {
+        "openAlexId": "W2087071824",
+        "title": "Signalling pathways regulating muscle mass in ageing skeletal muscle. The role of the IGF1-Akt-mTOR-FoxO pathway",
+        "year": 2013,
+        "doi": "10.1007/s10522-013-9432-9",
+        "citedBy": 387,
+        "venue": "Biogerontology"
+      },
+      {
+        "openAlexId": "W2998122871",
+        "title": "Prevalence of sarcopenia as a comorbid disease: A systematic review and meta-analysis",
+        "year": 2019,
+        "doi": "10.1016/j.exger.2019.110801",
+        "citedBy": 385,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W3130096547",
+        "title": "The association of objectively measured physical activity and sedentary behavior with skeletal muscle strength and muscle power in older adults: A systematic review and meta-analysis",
+        "year": 2021,
+        "doi": "10.1016/j.arr.2021.101266",
+        "citedBy": 366,
+        "venue": "Ageing Research Reviews"
+      },
+      {
+        "openAlexId": "W2086677650",
+        "title": "Defining sarcopenia: the impact of different diagnostic criteria on the prevalence of sarcopenia in a large middle aged cohort",
+        "year": 2012,
+        "doi": "10.1007/s11357-012-9384-z",
+        "citedBy": 336,
+        "venue": "AGE"
+      },
+      {
+        "openAlexId": "W4308426661",
+        "title": "WHO working definition of vitality capacity for healthy longevity monitoring",
+        "year": 2022,
+        "doi": "10.1016/s2666-7568(22)00200-8",
+        "citedBy": 302,
+        "venue": "The Lancet Healthy Longevity"
+      },
+      {
+        "openAlexId": "W2589725817",
+        "title": "High Prevalence of Physical Frailty Among Community-Dwelling Malnourished Older Adults–A Systematic Review and Meta-Analysis",
+        "year": 2017,
+        "doi": "10.1016/j.jamda.2016.12.074",
+        "citedBy": 296,
+        "venue": "Journal of the American Medical Directors Association"
+      }
+    ]
+  },
+  "pidder-jansen-durr": {
+    "works": [
+      {
+        "openAlexId": "W3108936441",
+        "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)",
+        "year": 2021,
+        "doi": "10.1080/15548627.2020.1797280",
+        "citedBy": 3225,
+        "venue": "Autophagy"
+      },
+      {
+        "openAlexId": "W2088566849",
+        "title": "p16 INK4A is a robust in vivo biomarker of cellular aging in human skin",
+        "year": 2006,
+        "doi": "10.1111/j.1474-9726.2006.00231.x",
+        "citedBy": 659,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W4401420229",
+        "title": "Guidelines for minimal information on cellular senescence experimentation in vivo",
+        "year": 2024,
+        "doi": "10.1016/j.cell.2024.05.059",
+        "citedBy": 476,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2398239432",
+        "title": "Inactivation of the cdk inhibitor p27KIP1 by the human papillomavirus type 16 E7 oncoprotein.",
+        "year": 1996,
+        "doi": null,
+        "citedBy": 436,
+        "venue": "PubMed"
+      },
+      {
+        "openAlexId": "W2030618323",
+        "title": "Cell cycle regulation of the cyclin A gene promoter is mediated by a variant E2F site.",
+        "year": 1995,
+        "doi": "10.1073/pnas.92.24.11264",
+        "citedBy": 434,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W1980295643",
+        "title": "miR‐17, miR‐19b, miR‐20a, and miR‐106a are down‐regulated in human aging",
+        "year": 2010,
+        "doi": "10.1111/j.1474-9726.2010.00549.x",
+        "citedBy": 389,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2615563405",
+        "title": "European contribution to the study of ROS: A summary of the findings and prospects for the future from the COST action BM1203 (EU-ROS)",
+        "year": 2017,
+        "doi": "10.1016/j.redox.2017.05.007",
+        "citedBy": 360,
+        "venue": "Redox Biology"
+      },
+      {
+        "openAlexId": "W2095517704",
+        "title": "Differential modulation of cyclin gene expression by MYC.",
+        "year": 1993,
+        "doi": "10.1073/pnas.90.8.3685",
+        "citedBy": 343,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2575296623",
+        "title": "Molecular mechanisms of UVB-induced senescence of dermal fibroblasts and its relevance for photoaging of the human skin",
+        "year": 2017,
+        "doi": "10.1016/j.exger.2017.01.009",
+        "citedBy": 305,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W291766394",
+        "title": "B‐cell proliferation and induction of early G1‐regulating proteins by Epstein‐Barr virus mutants conditional for EBNA2.",
+        "year": 1995,
+        "doi": "10.1002/j.1460-2075.1995.tb06978.x",
+        "citedBy": 292,
+        "venue": "The EMBO Journal"
+      },
+      {
+        "openAlexId": "W1980515769",
+        "title": "Senescence-associated changes in respiration and oxidative phosphorylation in primary human fibroblasts",
+        "year": 2004,
+        "doi": "10.1042/bj20040095",
+        "citedBy": 286,
+        "venue": "Biochemical Journal"
+      },
+      {
+        "openAlexId": "W2112371447",
+        "title": "Modulation of type M 2 pyruvate kinase activity by the human papillomavirus type 16 E7 oncoprotein",
+        "year": 1999,
+        "doi": "10.1073/pnas.96.4.1291",
+        "citedBy": 286,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2005941837",
+        "title": "DNA tumor virus oncoproteins and retinoblastoma gene mutations share the ability to relieve the cell's requirement for cyclin D1 function in G1.",
+        "year": 1994,
+        "doi": "10.1083/jcb.125.3.625",
+        "citedBy": 285,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2140834174",
+        "title": "Cell Cycle Regulation of the Murine Cyclin E Gene Depends on an E2F Binding Site in the Promoter",
+        "year": 1996,
+        "doi": "10.1128/mcb.16.7.3401",
+        "citedBy": 281,
+        "venue": "Molecular and Cellular Biology"
+      },
+      {
+        "openAlexId": "W2007872313",
+        "title": "Metabolic analysis of senescent human fibroblasts reveals a role for AMP in cellular senescence",
+        "year": 2003,
+        "doi": "10.1042/bj20030816",
+        "citedBy": 280,
+        "venue": "Biochemical Journal"
+      },
+      {
+        "openAlexId": "W2734749797",
+        "title": "Plant extracts and natural compounds used against UVB-induced photoaging",
+        "year": 2017,
+        "doi": "10.1007/s10522-017-9715-7",
+        "citedBy": 259,
+        "venue": "Biogerontology"
+      },
+      {
+        "openAlexId": "W2109557991",
+        "title": "Sequential activation of cyclin E and cyclin A gene expression by human papillomavirus type 16 E7 through sequences necessary for transformation",
+        "year": 1995,
+        "doi": "10.1128/jvi.69.10.6389-6399.1995",
+        "citedBy": 247,
+        "venue": "Journal of Virology"
+      },
+      {
+        "openAlexId": "W2080824182",
+        "title": "Association of cdk2 Kinase with the Transcription Factor E2F During S Phase",
+        "year": 1992,
+        "doi": "10.1126/science.1312258",
+        "citedBy": 242,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W2022051404",
+        "title": "Lifespan Extension by Methionine Restriction Requires Autophagy-Dependent Vacuolar Acidification",
+        "year": 2014,
+        "doi": "10.1371/journal.pgen.1004347",
+        "citedBy": 236,
+        "venue": "PLoS Genetics"
+      },
+      {
+        "openAlexId": "W2347204933",
+        "title": "Secreted microvesicular miR-31 inhibits osteogenic differentiation of mesenchymal stem cells",
+        "year": 2016,
+        "doi": "10.1111/acel.12484",
+        "citedBy": 226,
+        "venue": "Aging Cell"
+      }
+    ]
+  },
+  "elly-tanaka": {
+    "works": [
+      {
+        "openAlexId": "W2150761291",
+        "title": "Cells keep a memory of their tissue origin during axolotl limb regeneration",
+        "year": 2009,
+        "doi": "10.1038/nature08152",
+        "citedBy": 944,
+        "venue": "Nature"
+      },
+      {
+        "openAlexId": "W1529957136",
+        "title": "The Cellular Basis for Animal Regeneration",
+        "year": 2011,
+        "doi": "10.1016/j.devcel.2011.06.016",
+        "citedBy": 645,
+        "venue": "Developmental Cell"
+      },
+      {
+        "openAlexId": "W2784936077",
+        "title": "The axolotl genome and the evolution of key tissue formation regulators",
+        "year": 2018,
+        "doi": "10.1038/nature25458",
+        "citedBy": 597,
+        "venue": "Nature"
+      },
+      {
+        "openAlexId": "W2892640601",
+        "title": "Single-cell analysis uncovers convergence of cell identities during axolotl limb regeneration",
+        "year": 2018,
+        "doi": "10.1126/science.aaq0681",
+        "citedBy": 430,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W1968344191",
+        "title": "The role of microtubule dynamics in growth cone motility and axonal growth.",
+        "year": 1995,
+        "doi": "10.1083/jcb.128.1.139",
+        "citedBy": 416,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2003084435",
+        "title": "Making the connection: Cytoskeletal rearrangements during growth cone guidance",
+        "year": 1995,
+        "doi": "10.1016/0092-8674(95)90158-2",
+        "citedBy": 396,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W1973512372",
+        "title": "Microtubule behavior in the growth cones of living neurons during axon elongation.",
+        "year": 1991,
+        "doi": "10.1083/jcb.115.2.345",
+        "citedBy": 392,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2074434145",
+        "title": "Fundamental Differences in Dedifferentiation and Stem Cell Recruitment during Skeletal Muscle Regeneration in Two Salamander Species",
+        "year": 2013,
+        "doi": "10.1016/j.stem.2013.11.007",
+        "citedBy": 366,
+        "venue": "Cell stem cell"
+      },
+      {
+        "openAlexId": "W2054536322",
+        "title": "Considering the evolution of regeneration in the central nervous system",
+        "year": 2009,
+        "doi": "10.1038/nrn2707",
+        "citedBy": 290,
+        "venue": "Nature reviews. Neuroscience"
+      },
+      {
+        "openAlexId": "W1980679514",
+        "title": "Ectoderm to Mesoderm Lineage Switching During Axolotl Tail Regeneration",
+        "year": 2002,
+        "doi": "10.1126/science.1077804",
+        "citedBy": 261,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W2733956321",
+        "title": "Non-model model organisms",
+        "year": 2017,
+        "doi": "10.1186/s12915-017-0391-5",
+        "citedBy": 254,
+        "venue": "BMC Biology"
+      },
+      {
+        "openAlexId": "W2428872011",
+        "title": "The Molecular and Cellular Choreography of Appendage Regeneration",
+        "year": 2016,
+        "doi": "10.1016/j.cell.2016.05.038",
+        "citedBy": 248,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2531835077",
+        "title": "Neural tube morphogenesis in synthetic 3D microenvironments",
+        "year": 2016,
+        "doi": "10.1073/pnas.1603529113",
+        "citedBy": 238,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W3125528398",
+        "title": "Giant lungfish genome elucidates the conquest of land by vertebrates",
+        "year": 2021,
+        "doi": "10.1038/s41586-021-03198-8",
+        "citedBy": 231,
+        "venue": "Nature"
+      },
+      {
+        "openAlexId": "W2023401840",
+        "title": "3D Reconstitution of the Patterned Neural Tube from Embryonic Stem Cells",
+        "year": 2014,
+        "doi": "10.1016/j.stemcr.2014.09.020",
+        "citedBy": 224,
+        "venue": "Stem Cell Reports"
+      },
+      {
+        "openAlexId": "W2128493164",
+        "title": "Newt Myotubes Reenter the Cell Cycle by Phosphorylation of the Retinoblastoma Protein",
+        "year": 1997,
+        "doi": "10.1083/jcb.136.1.155",
+        "citedBy": 215,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2001356598",
+        "title": "A new approach to transcription factor screening for reprogramming of fibroblasts to cardiomyocyte-like cells",
+        "year": 2012,
+        "doi": "10.1016/j.yjmcc.2012.04.010",
+        "citedBy": 214,
+        "venue": "Journal of Molecular and Cellular Cardiology"
+      },
+      {
+        "openAlexId": "W2027909397",
+        "title": "In Vivo Imaging Indicates Muscle Fiber Dedifferentiation Is a Major Contributor to the Regenerating Tail Blastema",
+        "year": 2001,
+        "doi": "10.1006/dbio.2001.0312",
+        "citedBy": 213,
+        "venue": "Developmental Biology"
+      },
+      {
+        "openAlexId": "W2031233488",
+        "title": "Hedgehog signaling controls dorsoventral patterning, blastema cell proliferation and cartilage induction during axolotl tail regeneration",
+        "year": 2005,
+        "doi": "10.1242/dev.01906",
+        "citedBy": 188,
+        "venue": "Development"
+      },
+      {
+        "openAlexId": "W2343303489",
+        "title": "FGF8 and SHH substitute for anterior–posterior tissue interactions to induce limb regeneration",
+        "year": 2016,
+        "doi": "10.1038/nature17972",
+        "citedBy": 180,
+        "venue": "Nature"
+      }
+    ]
+  },
+  "beatrix-grubeck-loebenstein": {
+    "works": [
+      {
+        "openAlexId": "W1987687551",
+        "title": "Cytokine Assays: Role in Evaluation of the Pathogenesis of Autoimmunity",
+        "year": 1991,
+        "doi": "10.1111/j.1600-065x.1991.tb00580.x",
+        "citedBy": 91,
+        "venue": "Immunological Reviews"
+      },
+      {
+        "openAlexId": "W2037115916",
+        "title": "Characterization of Tick-Borne Encephalitis Virus–Specific Human T Lymphocyte Responses by Stimulation with Structural TBEV Proteins Expressed in a Recombinant Baculovirus",
+        "year": 2003,
+        "doi": "10.1089/088282403322396190",
+        "citedBy": 33,
+        "venue": "Viral Immunology"
+      },
+      {
+        "openAlexId": "W2053798136",
+        "title": "Thyroid growth-stimulating immunoglobulins in goitrous disease: relationship to thyroid-stimulating immunoglobulins",
+        "year": 1986,
+        "doi": "10.1530/acta.0.1110321",
+        "citedBy": 21,
+        "venue": "European Journal of Endocrinology"
+      },
+      {
+        "openAlexId": "W2077228727",
+        "title": "Apoptosis is involved in endothelial cell damage during preservation and influenced by organ storage solutions",
+        "year": 1997,
+        "doi": "10.1016/s0041-1345(96)00159-5",
+        "citedBy": 15,
+        "venue": "Transplantation Proceedings"
+      },
+      {
+        "openAlexId": "W1575616114",
+        "title": "How immunosuppressive therapy affects T cells from kidney transplanted patients of different age: the role of latent cytomegalovirus infection",
+        "year": 2014,
+        "doi": "10.1111/cei.12205",
+        "citedBy": 13,
+        "venue": "Clinical & Experimental Immunology"
+      },
+      {
+        "openAlexId": "W2395108632",
+        "title": "Regulation of HLA class II expression and the pathogenesis of autoimmunity.",
+        "year": 1988,
+        "doi": null,
+        "citedBy": 7,
+        "venue": "PubMed"
+      },
+      {
+        "openAlexId": "W2404250796",
+        "title": "The role of stress proteins in medicine",
+        "year": 1993,
+        "doi": null,
+        "citedBy": 3,
+        "venue": "PubMed"
+      },
+      {
+        "openAlexId": "W2017156169",
+        "title": "Whole virus influenza vaccine activates dendritic cells and promotes t helper-1 activity, while subunit vaccines stimulate T-cell proliferation",
+        "year": 1998,
+        "doi": "10.1016/s0923-2494(98)80067-9",
+        "citedBy": 1,
+        "venue": "Research in Immunology"
+      },
+      {
+        "openAlexId": "W435576576",
+        "title": "Analysis of Intrathyroidal Cytokine Production in Thyroid Disease",
+        "year": 1991,
+        "doi": "10.1007/978-3-642-76301-4_29",
+        "citedBy": 1,
+        "venue": "Springer eBooks"
+      },
+      {
+        "openAlexId": "W4250615528",
+        "title": "Intrathyroidal Cytokine Production in Thyroid Disease",
+        "year": 1989,
+        "doi": "10.1016/b978-0-12-252682-4.50021-4",
+        "citedBy": 1,
+        "venue": "Elsevier eBooks"
+      },
+      {
+        "openAlexId": "W2596097913",
+        "title": "Contents, Vol. 109, 1996",
+        "year": 2009,
+        "doi": "10.1159/000237255",
+        "citedBy": 0,
+        "venue": "International Archives of Allergy and Immunology"
+      },
+      {
+        "openAlexId": "W2597113255",
+        "title": "Subject Index Vol. 109, 1996",
+        "year": 2009,
+        "doi": "10.1159/000237272",
+        "citedBy": 0,
+        "venue": "International Archives of Allergy and Immunology"
+      },
+      {
+        "openAlexId": "W2602722370",
+        "title": "Subject Index, Vol. 112, 1997",
+        "year": 2009,
+        "doi": "10.1159/000237493",
+        "citedBy": 0,
+        "venue": "International Archives of Allergy and Immunology"
+      },
+      {
+        "openAlexId": "W4250852991",
+        "title": "Author Index, Vol. 112, 1997",
+        "year": 2009,
+        "doi": "10.1159/000237492",
+        "citedBy": 0,
+        "venue": "International Archives of Allergy and Immunology"
+      },
+      {
+        "openAlexId": "W4211160541",
+        "title": "Chairman’s Introduction",
+        "year": 2009,
+        "doi": "10.1159/000236465",
+        "citedBy": 0,
+        "venue": "International Archives of Allergy and Immunology"
+      },
+      {
+        "openAlexId": "W4239901475",
+        "title": "Foreword",
+        "year": 2009,
+        "doi": "10.1159/000236464",
+        "citedBy": 0,
+        "venue": "International Archives of Allergy and Immunology"
+      },
+      {
+        "openAlexId": "W8493221",
+        "title": "Onkologie III: Grundlagen",
+        "year": 1993,
+        "doi": "10.1007/978-3-642-84884-1_9",
+        "citedBy": 0,
+        "venue": "Springer eBooks"
+      },
+      {
+        "openAlexId": "W3015190034",
+        "title": "Irish Endocrine Society",
+        "year": 1985,
+        "doi": "10.1007/bf02937166",
+        "citedBy": 0,
+        "venue": "Irish Journal of Medical Science (1971 -)"
+      },
+      {
+        "openAlexId": "W4210955249",
+        "title": "Endokrinologie",
+        "year": 1982,
+        "doi": "10.1007/978-3-642-47093-6_24",
+        "citedBy": 0,
+        "venue": "Verhandlungen der Deutschen Gesellschaft für Innere Medizin"
+      }
+    ]
+  },
+  "frank-madeo": {
+    "works": [
+      {
+        "openAlexId": "W2788640168",
+        "title": "Molecular mechanisms of cell death: recommendations of the Nomenclature Committee on Cell Death 2018",
+        "year": 2018,
+        "doi": "10.1038/s41418-017-0012-4",
+        "citedBy": 7749,
+        "venue": "Cell Death and Differentiation"
+      },
+      {
+        "openAlexId": "W2752326209",
+        "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (3rd edition)",
+        "year": 2016,
+        "doi": "10.1080/15548627.2015.1100356",
+        "citedBy": 5448,
+        "venue": "Autophagy"
+      },
+      {
+        "openAlexId": "W2164778558",
+        "title": "Guidelines for the use and interpretation of assays for monitoring autophagy",
+        "year": 2012,
+        "doi": "10.4161/auto.19496",
+        "citedBy": 3654,
+        "venue": "Autophagy"
+      },
+      {
+        "openAlexId": "W3108936441",
+        "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)",
+        "year": 2021,
+        "doi": "10.1080/15548627.2020.1797280",
+        "citedBy": 3225,
+        "venue": "Autophagy"
+      },
+      {
+        "openAlexId": "W2030864103",
+        "title": "Molecular definitions of cell death subroutines: recommendations of the Nomenclature Committee on Cell Death 2012",
+        "year": 2011,
+        "doi": "10.1038/cdd.2011.96",
+        "citedBy": 2983,
+        "venue": "Cell Death and Differentiation"
+      },
+      {
+        "openAlexId": "W2045611938",
+        "title": "Induction of autophagy by spermidine promotes longevity",
+        "year": 2009,
+        "doi": "10.1038/ncb1975",
+        "citedBy": 1878,
+        "venue": "Nature Cell Biology"
+      },
+      {
+        "openAlexId": "W2621728938",
+        "title": "Molecular definitions of autophagy and related processes",
+        "year": 2017,
+        "doi": "10.15252/embj.201796697",
+        "citedBy": 1832,
+        "venue": "The EMBO Journal"
+      },
+      {
+        "openAlexId": "W3198853168",
+        "title": "Autophagy in major human diseases",
+        "year": 2021,
+        "doi": "10.15252/embj.2021108863",
+        "citedBy": 1714,
+        "venue": "The EMBO Journal"
+      },
+      {
+        "openAlexId": "W1553155385",
+        "title": "Acetyl Coenzyme A: A Central Metabolite and Second Messenger",
+        "year": 2015,
+        "doi": "10.1016/j.cmet.2015.05.014",
+        "citedBy": 1519,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2112520822",
+        "title": "FAT SIGNALS - Lipases and Lipolysis in Lipid Metabolism and Signaling",
+        "year": 2012,
+        "doi": "10.1016/j.cmet.2011.12.018",
+        "citedBy": 1306,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2157699677",
+        "title": "Regulation of autophagy by cytoplasmic p53",
+        "year": 2008,
+        "doi": "10.1038/ncb1730",
+        "citedBy": 1290,
+        "venue": "Nature Cell Biology"
+      },
+      {
+        "openAlexId": "W2554740475",
+        "title": "Cardioprotection and lifespan extension by the natural polyamine spermidine",
+        "year": 2016,
+        "doi": "10.1038/nm.4222",
+        "citedBy": 1259,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W2784734859",
+        "title": "Spermidine in health and disease",
+        "year": 2018,
+        "doi": "10.1126/science.aan2788",
+        "citedBy": 1254,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W2121702473",
+        "title": "Oxygen Stress: A Regulator of Apoptosis in Yeast",
+        "year": 1999,
+        "doi": "10.1083/jcb.145.4.757",
+        "citedBy": 1178,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W1997128330",
+        "title": "Essential versus accessory aspects of cell death: recommendations of the NCCD 2015",
+        "year": 2014,
+        "doi": "10.1038/cdd.2014.137",
+        "citedBy": 1161,
+        "venue": "Cell Death and Differentiation"
+      },
+      {
+        "openAlexId": "W1964297184",
+        "title": "A Caspase-Related Protease Regulates Apoptosis in Yeast",
+        "year": 2002,
+        "doi": "10.1016/s1097-2765(02)00501-4",
+        "citedBy": 995,
+        "venue": "Molecular Cell"
+      },
+      {
+        "openAlexId": "W1967329857",
+        "title": "Mechanisms of pre‐apoptotic calreticulin exposure in immunogenic cell death",
+        "year": 2009,
+        "doi": "10.1038/emboj.2009.1",
+        "citedBy": 973,
+        "venue": "The EMBO Journal"
+      },
+      {
+        "openAlexId": "W2163252162",
+        "title": "Consensus guidelines for the detection of immunogenic cell death",
+        "year": 2014,
+        "doi": "10.4161/21624011.2014.955691",
+        "citedBy": 944,
+        "venue": "OncoImmunology"
+      },
+      {
+        "openAlexId": "W2025426978",
+        "title": "A Yeast Mutant Showing Diagnostic Markers of Early and Late Apoptosis",
+        "year": 1997,
+        "doi": "10.1083/jcb.139.3.729",
+        "citedBy": 900,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2507936136",
+        "title": "Metabolic Control of Longevity",
+        "year": 2016,
+        "doi": "10.1016/j.cell.2016.07.031",
+        "citedBy": 840,
+        "venue": "Cell"
+      }
+    ]
+  },
+  "guenter-lepperdinger": {
+    "works": [
+      {
+        "openAlexId": "W2052204012",
+        "title": "How sex and age affect immune responses, susceptibility to infections, and response to vaccination",
+        "year": 2015,
+        "doi": "10.1111/acel.12326",
+        "citedBy": 886,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2100548432",
+        "title": "Interventions to Slow Aging in Humans: Are We Ready?",
+        "year": 2015,
+        "doi": "10.1111/acel.12338",
+        "citedBy": 682,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W1502442150",
+        "title": "Reduced oxygen tension attenuates differentiation capacity of human mesenchymal stem cells and prolongs their lifespan",
+        "year": 2007,
+        "doi": "10.1111/j.1474-9726.2007.00336.x",
+        "citedBy": 571,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W1980295643",
+        "title": "miR‐17, miR‐19b, miR‐20a, and miR‐106a are down‐regulated in human aging",
+        "year": 2010,
+        "doi": "10.1111/j.1474-9726.2010.00549.x",
+        "citedBy": 389,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2045014705",
+        "title": "HYAL2, a Human Gene Expressed in Many Cells, Encodes a Lysosomal Hyaluronidase with a Novel Type of Specificity",
+        "year": 1998,
+        "doi": "10.1074/jbc.273.35.22466",
+        "citedBy": 352,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2090548715",
+        "title": "Mesenchymal stem cell aging",
+        "year": 2005,
+        "doi": "10.1016/j.exger.2005.07.006",
+        "citedBy": 315,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2012615498",
+        "title": "Profiling molecular targets of TGF-β1 in prostate fibroblast-to-myofibroblast transdifferentiation",
+        "year": 2004,
+        "doi": "10.1016/j.mad.2004.09.023",
+        "citedBy": 205,
+        "venue": "Mechanisms of Ageing and Development"
+      },
+      {
+        "openAlexId": "W1969108243",
+        "title": "Hyal2 — less active, but more versatile?",
+        "year": 2001,
+        "doi": "10.1016/s0945-053x(01)00170-6",
+        "citedBy": 199,
+        "venue": "Matrix Biology"
+      },
+      {
+        "openAlexId": "W2130038062",
+        "title": "How to track cellular aging of mesenchymal stromal cells?",
+        "year": 2010,
+        "doi": "10.18632/aging.100136",
+        "citedBy": 169,
+        "venue": "Aging"
+      },
+      {
+        "openAlexId": "W2025550161",
+        "title": "Inflammation and mesenchymal stem cell aging",
+        "year": 2011,
+        "doi": "10.1016/j.coi.2011.05.007",
+        "citedBy": 156,
+        "venue": "Current Opinion in Immunology"
+      },
+      {
+        "openAlexId": "W1878472746",
+        "title": "The AVIT protein family: Secreted cysteine-rich vertebrate proteins with diverse functions",
+        "year": 2003,
+        "doi": "10.1038/sj.embor.embor830",
+        "citedBy": 154,
+        "venue": "EMBO Reports"
+      },
+      {
+        "openAlexId": "W2094202626",
+        "title": "Controversial issue: Is it safe to employ mesenchymal stem cells in cell-based therapies?",
+        "year": 2008,
+        "doi": "10.1016/j.exger.2008.07.004",
+        "citedBy": 153,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2070563987",
+        "title": "Lab-on-a-chip technologies for stem cell analysis",
+        "year": 2014,
+        "doi": "10.1016/j.tibtech.2014.03.004",
+        "citedBy": 138,
+        "venue": "Trends in biotechnology"
+      },
+      {
+        "openAlexId": "W1940307444",
+        "title": "Human Bone Marrow Hosts Polyfunctional Memory CD4+ and CD8+ T Cells with Close Contact to IL-15–Producing Cells",
+        "year": 2011,
+        "doi": "10.4049/jimmunol.1100243",
+        "citedBy": 113,
+        "venue": "The Journal of Immunology"
+      },
+      {
+        "openAlexId": "W1988599605",
+        "title": "The mammalian homologues of frog Bv8 are mainly expressed in spermatocytes",
+        "year": 1999,
+        "doi": "10.1016/s0014-5793(99)01473-8",
+        "citedBy": 107,
+        "venue": "FEBS Letters"
+      },
+      {
+        "openAlexId": "W2077998635",
+        "title": "The mammalian homologue of the novel peptide Bv8 is expressed in the central nervous system and supports neuronal survival by activating the MAP kinase/PI‐3‐kinase pathways",
+        "year": 2001,
+        "doi": "10.1046/j.1460-9568.2001.01549.x",
+        "citedBy": 104,
+        "venue": "European Journal of Neuroscience"
+      },
+      {
+        "openAlexId": "W2148536739",
+        "title": "The role of oxygen termination of nanocrystalline diamond on immobilisation of BMP-2 and subsequent bone formation",
+        "year": 2008,
+        "doi": "10.1016/j.biomaterials.2008.01.036",
+        "citedBy": 102,
+        "venue": "Biomaterials"
+      },
+      {
+        "openAlexId": "W1994456674",
+        "title": "Strong binding of bioactive BMP-2 to nanocrystalline diamond by physisorption",
+        "year": 2006,
+        "doi": "10.1016/j.biomaterials.2006.04.036",
+        "citedBy": 101,
+        "venue": "Biomaterials"
+      },
+      {
+        "openAlexId": "W2033864841",
+        "title": "Irradiation-Induced Expression of Hyaluronan (HA) Synthase 2 and Hyaluronidase 2 Genes in Rat Lung Tissue Accompanies Active Turnover of HA and Induction of Types I and III Collagen Gene Expression",
+        "year": 2000,
+        "doi": "10.1165/ajrcmb.23.3.4102",
+        "citedBy": 100,
+        "venue": "American Journal of Respiratory Cell and Molecular Biology"
+      },
+      {
+        "openAlexId": "W2102014851",
+        "title": "The impact of aging on memory T cell phenotype and function in the human bone marrow",
+        "year": 2011,
+        "doi": "10.1189/jlb.0611299",
+        "citedBy": 95,
+        "venue": "Journal of Leukocyte Biology"
+      }
+    ]
+  },
+  "oliver-pusch": {
+    "works": [
+      {
+        "openAlexId": "W2037067282",
+        "title": "Human Immunodeficiency Virus Type 1 Escape from RNA Interference",
+        "year": 2003,
+        "doi": "10.1128/jvi.77.21.11531-11535.2003",
+        "citedBy": 454,
+        "venue": "Journal of Virology"
+      },
+      {
+        "openAlexId": "W2058978176",
+        "title": "Enhanced gene silencing of HIV-1 specific siRNA using microRNA designed hairpins",
+        "year": 2004,
+        "doi": "10.1093/nar/gkh278",
+        "citedBy": 274,
+        "venue": "Nucleic Acids Research"
+      },
+      {
+        "openAlexId": "W2082131764",
+        "title": "Role of the Tuberous Sclerosis Gene-2 Product in Cell Cycle Control. Loss of the tuberous sclerosis gene-2 induces quiescent cells to enter S phase",
+        "year": 1997,
+        "doi": "10.1074/jbc.272.46.29301",
+        "citedBy": 207,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2159532582",
+        "title": "Promoter choice affects the potency of HIV-1 specific RNA interference",
+        "year": 2003,
+        "doi": "10.1093/nar/gkg704",
+        "citedBy": 125,
+        "venue": "Nucleic Acids Research"
+      },
+      {
+        "openAlexId": "W2087679721",
+        "title": "Engineering Mucosal RNA Interference in Vivo",
+        "year": 2006,
+        "doi": "10.1016/j.ymthe.2006.04.001",
+        "citedBy": 104,
+        "venue": "Molecular Therapy"
+      },
+      {
+        "openAlexId": "W2014051729",
+        "title": "A single allele of Hdac2 but not Hdac1 is sufficient for normal mouse brain development in the absence of its paralog",
+        "year": 2014,
+        "doi": "10.1242/dev.100487",
+        "citedBy": 98,
+        "venue": "Development"
+      },
+      {
+        "openAlexId": "W2169575430",
+        "title": "Nucleotide sequence homology requirements of HIV-1-specific short hairpin RNA",
+        "year": 2003,
+        "doi": "10.1093/nar/gkg876",
+        "citedBy": 87,
+        "venue": "Nucleic Acids Research"
+      },
+      {
+        "openAlexId": "W1985616560",
+        "title": "RNA-interacting proteins act as site-specific repressors of ADAR2-mediated RNA editing and fluctuate upon neuronal stimulation",
+        "year": 2012,
+        "doi": "10.1093/nar/gks1353",
+        "citedBy": 79,
+        "venue": "Nucleic Acids Research"
+      },
+      {
+        "openAlexId": "W2062367832",
+        "title": "A high-throughput screen to identify enhancers of ADAR-mediated RNA-editing",
+        "year": 2013,
+        "doi": "10.4161/rna.23208",
+        "citedBy": 75,
+        "venue": "RNA Biology"
+      },
+      {
+        "openAlexId": "W2120903012",
+        "title": "H3S28 phosphorylation is a hallmark of the transcriptional response to cellular stress",
+        "year": 2014,
+        "doi": "10.1101/gr.176255.114",
+        "citedBy": 74,
+        "venue": "Genome Research"
+      },
+      {
+        "openAlexId": "W1995710614",
+        "title": "Bioengineering Lactic Acid Bacteria to Secrete the HIV-1 Virucide Cyanovirin",
+        "year": 2005,
+        "doi": "10.1097/01.qai.0000187446.76579.d3",
+        "citedBy": 70,
+        "venue": "JAIDS Journal of Acquired Immune Deficiency Syndromes"
+      },
+      {
+        "openAlexId": "W2328477578",
+        "title": "Activation of c-Myc uncouples DNA replication from activation of G1-cyclin-dependent kinases",
+        "year": 1997,
+        "doi": "10.1038/sj.onc.1201236",
+        "citedBy": 65,
+        "venue": "Oncogene"
+      },
+      {
+        "openAlexId": "W2153648379",
+        "title": "An anti-HIV microbicide engineered in commensal bacteria: secretion of HIV-1 fusion inhibitors by lactobacilli",
+        "year": 2006,
+        "doi": "10.1097/01.aids.0000247112.36091.f8",
+        "citedBy": 59,
+        "venue": "AIDS"
+      },
+      {
+        "openAlexId": "W2956837899",
+        "title": "Quantitative modelling predicts the impact of DNA methylation on RNA polymerase II traffic",
+        "year": 2019,
+        "doi": "10.1073/pnas.1903549116",
+        "citedBy": 57,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2003235012",
+        "title": "Efficient Gene Transfer of HIV-1-Specific Short Hairpin RNA into Human Lymphocytic Cells Using Recombinant Adeno-associated Virus Vectors",
+        "year": 2004,
+        "doi": "10.1016/j.ymthe.2003.11.025",
+        "citedBy": 56,
+        "venue": "Molecular Therapy"
+      },
+      {
+        "openAlexId": "W2168805061",
+        "title": "Deregulated expression of E2F-1 induces cyclin A- and E-associated kinase activities independently from cell cycle position",
+        "year": 1997,
+        "doi": "10.1038/sj.onc.1201061",
+        "citedBy": 56,
+        "venue": "Oncogene"
+      },
+      {
+        "openAlexId": "W2090196682",
+        "title": "Histone deacetylase inhibitor Trichostatin A induces neural tube defects and promotes neural crest specification in the chicken neural tube",
+        "year": 2013,
+        "doi": "10.1016/j.diff.2012.12.001",
+        "citedBy": 49,
+        "venue": "Differentiation"
+      },
+      {
+        "openAlexId": "W2032817067",
+        "title": "Expression of class I histone deacetylases during chick and mouse development",
+        "year": 2010,
+        "doi": "10.1387/ijdb.092971cm",
+        "citedBy": 47,
+        "venue": "The International Journal of Developmental Biology"
+      },
+      {
+        "openAlexId": "W4404085907",
+        "title": "Cancer-associated fibroblasts shape early myeloid cell response to chemotherapy-induced immunogenic signals in next generation tumor organoid cultures",
+        "year": 2024,
+        "doi": "10.1136/jitc-2024-009494",
+        "citedBy": 45,
+        "venue": "Journal for ImmunoTherapy of Cancer"
+      },
+      {
+        "openAlexId": "W2775033333",
+        "title": "LEM4/ANKLE-2 deficiency impairs post-mitotic re-localization of BAF, LAP2α and LaminA to the nucleus, causes nuclear envelope instability in telophase and leads to hyperploidy in HeLa cells",
+        "year": 2017,
+        "doi": "10.1016/j.ejcb.2017.12.001",
+        "citedBy": 45,
+        "venue": "European Journal of Cell Biology"
+      }
+    ]
+  },
+  "bart-braeckman": {
+    "works": [
+      {
+        "openAlexId": "W2058881502",
+        "title": "Metformin promotes lifespan through mitohormesis via the peroxiredoxin PRDX-2",
+        "year": 2014,
+        "doi": "10.1073/pnas.1321776111",
+        "citedBy": 398,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2092581835",
+        "title": "Life extension via dietary restriction is independent of the Ins/IGF-1 signalling pathway in Caenorhabditis elegans",
+        "year": 2003,
+        "doi": "10.1016/s0531-5565(03)00161-x",
+        "citedBy": 286,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2996848303",
+        "title": "DAF-16/FoxO in Caenorhabditis elegans and Its Role in Metabolic Remodeling",
+        "year": 2020,
+        "doi": "10.3390/cells9010109",
+        "citedBy": 249,
+        "venue": "Cells"
+      },
+      {
+        "openAlexId": "W2027271710",
+        "title": "Axenic growth up-regulates mass-specific metabolic rate, stress resistance, and extends life span in Caenorhabditis elegans",
+        "year": 2002,
+        "doi": "10.1016/s0531-5565(02)00173-0",
+        "citedBy": 235,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W1919124805",
+        "title": "Iron-Starvation-Induced Mitophagy Mediates Lifespan Extension upon Mitochondrial Stress in C. elegans",
+        "year": 2015,
+        "doi": "10.1016/j.cub.2015.05.059",
+        "citedBy": 224,
+        "venue": "Current Biology"
+      },
+      {
+        "openAlexId": "W1977055737",
+        "title": "Mechanisms of life span determination in Caenorhabditis elegans☆",
+        "year": 1999,
+        "doi": "10.1016/s0197-4580(99)00087-1",
+        "citedBy": 222,
+        "venue": "Neurobiology of Aging"
+      },
+      {
+        "openAlexId": "W1999140703",
+        "title": "Exploring real-time in vivo redox biology of developing and aging Caenorhabditis elegans",
+        "year": 2011,
+        "doi": "10.1016/j.freeradbiomed.2011.11.037",
+        "citedBy": 172,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2058104452",
+        "title": "Increased life span from overexpression of superoxide dismutase in Caenorhabditis elegans is not caused by decreased oxidative damage",
+        "year": 2011,
+        "doi": "10.1016/j.freeradbiomed.2011.07.020",
+        "citedBy": 172,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W1996635720",
+        "title": "Anthranilate Fluorescence Marks a Calcium-Propagated Necrotic Wave That Promotes Organismal Death in C. elegans",
+        "year": 2013,
+        "doi": "10.1371/journal.pbio.1001613",
+        "citedBy": 170,
+        "venue": "PLoS Biology"
+      },
+      {
+        "openAlexId": "W1996914636",
+        "title": "No reduction of metabolic rate in food restricted Caenorhabditis elegans",
+        "year": 2002,
+        "doi": "10.1016/s0531-5565(02)00172-9",
+        "citedBy": 161,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W1963878813",
+        "title": "Metabolic rate is not reduced by dietary-restriction or by lowered insulin/IGF-1 signalling and is not correlated with individual lifespan in Drosophila melanogaster",
+        "year": 2004,
+        "doi": "10.1016/j.exger.2004.04.006",
+        "citedBy": 158,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2074871408",
+        "title": "Assaying metabolic activity in ageing Caenorhabditis elegans",
+        "year": 2002,
+        "doi": "10.1016/s0047-6374(01)00331-1",
+        "citedBy": 151,
+        "venue": "Mechanisms of Ageing and Development"
+      },
+      {
+        "openAlexId": "W2052236956",
+        "title": "Testing the rate-of-living/oxidative damage theory of aging in the nematode model Caenorhabditis elegans",
+        "year": 2007,
+        "doi": "10.1016/j.exger.2007.02.004",
+        "citedBy": 150,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2073005972",
+        "title": "ROS in Aging Caenorhabditis elegans: Damage or Signaling?",
+        "year": 2012,
+        "doi": "10.1155/2012/608478",
+        "citedBy": 146,
+        "venue": "Oxidative Medicine and Cellular Longevity"
+      },
+      {
+        "openAlexId": "W1969084204",
+        "title": "Apparent uncoupling of energy production and consumption in long-lived Clk mutants of Caenorhabditis elegans",
+        "year": 1999,
+        "doi": "10.1016/s0960-9822(99)80216-4",
+        "citedBy": 145,
+        "venue": "Current Biology"
+      },
+      {
+        "openAlexId": "W2079518154",
+        "title": "Insulin-like signaling, metabolism, stress resistance and aging in Caenorhabditis elegans",
+        "year": 2001,
+        "doi": "10.1016/s0047-6374(01)00222-6",
+        "citedBy": 130,
+        "venue": "Mechanisms of Ageing and Development"
+      },
+      {
+        "openAlexId": "W2947110074",
+        "title": "The nutritional requirements of Caenorhabditis elegans",
+        "year": 2019,
+        "doi": "10.1186/s12263-019-0637-7",
+        "citedBy": 128,
+        "venue": "Genes & Nutrition"
+      },
+      {
+        "openAlexId": "W4238744006",
+        "title": "Intermediary metabolism",
+        "year": 2009,
+        "doi": "10.1895/wormbook.1.146.1",
+        "citedBy": 119,
+        "venue": "WormBook"
+      },
+      {
+        "openAlexId": "W2118111406",
+        "title": "Genetic control of longevity in C. elegans",
+        "year": 2006,
+        "doi": "10.1016/j.exger.2006.04.010",
+        "citedBy": 112,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2606022362",
+        "title": "Single swim sessions in C. elegans induce key features of mammalian exercise",
+        "year": 2017,
+        "doi": "10.1186/s12915-017-0368-4",
+        "citedBy": 111,
+        "venue": "BMC Biology"
+      }
+    ]
+  },
+  "liesbet-temmerman": {
+    "works": [
+      {
+        "openAlexId": "W2058881502",
+        "title": "Metformin promotes lifespan through mitohormesis via the peroxiredoxin PRDX-2",
+        "year": 2014,
+        "doi": "10.1073/pnas.1321776111",
+        "citedBy": 398,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2970182113",
+        "title": "Host-Microbe-Drug-Nutrient Screen Identifies Bacterial Effectors of Metformin Therapy",
+        "year": 2019,
+        "doi": "10.1016/j.cell.2019.08.003",
+        "citedBy": 275,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2062582316",
+        "title": "Identification and validation of housekeeping genes in brains of the desert locust Schistocerca gregaria under different developmental conditions",
+        "year": 2009,
+        "doi": "10.1186/1471-2199-10-56",
+        "citedBy": 239,
+        "venue": "BMC Molecular Biology"
+      },
+      {
+        "openAlexId": "W2089957777",
+        "title": "Vasopressin/Oxytocin-Related Signaling Regulates Gustatory Associative Learning in C. elegans",
+        "year": 2012,
+        "doi": "10.1126/science.1226860",
+        "citedBy": 212,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W2149044504",
+        "title": "Neuropeptide GPCRs in C. elegans",
+        "year": 2012,
+        "doi": "10.3389/fendo.2012.00167",
+        "citedBy": 189,
+        "venue": "Frontiers in Endocrinology"
+      },
+      {
+        "openAlexId": "W2917681239",
+        "title": "Regulation of Feeding and Metabolism by Neuropeptide F and Short Neuropeptide F in Invertebrates",
+        "year": 2019,
+        "doi": "10.3389/fendo.2019.00064",
+        "citedBy": 141,
+        "venue": "Frontiers in Endocrinology"
+      },
+      {
+        "openAlexId": "W2120346584",
+        "title": "Discovery of a Cholecystokinin-Gastrin-Like Signaling System in Nematodes",
+        "year": 2008,
+        "doi": "10.1210/en.2007-1772",
+        "citedBy": 125,
+        "venue": "Endocrinology"
+      },
+      {
+        "openAlexId": "W2036363070",
+        "title": "Ancient neuromodulation by vasopressin/oxytocin-related peptides",
+        "year": 2013,
+        "doi": "10.4161/worm.24246",
+        "citedBy": 100,
+        "venue": "Worm"
+      },
+      {
+        "openAlexId": "W2792564146",
+        "title": "Beyond ROS clearance: Peroxiredoxins in stress signaling and aging",
+        "year": 2018,
+        "doi": "10.1016/j.arr.2018.03.005",
+        "citedBy": 82,
+        "venue": "Ageing Research Reviews"
+      },
+      {
+        "openAlexId": "W2050222495",
+        "title": "Discovery and characterization of a conserved pigment dispersing factor‐like neuropeptide pathway in Caenorhabditis elegans",
+        "year": 2009,
+        "doi": "10.1111/j.1471-4159.2009.06323.x",
+        "citedBy": 71,
+        "venue": "Journal of Neurochemistry"
+      },
+      {
+        "openAlexId": "W2509392472",
+        "title": "SKN-1-independent transcriptional activation of glutathione S-transferase 4 (GST-4) by EGF signaling",
+        "year": 2016,
+        "doi": "10.1080/21624054.2016.1230585",
+        "citedBy": 70,
+        "venue": "Worm"
+      },
+      {
+        "openAlexId": "W2055007441",
+        "title": "Signalling through pigment dispersing hormone-like peptides in invertebrates",
+        "year": 2010,
+        "doi": "10.1016/j.pneurobio.2010.10.004",
+        "citedBy": 63,
+        "venue": "Progress in Neurobiology"
+      },
+      {
+        "openAlexId": "W2173026122",
+        "title": "New genetic regulators question relevance of abundant yolk protein production in C. elegans",
+        "year": 2015,
+        "doi": "10.1038/srep16381",
+        "citedBy": 59,
+        "venue": "Scientific Reports"
+      },
+      {
+        "openAlexId": "W2087118969",
+        "title": "Royalactin extends lifespan of Caenorhabditis elegans through epidermal growth factor signaling",
+        "year": 2014,
+        "doi": "10.1016/j.exger.2014.09.021",
+        "citedBy": 59,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W1988283772",
+        "title": "Gonadotropin-Releasing Hormone and Adipokinetic Hormone Signaling Systems Share a Common Evolutionary Origin",
+        "year": 2011,
+        "doi": "10.3389/fendo.2011.00016",
+        "citedBy": 55,
+        "venue": "Frontiers in Endocrinology"
+      },
+      {
+        "openAlexId": "W2168257959",
+        "title": "Coevolution of neuropeptidergic signaling systems: from worm to man",
+        "year": 2010,
+        "doi": "10.1111/j.1749-6632.2010.05506.x",
+        "citedBy": 52,
+        "venue": "Annals of the New York Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2025374756",
+        "title": "A neuromedin-pyrokinin-like neuropeptide signaling system in Caenorhabditis elegans",
+        "year": 2009,
+        "doi": "10.1016/j.bbrc.2008.12.121",
+        "citedBy": 52,
+        "venue": "Biochemical and Biophysical Research Communications"
+      },
+      {
+        "openAlexId": "W2058144980",
+        "title": "Functional neuropeptidomics in invertebrates",
+        "year": 2014,
+        "doi": "10.1016/j.bbapap.2014.12.011",
+        "citedBy": 50,
+        "venue": "Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics"
+      },
+      {
+        "openAlexId": "W2015218961",
+        "title": "Characterization of G Protein-coupled Receptors by a Fluorescence-based Calcium Mobilization Assay",
+        "year": 2014,
+        "doi": "10.3791/51516-v",
+        "citedBy": 47,
+        "venue": "Journal of Visualized Experiments"
+      },
+      {
+        "openAlexId": "W2593166288",
+        "title": "Mass spectrometric evidence for neuropeptide-amidating enzymes in",
+        "year": 2018,
+        "doi": "10.1074/jbc.ra117.000731",
+        "citedBy": 46,
+        "venue": "Journal of Biological Chemistry"
+      }
+    ]
+  },
+  "stuart-maudsley": {
+    "works": [
+      {
+        "openAlexId": "W2151312020",
+        "title": "β-Arrestin-Dependent Formation of β 2 Adrenergic Receptor-Src Protein Kinase Complexes",
+        "year": 1999,
+        "doi": "10.1126/science.283.5402.655",
+        "citedBy": 1772,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W2071804866",
+        "title": "BDNF and 5-HT: a dynamic duo in age-related neuronal plasticity and neurodegenerative disorders",
+        "year": 2004,
+        "doi": "10.1016/j.tins.2004.08.001",
+        "citedBy": 1105,
+        "venue": "Trends in Neurosciences"
+      },
+      {
+        "openAlexId": "W2007060126",
+        "title": "The effects of intermittent or continuous energy restriction on weight loss and metabolic disease risk markers: a randomized trial in young overweight women",
+        "year": 2010,
+        "doi": "10.1038/ijo.2010.171",
+        "citedBy": 948,
+        "venue": "International Journal of Obesity"
+      },
+      {
+        "openAlexId": "W2141582604",
+        "title": "Gonadotropin-Releasing Hormone Receptors",
+        "year": 2004,
+        "doi": "10.1210/er.2003-0002",
+        "citedBy": 896,
+        "venue": "Endocrine Reviews"
+      },
+      {
+        "openAlexId": "W2081923532",
+        "title": "Alternate day calorie restriction improves clinical findings and reduces markers of oxidative stress and inflammation in overweight adults with moderate asthma",
+        "year": 2006,
+        "doi": "10.1016/j.freeradbiomed.2006.12.005",
+        "citedBy": 695,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2118559133",
+        "title": "The effect of intermittent energy and carbohydrate restrictionv. daily energy restriction on weight loss and metabolic disease risk markers in overweight women",
+        "year": 2013,
+        "doi": "10.1017/s0007114513000792",
+        "citedBy": 524,
+        "venue": "British Journal Of Nutrition"
+      },
+      {
+        "openAlexId": "W2022576341",
+        "title": "The β2-Adrenergic Receptor Mediates Extracellular Signal-regulated Kinase Activation via Assembly of a Multi-receptor Complex with the Epidermal Growth Factor Receptor",
+        "year": 2000,
+        "doi": "10.1074/jbc.275.13.9572",
+        "citedBy": 486,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2132682806",
+        "title": "Caloric restriction and intermittent fasting: Two potential diets for successful brain aging",
+        "year": 2006,
+        "doi": "10.1016/j.arr.2006.04.002",
+        "citedBy": 453,
+        "venue": "Ageing Research Reviews"
+      },
+      {
+        "openAlexId": "W2081308389",
+        "title": "“Control” laboratory rodents are metabolically morbid: Why it matters",
+        "year": 2010,
+        "doi": "10.1073/pnas.0912955107",
+        "citedBy": 398,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W1978511426",
+        "title": "Neuroprotective role of Sirt1 in mammalian models of Huntington's disease through activation of multiple Sirt1 targets",
+        "year": 2011,
+        "doi": "10.1038/nm.2558",
+        "citedBy": 376,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W1972536915",
+        "title": "A novel mammalian receptor for the evolutionarily conserved type II GnRH",
+        "year": 2001,
+        "doi": "10.1073/pnas.141048498",
+        "citedBy": 356,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2132293368",
+        "title": "Voluntary exercise and caloric restriction enhance hippocampal dendritic spine density and BDNF levels in diabetic mice",
+        "year": 2009,
+        "doi": "10.1002/hipo.20577",
+        "citedBy": 355,
+        "venue": "Hippocampus"
+      },
+      {
+        "openAlexId": "W48248669",
+        "title": "Metabolic Dysfunction in Alzheimers Disease and Related Neurodegenerative Disorders",
+        "year": 2012,
+        "doi": "10.2174/156720512799015064",
+        "citedBy": 333,
+        "venue": "Current Alzheimer Research"
+      },
+      {
+        "openAlexId": "W2027793435",
+        "title": "Impact of reduced meal frequency without caloric restriction on glucose regulation in healthy, normal-weight middle-aged men and women",
+        "year": 2007,
+        "doi": "10.1016/j.metabol.2007.07.018",
+        "citedBy": 331,
+        "venue": "Metabolism"
+      },
+      {
+        "openAlexId": "W2047660785",
+        "title": "Modulation of taste sensitivity by GLP‐1 signaling",
+        "year": 2008,
+        "doi": "10.1111/j.1471-4159.2008.05397.x",
+        "citedBy": 319,
+        "venue": "Journal of Neurochemistry"
+      },
+      {
+        "openAlexId": "W2027858580",
+        "title": "A neural signaling triumvirate that influences ageing and age-related disease: insulin/IGF-1, BDNF and serotonin",
+        "year": 2004,
+        "doi": "10.1016/j.arr.2004.08.001",
+        "citedBy": 302,
+        "venue": "Ageing Research Reviews"
+      },
+      {
+        "openAlexId": "W2014211428",
+        "title": "Src-mediated Tyrosine Phosphorylation of Dynamin Is Required for β2-Adrenergic Receptor Internalization and Mitogen-activated Protein Kinase Signaling",
+        "year": 1999,
+        "doi": "10.1074/jbc.274.3.1185",
+        "citedBy": 296,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2041058556",
+        "title": "Transactivation of the EGF Receptor Mediates IGF-1-stimulated Shc Phosphorylation and ERK1/2 Activation in COS-7 Cells",
+        "year": 2000,
+        "doi": "10.1074/jbc.m002915200",
+        "citedBy": 291,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2150603117",
+        "title": "Pleiotropic Coupling of G Protein-coupled Receptors to the Mitogen-activated Protein Kinase Cascade. Role of focal adhesions and receptor tyrosine kinases",
+        "year": 1999,
+        "doi": "10.1074/jbc.274.20.13978",
+        "citedBy": 288,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2117695239",
+        "title": "Role of endocytosis in the activation of the extracellular signal-regulated kinase cascade by sequestering and nonsequestering G protein-coupled receptors",
+        "year": 2000,
+        "doi": "10.1073/pnas.97.4.1489",
+        "citedBy": 245,
+        "venue": "Proceedings of the National Academy of Sciences"
+      }
+    ]
+  },
+  "olivier-toussaint": {
+    "works": [
+      {
+        "openAlexId": "W2010345740",
+        "title": "Protocols to detect senescence-associated beta-galactosidase (SA-βgal) activity, a biomarker of senescent cells in culture and in vivo",
+        "year": 2009,
+        "doi": "10.1038/nprot.2009.191",
+        "citedBy": 1980,
+        "venue": "Nature Protocols"
+      },
+      {
+        "openAlexId": "W2074687883",
+        "title": "Importance of SE-glutathione peroxidase, catalase, and CU/ZN-SOD for cell survival against oxidative stress",
+        "year": 1994,
+        "doi": "10.1016/0891-5849(94)90079-5",
+        "citedBy": 1454,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W1964440144",
+        "title": "Cellular and molecular mechanisms of stress-induced premature senescence (SIPS) of human diploid fibroblasts and melanocytes",
+        "year": 2000,
+        "doi": "10.1016/s0531-5565(00)00180-7",
+        "citedBy": 808,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2050931938",
+        "title": "Induction of replicative senescence biomarkers by sublethal oxidative stresses in normal human fibroblast",
+        "year": 2000,
+        "doi": "10.1016/s0891-5849(99)00249-x",
+        "citedBy": 425,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2143177569",
+        "title": "Subcytotoxic H2O2 Stress Triggers a Release of Transforming Growth Factor-β1, Which Induces Biomarkers of Cellular Senescence of Human Diploid Fibroblasts",
+        "year": 2001,
+        "doi": "10.1074/jbc.m006809200",
+        "citedBy": 352,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2171518963",
+        "title": "Repeated exposure of human skin fibroblasts to UVB at subcytotoxic level triggers premature senescence through the TGF-β1 signaling pathway",
+        "year": 2005,
+        "doi": "10.1242/jcs.01651",
+        "citedBy": 305,
+        "venue": "Journal of Cell Science"
+      },
+      {
+        "openAlexId": "W2042628846",
+        "title": "Low levels of reactive oxygen species as modulators of cell function",
+        "year": 1995,
+        "doi": "10.1016/0921-8734(95)90004-7",
+        "citedBy": 277,
+        "venue": "Mutation Research/DNAging"
+      },
+      {
+        "openAlexId": "W1971262381",
+        "title": "MARK-AGE biomarkers of ageing",
+        "year": 2015,
+        "doi": "10.1016/j.mad.2015.03.006",
+        "citedBy": 267,
+        "venue": "Mechanisms of Ageing and Development"
+      },
+      {
+        "openAlexId": "W2080866840",
+        "title": "Wheat-derived arabinoxylan oligosaccharides with prebiotic effect increase satietogenic gut peptides and reduce metabolic endotoxemia in diet-induced obese mice",
+        "year": 2012,
+        "doi": "10.1038/nutd.2011.24",
+        "citedBy": 243,
+        "venue": "Nutrition and Diabetes"
+      },
+      {
+        "openAlexId": "W2009864927",
+        "title": "Anti-inflammatory effects of dietary phenolic compounds in an in vitro model of inflamed human intestinal epithelium",
+        "year": 2010,
+        "doi": "10.1016/j.cbi.2010.08.007",
+        "citedBy": 219,
+        "venue": "Chemico-Biological Interactions"
+      },
+      {
+        "openAlexId": "W2032612084",
+        "title": "Deoxynivalenol affects in vitro intestinal epithelial cell barrier integrity through inhibition of protein synthesis",
+        "year": 2010,
+        "doi": "10.1016/j.taap.2010.03.012",
+        "citedBy": 218,
+        "venue": "Toxicology and Applied Pharmacology"
+      },
+      {
+        "openAlexId": "W1985593959",
+        "title": "UV, stress and aging",
+        "year": 2012,
+        "doi": "10.4161/derm.23652",
+        "citedBy": 193,
+        "venue": "Dermato-Endocrinology"
+      },
+      {
+        "openAlexId": "W2116061337",
+        "title": "HAGR: the Human Ageing Genomic Resources",
+        "year": 2004,
+        "doi": "10.1093/nar/gki017",
+        "citedBy": 184,
+        "venue": "Nucleic Acids Research"
+      },
+      {
+        "openAlexId": "W1982755288",
+        "title": "Replicative aging down‐regulates the myogenic regulatory factors in human myoblasts",
+        "year": 2008,
+        "doi": "10.1042/bc20070085",
+        "citedBy": 170,
+        "venue": "Biology of the Cell"
+      },
+      {
+        "openAlexId": "W2107640794",
+        "title": "GenAge: a genomic and proteomic network map of human ageing",
+        "year": 2004,
+        "doi": "10.1016/j.febslet.2004.07.006",
+        "citedBy": 167,
+        "venue": "FEBS Letters"
+      },
+      {
+        "openAlexId": "W2043014432",
+        "title": "Stress-induced premature senescence and tissue ageing",
+        "year": 2002,
+        "doi": "10.1016/s0006-2952(02)01170-x",
+        "citedBy": 157,
+        "venue": "Biochemical Pharmacology"
+      },
+      {
+        "openAlexId": "W2186722104",
+        "title": "Involvement of Rb family proteins, focal adhesion proteins and protein synthesis in senescent morphogenesis induced by hydrogen peroxide",
+        "year": 2000,
+        "doi": "10.1242/jcs.113.22.4087",
+        "citedBy": 150,
+        "venue": "Journal of Cell Science"
+      },
+      {
+        "openAlexId": "W2137017420",
+        "title": "Combating inflammaging through a Mediterranean whole diet approach: The NU-AGE project's conceptual framework and design",
+        "year": 2013,
+        "doi": "10.1016/j.mad.2013.12.001",
+        "citedBy": 144,
+        "venue": "Mechanisms of Ageing and Development"
+      },
+      {
+        "openAlexId": "W2013253264",
+        "title": "Signal transduction in H2O2-induced senescence-like phenotype in human diploid fibroblasts",
+        "year": 2002,
+        "doi": "10.1016/s0891-5849(02)01044-4",
+        "citedBy": 142,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W1968569587",
+        "title": "Impact of ageing on proteasome structure and function in human lymphocytes",
+        "year": 2003,
+        "doi": "10.1016/s1357-2725(02)00356-4",
+        "citedBy": 140,
+        "venue": "The International Journal of Biochemistry & Cell Biology"
+      }
+    ]
+  },
+  "marcelo-mori": {
+    "works": [
+      {
+        "openAlexId": "W2588757737",
+        "title": "Adipose-derived circulating miRNAs regulate gene expression in other tissues",
+        "year": 2017,
+        "doi": "10.1038/nature21365",
+        "citedBy": 1606,
+        "venue": "Nature"
+      },
+      {
+        "openAlexId": "W3033126715",
+        "title": "Elevated Glucose Levels Favor SARS-CoV-2 Infection and Monocyte Response through a HIF-1α/Glycolysis-Dependent Axis",
+        "year": 2020,
+        "doi": "10.1016/j.cmet.2020.07.007",
+        "citedBy": 996,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2969587497",
+        "title": "Extracellular miRNAs: From Biomarkers to Mediators of Physiology and Disease",
+        "year": 2019,
+        "doi": "10.1016/j.cmet.2019.07.011",
+        "citedBy": 993,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2112076976",
+        "title": "Anatomical localization, gene expression profiling and functional characterization of adult human neck brown fat",
+        "year": 2013,
+        "doi": "10.1038/nm.3112",
+        "citedBy": 741,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W2148245224",
+        "title": "Intrinsic Differences in Adipocyte Precursor Cells From Different White Fat Depots",
+        "year": 2012,
+        "doi": "10.2337/db11-1753",
+        "citedBy": 367,
+        "venue": "Diabetes"
+      },
+      {
+        "openAlexId": "W4291021482",
+        "title": "Morphological, cellular, and molecular basis of brain infection in COVID-19 patients",
+        "year": 2022,
+        "doi": "10.1073/pnas.2200960119",
+        "citedBy": 357,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2103370215",
+        "title": "Lessons on Conditional Gene Targeting in Mouse Adipose Tissue",
+        "year": 2013,
+        "doi": "10.2337/db12-1089",
+        "citedBy": 357,
+        "venue": "Diabetes"
+      },
+      {
+        "openAlexId": "W1997196734",
+        "title": "Mir193b–365 is essential for brown fat differentiation",
+        "year": 2011,
+        "doi": "10.1038/ncb2286",
+        "citedBy": 333,
+        "venue": "Nature Cell Biology"
+      },
+      {
+        "openAlexId": "W2139703680",
+        "title": "Role of MicroRNA Processing in Adipose Tissue in Stress Defense and Longevity",
+        "year": 2012,
+        "doi": "10.1016/j.cmet.2012.07.017",
+        "citedBy": 317,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2112605568",
+        "title": "A regulatory subunit of phosphoinositide 3-kinase increases the nuclear accumulation of X-box–binding protein-1 to modulate the unfolded protein response",
+        "year": 2010,
+        "doi": "10.1038/nm.2121",
+        "citedBy": 208,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W2070207607",
+        "title": "Altered miRNA processing disrupts brown/white adipocyte determination and associates with lipodystrophy",
+        "year": 2014,
+        "doi": "10.1172/jci73468",
+        "citedBy": 202,
+        "venue": "Journal of Clinical Investigation"
+      },
+      {
+        "openAlexId": "W4230443055",
+        "title": "Elevated Glucose Levels Favor SARS-CoV-2 Infection and Monocyte Response through a HIF-1α/Glycolysis-Dependent Axis",
+        "year": 2020,
+        "doi": "10.1016/j.cmet.2020.07.015",
+        "citedBy": 189,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W2004233590",
+        "title": "Adipose tissue mitochondrial dysfunction triggers a lipodystrophic syndrome with insulin resistance, hepatosteatosis, and cardiovascular complications",
+        "year": 2014,
+        "doi": "10.1096/fj.14-253971",
+        "citedBy": 188,
+        "venue": "The FASEB Journal"
+      },
+      {
+        "openAlexId": "W2794710499",
+        "title": "Resistance Training Prevents Muscle Loss Induced by Caloric Restriction in Obese Elderly Individuals: A Systematic Review and Meta-Analysis",
+        "year": 2018,
+        "doi": "10.3390/nu10040423",
+        "citedBy": 173,
+        "venue": "Nutrients"
+      },
+      {
+        "openAlexId": "W2158549352",
+        "title": "MicroRNA‐455 regulates brown adipogenesis via a novel HIF1an‐AMPK‐PGC1α signaling network",
+        "year": 2015,
+        "doi": "10.15252/embr.201540837",
+        "citedBy": 165,
+        "venue": "EMBO Reports"
+      },
+      {
+        "openAlexId": "W2055382292",
+        "title": "PKCδ regulates hepatic insulin sensitivity and hepatosteatosis in mice and humans",
+        "year": 2011,
+        "doi": "10.1172/jci46045",
+        "citedBy": 160,
+        "venue": "Journal of Clinical Investigation"
+      },
+      {
+        "openAlexId": "W2063114187",
+        "title": "Impaired thermogenesis and adipose tissue development in mice with fat-specific disruption of insulin and IGF-1 signalling",
+        "year": 2012,
+        "doi": "10.1038/ncomms1905",
+        "citedBy": 158,
+        "venue": "Nature Communications"
+      },
+      {
+        "openAlexId": "W2007626857",
+        "title": "Leptin regulation of Hsp60 impacts hypothalamic insulin signaling",
+        "year": 2013,
+        "doi": "10.1172/jci67615",
+        "citedBy": 138,
+        "venue": "Journal of Clinical Investigation"
+      },
+      {
+        "openAlexId": "W1968369239",
+        "title": "Activation of kinin receptor B1 limits encephalitogenic T lymphocyte recruitment to the central nervous system",
+        "year": 2009,
+        "doi": "10.1038/nm.1980",
+        "citedBy": 130,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W3180944539",
+        "title": "Neutralisation of SARS-CoV-2 lineage P.1 by antibodies elicited through natural SARS-CoV-2 infection or vaccination with an inactivated SARS-CoV-2 vaccine: an immunological study",
+        "year": 2021,
+        "doi": "10.1016/s2666-5247(21)00129-4",
+        "citedBy": 129,
+        "venue": "The Lancet Microbe"
+      }
+    ]
+  },
+  "alicia-kowaltowski": {
+    "works": [
+      {
+        "openAlexId": "W2016693012",
+        "title": "Mitochondria and reactive oxygen species",
+        "year": 2009,
+        "doi": "10.1016/j.freeradbiomed.2009.05.004",
+        "citedBy": 1371,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W1992282049",
+        "title": "Mitochondrial damage induced by conditions of oxidative stress",
+        "year": 1999,
+        "doi": "10.1016/s0891-5849(98)00216-0",
+        "citedBy": 1027,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2015094152",
+        "title": "Mitochondrial permeability transition and oxidative stress",
+        "year": 2001,
+        "doi": "10.1016/s0014-5793(01)02316-x",
+        "citedBy": 939,
+        "venue": "FEBS Letters"
+      },
+      {
+        "openAlexId": "W2079100436",
+        "title": "Tissue-, substrate-, and site-specific characteristics of mitochondrial reactive oxygen species generation",
+        "year": 2009,
+        "doi": "10.1016/j.freeradbiomed.2009.02.008",
+        "citedBy": 523,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2576559149",
+        "title": "Soluble Uric Acid Activates the NLRP3 Inflammasome",
+        "year": 2017,
+        "doi": "10.1038/srep39884",
+        "citedBy": 481,
+        "venue": "Scientific Reports"
+      },
+      {
+        "openAlexId": "W2042122319",
+        "title": "Mitochondria as a Source of Reactive Oxygen and Nitrogen Species: From Molecular Mechanisms to Human Health",
+        "year": 2013,
+        "doi": "10.1089/ars.2012.4729",
+        "citedBy": 471,
+        "venue": "Antioxidants and Redox Signaling"
+      },
+      {
+        "openAlexId": "W2184484397",
+        "title": "Bioenergetic consequences of opening the ATP-sensitive K+channel of heart mitochondria",
+        "year": 2001,
+        "doi": "10.1152/ajpheart.2001.280.2.h649",
+        "citedBy": 415,
+        "venue": "American Journal of Physiology-Heart and Circulatory Physiology"
+      },
+      {
+        "openAlexId": "W2075462691",
+        "title": "Mild mitochondrial uncoupling in mice affects energy metabolism, redox balance and longevity",
+        "year": 2008,
+        "doi": "10.1111/j.1474-9726.2008.00407.x",
+        "citedBy": 370,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W769221364",
+        "title": "Higher Respiratory Activity Decreases Mitochondrial Reactive Oxygen Release and Increases Life Span in Saccharomyces cerevisiae",
+        "year": 2004,
+        "doi": "10.1074/jbc.m408918200",
+        "citedBy": 363,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W1553877517",
+        "title": "The Role of Reactive Oxygen Species in Mitochondrial Permeability Transition",
+        "year": 1997,
+        "doi": "10.1023/a:1027335217774",
+        "citedBy": 363,
+        "venue": "Bioscience Reports"
+      },
+      {
+        "openAlexId": "W2045201746",
+        "title": "Identification and Properties of a Novel Intracellular (Mitochondrial) ATP-sensitive Potassium Channel in Brain",
+        "year": 2001,
+        "doi": "10.1074/jbc.m103320200",
+        "citedBy": 308,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2090734822",
+        "title": "Opening of the mitochondrial permeability transition pore by uncoupling or inorganic phosphate in the presence of Ca2+ is dependent on mitochondrial‐generated reactive oxygen species",
+        "year": 1996,
+        "doi": "10.1016/0014-5793(95)01449-7",
+        "citedBy": 275,
+        "venue": "FEBS Letters"
+      },
+      {
+        "openAlexId": "W4250743572",
+        "title": "Binding, Aggregation and Photochemical Properties of Methylene Blue in Mitochondrial Suspensions",
+        "year": 2004,
+        "doi": "10.1111/j.1751-1097.2004.tb00389.x",
+        "citedBy": 269,
+        "venue": "Photochemistry and Photobiology"
+      },
+      {
+        "openAlexId": "W1970768581",
+        "title": "Permeabilization of the inner mitochondrial membrane by Ca2+ ions is stimulated by t-butyl hydroperoxide and mediated by reactive oxygen species generated by mitochondria",
+        "year": 1995,
+        "doi": "10.1016/0891-5849(94)00166-h",
+        "citedBy": 269,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2147819622",
+        "title": "Mechanisms by which opening the mitochondrial ATP- sensitive K+channel protects the ischemic heart",
+        "year": 2002,
+        "doi": "10.1152/ajpheart.00034.2002",
+        "citedBy": 253,
+        "venue": "American Journal of Physiology-Heart and Circulatory Physiology"
+      },
+      {
+        "openAlexId": "W2182559934",
+        "title": "Murine Mesenchymal Stem Cell Commitment to Differentiation Is Regulated by Mitochondrial Dynamics",
+        "year": 2015,
+        "doi": "10.1002/stem.2248",
+        "citedBy": 230,
+        "venue": "Stem Cells"
+      },
+      {
+        "openAlexId": "W2061148954",
+        "title": "Major determinants of photoinduced cell death: Subcellular localization versus photosensitization efficiency",
+        "year": 2011,
+        "doi": "10.1016/j.freeradbiomed.2011.05.023",
+        "citedBy": 220,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2089270902",
+        "title": "Effect of Inorganic Phosphate Concentration on the Nature of Inner Mitochondrial Membrane Alterations Mediated by Ca2+ Ions. A proposed model for phosphate-stimulated lipid peroxidation",
+        "year": 1996,
+        "doi": "10.1074/jbc.271.6.2929",
+        "citedBy": 208,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2172495278",
+        "title": "Ca(2+)-induced mitochondrial membrane permeabilization: role of coenzyme Q redox state",
+        "year": 1995,
+        "doi": "10.1152/ajpcell.1995.269.1.c141",
+        "citedBy": 202,
+        "venue": "American Journal of Physiology-Cell Physiology"
+      },
+      {
+        "openAlexId": "W2769288280",
+        "title": "Cell culture models of fatty acid overload: Problems and solutions",
+        "year": 2017,
+        "doi": "10.1016/j.bbalip.2017.11.006",
+        "citedBy": 201,
+        "venue": "Biochimica et Biophysica Acta (BBA) - Molecular and Cell Biology of Lipids"
+      }
+    ]
+  },
+  "juliana-camacho": {
+    "works": [
+      {
+        "openAlexId": "W3107304966",
+        "title": "Impact of different chicken meat production systems on consumers’ purchase perception",
+        "year": 2021,
+        "doi": "10.1080/00071668.2020.1857335",
+        "citedBy": 70,
+        "venue": "British Poultry Science"
+      },
+      {
+        "openAlexId": "W2997223648",
+        "title": "CARACTERÍSTICAS E UTILIZAÇÃO DO AZEVÉM (Lolium multiflorum L.) NA ALIMENTAÇÃO DE RUMINANTES – REVISÃO DE LITERATURA",
+        "year": 2019,
+        "doi": "10.30945/rcr-v21i3.2792",
+        "citedBy": 12,
+        "venue": "Revista Científica Rural"
+      },
+      {
+        "openAlexId": "W3010023808",
+        "title": "SUPLEMENTAÇÃO DE FONTES DE GORDURA NA DIETA DE VACAS LEITEIRAS",
+        "year": 2019,
+        "doi": "10.30945/rcr-v21i3.2763",
+        "citedBy": 8,
+        "venue": "Revista Científica Rural"
+      },
+      {
+        "openAlexId": "W2966620559",
+        "title": "EFICIÊNCIA PRODUTIVA DE VACAS LEITEIRAS PRIMÍPARAS E MULTIPARAS-UMA REVISÃO",
+        "year": 2019,
+        "doi": "10.30945/rcr-v21i2.2750",
+        "citedBy": 8,
+        "venue": "Revista Científica Rural"
+      },
+      {
+        "openAlexId": "W2998151892",
+        "title": "UTILIZAÇÃO DE COPRODUTOS INDUSTRIAIS NA ALIMENTAÇÃO DE RUMINANTES: REVISÃO BIBLIOGRÁFICA",
+        "year": 2019,
+        "doi": "10.30945/rcr-v21i3.2695",
+        "citedBy": 6,
+        "venue": "Revista Científica Rural"
+      },
+      {
+        "openAlexId": "W3212972682",
+        "title": "Use of industrial coproducts in ruminant feeding.",
+        "year": 2019,
+        "doi": null,
+        "citedBy": 1,
+        "venue": "Revista Científica Rural"
+      },
+      {
+        "openAlexId": "W4404851808",
+        "title": "Impact of body weight at 19 weeks of Embrapa 051 layers on performance, nest utilization, and egg quality throughout the laying cycle",
+        "year": 2025,
+        "doi": "10.1590/0103-8478cr20240115",
+        "citedBy": 0,
+        "venue": "Ciência Rural"
+      },
+      {
+        "openAlexId": "W7119326351",
+        "title": "Supplementation of methionine and calcium in reformulated diets for Embrapa 051 laying hens",
+        "year": 2023,
+        "doi": null,
+        "citedBy": 0,
+        "venue": "UFPEL (Universidade Federal de Pelotas)"
+      },
+      {
+        "openAlexId": "W2996740284",
+        "title": "COMO MANEJAR VACAS LEITEIRAS DURANTE O PERÍODO DE TRANSIÇÃO? NOVAS ESTRATÉGIAS DE CONTROLE DOS DISTÚRBIOS METABÓLICOS- UMA REVISÃO.",
+        "year": 2019,
+        "doi": "10.3738/21751463.3640",
+        "citedBy": 0,
+        "venue": "Nucleus Animalium"
+      },
+      {
+        "openAlexId": "W3207958992",
+        "title": "Mastitis: the problem that affects dairy herds.",
+        "year": 2018,
+        "doi": null,
+        "citedBy": 0,
+        "venue": "REDVET. Revista Electrónica de Veterinaria"
+      }
+    ]
+  },
+  "fernanda-marques-da-cunha": {
+    "works": [
+      {
+        "openAlexId": "W1967363201",
+        "title": "Anti-inflammatory effects of compounds alpha-humulene and (−)-trans-caryophyllene isolated from the essential oil of Cordia verbenacea",
+        "year": 2007,
+        "doi": "10.1016/j.ejphar.2007.04.059",
+        "citedBy": 816,
+        "venue": "European Journal of Pharmacology"
+      },
+      {
+        "openAlexId": "W2078390802",
+        "title": "Anti-inflammatory and anti-allergic properties of the essential oil and active compounds from Cordia verbenacea",
+        "year": 2006,
+        "doi": "10.1016/j.jep.2006.09.032",
+        "citedBy": 390,
+        "venue": "Journal of Ethnopharmacology"
+      },
+      {
+        "openAlexId": "W2068242678",
+        "title": "Caffeic Acid Derivatives: In Vitro and In Vivo Anti-inflammatory Properties",
+        "year": 2004,
+        "doi": "10.1080/10715760400016139",
+        "citedBy": 246,
+        "venue": "Free Radical Research"
+      },
+      {
+        "openAlexId": "W2166049009",
+        "title": "Mitochondrial Retrograde Signaling: Triggers, Pathways, and Outcomes",
+        "year": 2015,
+        "doi": "10.1155/2015/482582",
+        "citedBy": 170,
+        "venue": "Oxidative Medicine and Cellular Longevity"
+      },
+      {
+        "openAlexId": "W2062346425",
+        "title": "Intracellular Peptides as Natural Regulators of Cell Signaling",
+        "year": 2008,
+        "doi": "10.1074/jbc.m801252200",
+        "citedBy": 120,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2043227348",
+        "title": "Mitochondrial compartmentalization of redox processes",
+        "year": 2012,
+        "doi": "10.1016/j.freeradbiomed.2012.03.008",
+        "citedBy": 99,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W1997579184",
+        "title": "Mild Mitochondrial Uncoupling as a Therapeutic Strategy",
+        "year": 2011,
+        "doi": "10.2174/138945011795528778",
+        "citedBy": 97,
+        "venue": "Current Drug Targets"
+      },
+      {
+        "openAlexId": "W2040106288",
+        "title": "Long-term intermittent feeding, but not caloric restriction, leads to redox imbalance, insulin receptor nitration, and glucose intolerance",
+        "year": 2011,
+        "doi": "10.1016/j.freeradbiomed.2011.07.006",
+        "citedBy": 91,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2077612148",
+        "title": "Additional evidence for the anti-inflammatory and anti-allergic properties of the sesquiterpene polygodial",
+        "year": 2001,
+        "doi": "10.1016/s0024-3205(01)01387-x",
+        "citedBy": 87,
+        "venue": "Life Sciences"
+      },
+      {
+        "openAlexId": "W2020106539",
+        "title": "Analysis of Intracellular Substrates and Products of Thimet Oligopeptidase in Human Embryonic Kidney 293 Cells",
+        "year": 2009,
+        "doi": "10.1074/jbc.m807916200",
+        "citedBy": 82,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W3137490788",
+        "title": "Oxidative Modification of Proteins: From Damage to Catalysis, Signaling, and Beyond",
+        "year": 2021,
+        "doi": "10.1089/ars.2020.8176",
+        "citedBy": 78,
+        "venue": "Antioxidants and Redox Signaling"
+      },
+      {
+        "openAlexId": "W1986822495",
+        "title": "Calorie restriction increases cerebral mitochondrial respiratory capacity in a NO•-mediated mechanism: Impact on neuronal survival",
+        "year": 2012,
+        "doi": "10.1016/j.freeradbiomed.2012.01.011",
+        "citedBy": 76,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2023769035",
+        "title": "Yeast as a model to study mitochondrial mechanisms in ageing",
+        "year": 2010,
+        "doi": "10.1016/j.mad.2010.04.008",
+        "citedBy": 69,
+        "venue": "Mechanisms of Ageing and Development"
+      },
+      {
+        "openAlexId": "W2064421218",
+        "title": "Aging and calorie restriction modulate yeast redox state, oxidized protein removal, and the ubiquitin–proteasome system",
+        "year": 2011,
+        "doi": "10.1016/j.freeradbiomed.2011.05.035",
+        "citedBy": 53,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2906859814",
+        "title": "Melatonin multiple effects on brown adipose tissue molecular machinery",
+        "year": 2019,
+        "doi": "10.1111/jpi.12549",
+        "citedBy": 48,
+        "venue": "Journal of Pineal Research"
+      },
+      {
+        "openAlexId": "W2530627257",
+        "title": "Mitochondrial form, function and signalling in aging",
+        "year": 2016,
+        "doi": "10.1042/bcj20160451",
+        "citedBy": 47,
+        "venue": "Biochemical Journal"
+      },
+      {
+        "openAlexId": "W1907614337",
+        "title": "Leucine supplementation improves regeneration of skeletal muscles from old rats",
+        "year": 2015,
+        "doi": "10.1016/j.exger.2015.10.006",
+        "citedBy": 47,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2032892547",
+        "title": "RTG1- and RTG2-dependent retrograde signaling controls mitochondrial activity and stress resistance in Saccharomyces cerevisiae",
+        "year": 2015,
+        "doi": "10.1016/j.freeradbiomed.2014.12.025",
+        "citedBy": 41,
+        "venue": "Free Radical Biology and Medicine"
+      },
+      {
+        "openAlexId": "W2016635407",
+        "title": "Calorie Restriction Hysteretically Primes Aging Saccharomyces cerevisiae toward More Effective Oxidative Metabolism",
+        "year": 2013,
+        "doi": "10.1371/journal.pone.0056388",
+        "citedBy": 36,
+        "venue": "PLoS ONE"
+      },
+      {
+        "openAlexId": "W2891166165",
+        "title": "The physiological role of the free 20S proteasome in protein degradation: A critical review",
+        "year": 2018,
+        "doi": "10.1016/j.bbagen.2018.09.009",
+        "citedBy": 29,
+        "venue": "Biochimica et Biophysica Acta (BBA) - General Subjects"
+      }
+    ]
+  },
+  "wilson-jacob-filho": {
+    "works": [
+      {
+        "openAlexId": "W2147270524",
+        "title": "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled‐up primate brain",
+        "year": 2009,
+        "doi": "10.1002/cne.21974",
+        "citedBy": 3267,
+        "venue": "The Journal of Comparative Neurology"
+      },
+      {
+        "openAlexId": "W1996023191",
+        "title": "Adverse Drug Reactions in an Elderly Hospitalised Population",
+        "year": 2005,
+        "doi": "10.2165/00002512-200522090-00005",
+        "citedBy": 455,
+        "venue": "Drugs & Aging"
+      },
+      {
+        "openAlexId": "W2513816257",
+        "title": "Locus coeruleus volume and cell population changes during Alzheimer's disease progression: A stereological study in human postmortem brains with potential implication for early‐stage biomarker discovery",
+        "year": 2016,
+        "doi": "10.1016/j.jalz.2016.06.2362",
+        "citedBy": 438,
+        "venue": "Alzheimer s & Dementia"
+      },
+      {
+        "openAlexId": "W2097705574",
+        "title": "Obesidade em idosos: prevalência, distribuição e associação com hábitos e co-morbidades",
+        "year": 2001,
+        "doi": "10.1590/s0004-27302001000500014",
+        "citedBy": 298,
+        "venue": "Arquivos Brasileiros de Endocrinologia & Metabologia"
+      },
+      {
+        "openAlexId": "W1976452134",
+        "title": "The dorsal raphe nucleus shows phospho‐tau neurofibrillary changes before the transentorhinal region in Alzheimer's disease. A precocious onset?",
+        "year": 2009,
+        "doi": "10.1111/j.1365-2990.2008.00997.x",
+        "citedBy": 269,
+        "venue": "Neuropathology and Applied Neurobiology"
+      },
+      {
+        "openAlexId": "W1985624958",
+        "title": "Effects of Aerobic Training on Airway Inflammation in Asthmatic Patients",
+        "year": 2010,
+        "doi": "10.1249/mss.0b013e3181ed0ea3",
+        "citedBy": 258,
+        "venue": "Medicine & Science in Sports & Exercise"
+      },
+      {
+        "openAlexId": "W1993873270",
+        "title": "Effects of Aerobic Training on Psychosocial Morbidity and Symptoms in Patients With Asthma: A randomized clinical trial",
+        "year": 2010,
+        "doi": "10.1378/chest.09-2389",
+        "citedBy": 257,
+        "venue": "CHEST Journal"
+      },
+      {
+        "openAlexId": "W2890722904",
+        "title": "Neuropathologic Correlates of Psychiatric Symptoms in Alzheimer’s Disease",
+        "year": 2018,
+        "doi": "10.3233/jad-180688",
+        "citedBy": 245,
+        "venue": "Journal of Alzheimer s Disease"
+      },
+      {
+        "openAlexId": "W2151027049",
+        "title": "Cell number changes in Alzheimer's disease relate to dementia, not to plaques and tangles",
+        "year": 2013,
+        "doi": "10.1093/brain/awt273",
+        "citedBy": 245,
+        "venue": "Brain"
+      },
+      {
+        "openAlexId": "W2166535945",
+        "title": "Nutritional status of selenium in Alzheimer's disease patients",
+        "year": 2009,
+        "doi": "10.1017/s0007114509992832",
+        "citedBy": 205,
+        "venue": "British Journal Of Nutrition"
+      },
+      {
+        "openAlexId": "W4200438555",
+        "title": "Loss of lamin‐B1 and defective nuclear morphology are hallmarks of astrocyte senescence in vitro and in the aging human hippocampus",
+        "year": 2021,
+        "doi": "10.1111/acel.13521",
+        "citedBy": 204,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2007110702",
+        "title": "Very low levels of education and cognitive reserve: A clinicopathologic study",
+        "year": 2013,
+        "doi": "10.1212/wnl.0b013e3182a08f1b",
+        "citedBy": 201,
+        "venue": "Neurology"
+      },
+      {
+        "openAlexId": "W2103451408",
+        "title": "Brain bank of the Brazilian aging brain study group—a milestone reached and more than 1,600 collected brains",
+        "year": 2006,
+        "doi": "10.1007/s10561-006-9022-z",
+        "citedBy": 200,
+        "venue": "Cell and Tissue Banking"
+      },
+      {
+        "openAlexId": "W2593916083",
+        "title": "Screening for Frailty With the FRAIL Scale: A Comparison With the Phenotype Criteria",
+        "year": 2017,
+        "doi": "10.1016/j.jamda.2017.01.009",
+        "citedBy": 196,
+        "venue": "Journal of the American Medical Directors Association"
+      },
+      {
+        "openAlexId": "W2027084443",
+        "title": "Sexual Dimorphism in the Human Olfactory Bulb: Females Have More Neurons and Glial Cells than Males",
+        "year": 2014,
+        "doi": "10.1371/journal.pone.0111733",
+        "citedBy": 186,
+        "venue": "PLoS ONE"
+      },
+      {
+        "openAlexId": "W1646051457",
+        "title": "Using temporal orientation, category fluency, and word recall for detecting cognitive impairment: the 10‐point cognitive screener (10‐CS)",
+        "year": 2015,
+        "doi": "10.1002/gps.4282",
+        "citedBy": 168,
+        "venue": "International Journal of Geriatric Psychiatry"
+      },
+      {
+        "openAlexId": "W2602399996",
+        "title": "Neuropathological diagnoses and clinical correlates in older adults in Brazil: A cross-sectional study",
+        "year": 2017,
+        "doi": "10.1371/journal.pmed.1002267",
+        "citedBy": 166,
+        "venue": "PLoS Medicine"
+      },
+      {
+        "openAlexId": "W2104170753",
+        "title": "Instrumentos combinados na avaliação de demência em idosos: resultados preliminares",
+        "year": 2003,
+        "doi": "10.1590/s0004-282x2003000400014",
+        "citedBy": 161,
+        "venue": "Arquivos de Neuro-Psiquiatria"
+      },
+      {
+        "openAlexId": "W3081323642",
+        "title": "Delirium and Adverse Outcomes in Hospitalized Patients with COVID ‐19",
+        "year": 2020,
+        "doi": "10.1111/jgs.16803",
+        "citedBy": 160,
+        "venue": "Journal of the American Geriatrics Society"
+      },
+      {
+        "openAlexId": "W2899811388",
+        "title": "Reliability, Validity, and Ability to Identity Fall Status of the Berg Balance Scale, Balance Evaluation Systems Test (BESTest), Mini-BESTest, and Brief-BESTest in Older Adults Who Live in Nursing Homes",
+        "year": 2018,
+        "doi": "10.1519/jpt.0000000000000215",
+        "citedBy": 158,
+        "venue": "Journal of Geriatric Physical Therapy"
+      }
+    ]
+  },
+  "james-w-dennis": {
+    "works": [
+      {
+        "openAlexId": "W2061327866",
+        "title": "β1-6 Branching of Asn-Linked Oligosaccharides Is Directly Associated with Metastasis",
+        "year": 1987,
+        "doi": "10.1126/science.2953071",
+        "citedBy": 1042,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W1541131175",
+        "title": "Negative regulation of T-cell activation and autoimmunity by Mgat5 N-glycosylation",
+        "year": 2001,
+        "doi": "10.1038/35055582",
+        "citedBy": 1016,
+        "venue": "Nature"
+      },
+      {
+        "openAlexId": "W2015049954",
+        "title": "Complex N-Glycan Number and Degree of Branching Cooperate to Regulate Cell Proliferation and Differentiation",
+        "year": 2007,
+        "doi": "10.1016/j.cell.2007.01.049",
+        "citedBy": 1001,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2066545420",
+        "title": "Regulation of Cytokine Receptors by Golgi N-Glycan Processing and Endocytosis",
+        "year": 2004,
+        "doi": "10.1126/science.1102109",
+        "citedBy": 777,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W1995243908",
+        "title": "Glycoprotein glycosylation and cancer progression",
+        "year": 1999,
+        "doi": "10.1016/s0304-4165(99)00167-1",
+        "citedBy": 738,
+        "venue": "Biochimica et Biophysica Acta (BBA) - General Subjects"
+      },
+      {
+        "openAlexId": "W1531421007",
+        "title": "Suppression of tumor growth and metastasis in Mgat5-deficient mice",
+        "year": 2000,
+        "doi": "10.1038/73163",
+        "citedBy": 640,
+        "venue": "Nature Medicine"
+      },
+      {
+        "openAlexId": "W3042118153",
+        "title": "A Genetic Map of the Response to DNA Damage in Human Cells",
+        "year": 2020,
+        "doi": "10.1016/j.cell.2020.05.040",
+        "citedBy": 605,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2058384931",
+        "title": "Metabolism, Cell Surface Organization, and Disease",
+        "year": 2009,
+        "doi": "10.1016/j.cell.2009.12.008",
+        "citedBy": 508,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W2100275703",
+        "title": "Protein glycosylation in development and disease",
+        "year": 1999,
+        "doi": "10.1002/(sici)1521-1878(199905)21:5<412::aid-bies8>3.0.co;2-5",
+        "citedBy": 452,
+        "venue": "BioEssays"
+      },
+      {
+        "openAlexId": "W2034586537",
+        "title": "The hexosamine biosynthetic pathway couples growth factor-induced glutamine uptake to glucose metabolism",
+        "year": 2010,
+        "doi": "10.1101/gad.1985910",
+        "citedBy": 439,
+        "venue": "Genes & Development"
+      },
+      {
+        "openAlexId": "W2157982770",
+        "title": "Beta 1-6 branched oligosaccharides as a marker of tumor progression in human breast and colon neoplasia.",
+        "year": 1991,
+        "doi": null,
+        "citedBy": 423,
+        "venue": "PubMed"
+      },
+      {
+        "openAlexId": "W2098728713",
+        "title": "Interferon Alfacon-1 Plus Corticosteroids in Severe Acute Respiratory Syndrome: A Preliminary Study",
+        "year": 2003,
+        "doi": "10.1001/jama.290.24.3222",
+        "citedBy": 420,
+        "venue": "JAMA"
+      },
+      {
+        "openAlexId": "W2017107299",
+        "title": "Glycosylation, galectins and cellular signaling",
+        "year": 2011,
+        "doi": "10.1016/j.ceb.2011.05.001",
+        "citedBy": 410,
+        "venue": "Current Opinion in Cell Biology"
+      },
+      {
+        "openAlexId": "W2113071839",
+        "title": "Lattices, rafts, and scaffolds: domain regulation of receptor signaling at the plasma membrane",
+        "year": 2009,
+        "doi": "10.1083/jcb.200811059",
+        "citedBy": 396,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2097954680",
+        "title": "The galectin lattice at a glance",
+        "year": 2015,
+        "doi": "10.1242/jcs.151159",
+        "citedBy": 378,
+        "venue": "Journal of Cell Science"
+      },
+      {
+        "openAlexId": "W2093486460",
+        "title": "Temporal regulation of EGF signalling networks by the scaffold protein Shc1",
+        "year": 2013,
+        "doi": "10.1038/nature12308",
+        "citedBy": 313,
+        "venue": "Nature"
+      },
+      {
+        "openAlexId": "W2003879802",
+        "title": "Reduced contact-inhibition and substratum adhesion in epithelial cells expressing GlcNAc-transferase V.",
+        "year": 1995,
+        "doi": "10.1083/jcb.130.2.383",
+        "citedBy": 311,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2039815807",
+        "title": "Fetuin/α2-HS Glycoprotein Is a Transforming Growth Factor-β Type II Receptor Mimic and Cytokine Antagonist",
+        "year": 1996,
+        "doi": "10.1074/jbc.271.22.12755",
+        "citedBy": 299,
+        "venue": "Journal of Biological Chemistry"
+      },
+      {
+        "openAlexId": "W2102265495",
+        "title": "Plasma membrane domain organization regulates EGFR signaling in tumor cells",
+        "year": 2007,
+        "doi": "10.1083/jcb.200611106",
+        "citedBy": 265,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2046971786",
+        "title": "Adaptive Regulation at the Cell Surface by N ‐Glycosylation",
+        "year": 2009,
+        "doi": "10.1111/j.1600-0854.2009.00981.x",
+        "citedBy": 260,
+        "venue": "Traffic"
+      }
+    ]
+  },
+  "stefan-taubert": {
+    "works": [
+      {
+        "openAlexId": "W2002741326",
+        "title": "Lifespan extension by conditions that inhibit translation in Caenorhabditis elegans",
+        "year": 2006,
+        "doi": "10.1111/j.1474-9726.2006.00267.x",
+        "citedBy": 1014,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2144691110",
+        "title": "Binding of c-Myc to chromatin mediates mitogen-induced acetylation of histone H4 and gene activation",
+        "year": 2001,
+        "doi": "10.1101/gad.906601",
+        "citedBy": 561,
+        "venue": "Genes & Development"
+      },
+      {
+        "openAlexId": "W2070399051",
+        "title": "MYC recruits the TIP60 histone acetyltransferase complex to chromatin",
+        "year": 2003,
+        "doi": "10.1038/sj.embor.embor861",
+        "citedBy": 478,
+        "venue": "EMBO Reports"
+      },
+      {
+        "openAlexId": "W2168922008",
+        "title": "A Mediator subunit, MDT-15, integrates regulation of fatty acid metabolism by NHR-49-dependent and -independent pathways in C. elegans",
+        "year": 2006,
+        "doi": "10.1101/gad.1395406",
+        "citedBy": 293,
+        "venue": "Genes & Development"
+      },
+      {
+        "openAlexId": "W2120948678",
+        "title": "E2F-Dependent Histone Acetylation and Recruitment of the Tip60 Acetyltransferase Complex to Chromatin in Late G1",
+        "year": 2004,
+        "doi": "10.1128/mcb.24.10.4546-4556.2004",
+        "citedBy": 285,
+        "venue": "Molecular and Cellular Biology"
+      },
+      {
+        "openAlexId": "W2024106659",
+        "title": "Function of the c-Myc oncoprotein in chromatin remodeling and transcription",
+        "year": 2001,
+        "doi": "10.1016/s0304-419x(01)00020-8",
+        "citedBy": 220,
+        "venue": "Biochimica et Biophysica Acta (BBA) - Reviews on Cancer"
+      },
+      {
+        "openAlexId": "W1972120731",
+        "title": "Activation of the endoplasmic reticulum unfolded protein response by lipid disequilibrium without disturbed proteostasis in vivo",
+        "year": 2014,
+        "doi": "10.1073/pnas.1318262111",
+        "citedBy": 192,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2132100101",
+        "title": "Pleiotropic effects of cAMP on germination, antibiotic biosynthesis and morphological development in Streptomyces coelicolor",
+        "year": 1998,
+        "doi": "10.1046/j.1365-2958.1998.01033.x",
+        "citedBy": 147,
+        "venue": "Molecular Microbiology"
+      },
+      {
+        "openAlexId": "W1890418294",
+        "title": "s-Adenosylmethionine Levels Govern Innate Immunity through Distinct Methylation-Dependent Pathways",
+        "year": 2015,
+        "doi": "10.1016/j.cmet.2015.07.013",
+        "citedBy": 145,
+        "venue": "Cell Metabolism"
+      },
+      {
+        "openAlexId": "W3132066583",
+        "title": "Xenobiotic metabolism and transport in Caenorhabditis elegans",
+        "year": 2021,
+        "doi": "10.1080/10937404.2021.1884921",
+        "citedBy": 143,
+        "venue": "Journal of Toxicology and Environmental Health Part B"
+      },
+      {
+        "openAlexId": "W1986525197",
+        "title": "Coordinate Regulation of Lipid Metabolism by Novel Nuclear Receptor Partnerships",
+        "year": 2012,
+        "doi": "10.1371/journal.pgen.1002645",
+        "citedBy": 121,
+        "venue": "PLoS Genetics"
+      },
+      {
+        "openAlexId": "W2091073857",
+        "title": "The Mediator Subunit MDT-15 Confers Metabolic Adaptation to Ingested Material",
+        "year": 2008,
+        "doi": "10.1371/journal.pgen.1000021",
+        "citedBy": 118,
+        "venue": "PLoS Genetics"
+      },
+      {
+        "openAlexId": "W2107536811",
+        "title": "Functional modularity of nuclear hormone receptors in a Caenorhabditis elegans metabolic gene regulatory network",
+        "year": 2010,
+        "doi": "10.1038/msb.2010.23",
+        "citedBy": 116,
+        "venue": "Molecular Systems Biology"
+      },
+      {
+        "openAlexId": "W1987735513",
+        "title": "Nuclear hormone receptors in nematodes: Evolution and function",
+        "year": 2010,
+        "doi": "10.1016/j.mce.2010.04.021",
+        "citedBy": 113,
+        "venue": "Molecular and Cellular Endocrinology"
+      },
+      {
+        "openAlexId": "W3160890790",
+        "title": "eVITTA: a web-based visualization and inference toolbox for transcriptome analysis",
+        "year": 2021,
+        "doi": "10.1093/nar/gkab366",
+        "citedBy": 98,
+        "venue": "Nucleic Acids Research"
+      },
+      {
+        "openAlexId": "W3018410811",
+        "title": "Stress sensor Ire1 deploys a divergent transcriptional program in response to lipid bilayer stress",
+        "year": 2020,
+        "doi": "10.1083/jcb.201909165",
+        "citedBy": 97,
+        "venue": "The Journal of Cell Biology"
+      },
+      {
+        "openAlexId": "W2793516758",
+        "title": "NHR ‐49/ HNF 4 integrates regulation of fatty acid metabolism with a protective transcriptional response to oxidative stress and fasting",
+        "year": 2018,
+        "doi": "10.1111/acel.12743",
+        "citedBy": 96,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2086004808",
+        "title": "The conserved Mediator subunit MDT‐15 is required for oxidative stress responses in Caenorhabditis elegans",
+        "year": 2013,
+        "doi": "10.1111/acel.12154",
+        "citedBy": 92,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W2967498399",
+        "title": "MDT-15/MED15 permits longevity at low temperature via enhancing lipidostasis and proteostasis",
+        "year": 2019,
+        "doi": "10.1371/journal.pbio.3000415",
+        "citedBy": 74,
+        "venue": "PLoS Biology"
+      },
+      {
+        "openAlexId": "W2810861632",
+        "title": "Activity of translation regulator eukaryotic elongation factor-2 kinase is increased in Parkinson disease brain and its inhibition reduces alpha synuclein toxicity",
+        "year": 2018,
+        "doi": "10.1186/s40478-018-0554-9",
+        "citedBy": 71,
+        "venue": "Acta Neuropathologica Communications"
+      }
+    ]
+  },
+  "karl-riabowol": {
+    "works": [
+      {
+        "openAlexId": "W2060071007",
+        "title": "Heat Shock Is Lethal to Fibroblasts Microinjected with Antibodies Against hsp70",
+        "year": 1988,
+        "doi": "10.1126/science.3175665",
+        "citedBy": 677,
+        "venue": "Science"
+      },
+      {
+        "openAlexId": "W1997389210",
+        "title": "Gender and telomere length: Systematic review and meta-analysis",
+        "year": 2013,
+        "doi": "10.1016/j.exger.2013.12.004",
+        "citedBy": 573,
+        "venue": "Experimental Gerontology"
+      },
+      {
+        "openAlexId": "W2111073993",
+        "title": "REAP: A two minute cell fractionation method",
+        "year": 2010,
+        "doi": "10.1186/1756-0500-3-294",
+        "citedBy": 507,
+        "venue": "BMC Research Notes"
+      },
+      {
+        "openAlexId": "W2040063578",
+        "title": "The cdc2 kinase is a nuclear protein that is essential for mitosis in mammalian cells",
+        "year": 1989,
+        "doi": "10.1016/0092-8674(89)90914-8",
+        "citedBy": 461,
+        "venue": "Cell"
+      },
+      {
+        "openAlexId": "W1989619948",
+        "title": "Monitoring mRNA Expression by Polymerase Chain Reaction: The \"Primer-Dropping\" Method",
+        "year": 1994,
+        "doi": "10.1006/abio.1994.1581",
+        "citedBy": 433,
+        "venue": "Analytical Biochemistry"
+      },
+      {
+        "openAlexId": "W2000805894",
+        "title": "Suppression of the novel growth inhibitor p33ING1 promotes neoplastic transformation",
+        "year": 1996,
+        "doi": "10.1038/ng1296-415",
+        "citedBy": 368,
+        "venue": "Nature Genetics"
+      },
+      {
+        "openAlexId": "W1996966832",
+        "title": "Increased activity of p53 in senescing fibroblasts.",
+        "year": 1995,
+        "doi": "10.1073/pnas.92.18.8348",
+        "citedBy": 362,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2400040529",
+        "title": "The cdk2 kinase is required for the G1-to-S transition in mammalian cells.",
+        "year": 1993,
+        "doi": null,
+        "citedBy": 310,
+        "venue": "PubMed"
+      },
+      {
+        "openAlexId": "W1961919679",
+        "title": "Microinjection of fos-Specific Antibodies Blocks DNA Synthesis in Fibroblast Cells",
+        "year": 1988,
+        "doi": "10.1128/mcb.8.4.1670-1676.1988",
+        "citedBy": 276,
+        "venue": "Molecular and Cellular Biology"
+      },
+      {
+        "openAlexId": "W1520725469",
+        "title": "Paternal age is positively linked to telomere length of children",
+        "year": 2005,
+        "doi": "10.1111/j.1474-9728.2005.00144.x",
+        "citedBy": 256,
+        "venue": "Aging Cell"
+      },
+      {
+        "openAlexId": "W1870828584",
+        "title": "Multiple Sequence Elements of a Single Functional Class Are Required for Cyclic AMP Responsiveness of the Mouse c-fos Promoter",
+        "year": 1989,
+        "doi": "10.1128/mcb.9.10.4272-4281.1989",
+        "citedBy": 246,
+        "venue": "Molecular and Cellular Biology"
+      },
+      {
+        "openAlexId": "W2017994198",
+        "title": "DNA damage-inducible gene p33ING2 negatively regulates cell proliferation through acetylation of p53",
+        "year": 2001,
+        "doi": "10.1073/pnas.161151798",
+        "citedBy": 233,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W1997275472",
+        "title": "Phylogenetic Analysis of the ING Family of PHD Finger Proteins",
+        "year": 2004,
+        "doi": "10.1093/molbev/msh256",
+        "citedBy": 231,
+        "venue": "Molecular Biology and Evolution"
+      },
+      {
+        "openAlexId": "W2104525623",
+        "title": "Transcription factor AP-1 activity is required for initiation of DNA synthesis and is lost during cellular aging.",
+        "year": 1992,
+        "doi": "10.1073/pnas.89.1.157",
+        "citedBy": 209,
+        "venue": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "openAlexId": "W2055069783",
+        "title": "Survivin as a Preferential Target for Cancer Therapy",
+        "year": 2014,
+        "doi": "10.3390/ijms15022494",
+        "citedBy": 206,
+        "venue": "International Journal of Molecular Sciences"
+      },
+      {
+        "openAlexId": "W1880553006",
+        "title": "UV-induced binding of ING1 to PCNA regulates the induction of apoptosis",
+        "year": 2001,
+        "doi": "10.1242/jcs.114.19.3455",
+        "citedBy": 197,
+        "venue": "Journal of Cell Science"
+      },
+      {
+        "openAlexId": "W2063072921",
+        "title": "Different HATS of the ING1 gene family",
+        "year": 2002,
+        "doi": "10.1016/s0962-8924(02)02391-7",
+        "citedBy": 196,
+        "venue": "Trends in Cell Biology"
+      },
+      {
+        "openAlexId": "W2091399085",
+        "title": "Three Yeast Proteins Related to the Human Candidate Tumor Suppressor p33 ING1 Are Associated with Histone Acetyltransferase Activities",
+        "year": 2000,
+        "doi": "10.1128/mcb.20.11.3807-3816.2000",
+        "citedBy": 196,
+        "venue": "Molecular and Cellular Biology"
+      },
+      {
+        "openAlexId": "W2041208268",
+        "title": "The catalytic subunit of cAMP-dependent protein kinase induces expression of genes containing cAMP-responsive enhancer elements",
+        "year": 1988,
+        "doi": "10.1038/336083a0",
+        "citedBy": 196,
+        "venue": "Nature"
+      },
+      {
+        "openAlexId": "W1586159253",
+        "title": "A novel candidate tumor suppressor, ING1, is involved in the regulation of apoptosis.",
+        "year": 1997,
+        "doi": null,
+        "citedBy": 189,
+        "venue": "PubMed"
+      }
+    ]
+  },
+  "matthew-pamenter": {
+    "error": "OpenAlex 400 for A5071728431"
+  },
+  "mylene-aubertin-leheudre": {
+    "error": "OpenAlex 400 for A5079551796"
+  },
+  "jeremy-van-raamsdonk": {
+    "error": "OpenAlex 400 for A5047648680"
+  },
+  "judd-aiken": {
+    "error": "OpenAlex 400 for A5027323609"
+  },
+  "florian-bentzinger": {
+    "error": "OpenAlex 400 for A5039776242"
+  },
+  "claudio-hetz": {
+    "error": "OpenAlex 400 for A5013179031"
+  },
+  "andrea-calixto": {
+    "error": "OpenAlex 400 for A5004004464"
+  },
+  "rebeca-aldunate": {
+    "error": "OpenAlex 400 for A5002325739"
+  },
+  "andrea-slachevsky": {
+    "error": "OpenAlex 400 for A5065705399"
+  },
+  "felipe-court": {
+    "error": "OpenAlex 400 for A5031468759"
+  },
+  "miguel-concha": {
+    "error": "OpenAlex 400 for A5039484998"
+  },
+  "yidong-shen": {
+    "error": "OpenAlex 400 for A5102819706"
+  },
+  "ying-liu": {
+    "error": "OpenAlex 400 for A5100414285"
+  },
+  "philipp-khaitovich": {
+    "error": "OpenAlex 400 for A5044447616"
+  },
+  "manlio-vinciguerra": {
+    "error": "OpenAlex 400 for A5069528663"
+  },
+  "martin-reichard": {
+    "error": "OpenAlex 400 for A5071916745"
+  },
+  "morten-scheibye-knudsen": {
+    "error": "OpenAlex 400 for A5069851925"
+  },
+  "vilhelm-bohr": {
+    "error": "OpenAlex 400 for A5089917586"
+  },
+  "martin-lauritzen": {
+    "error": "OpenAlex 400 for A5018122030"
+  },
+  "simon-holst-bekker-jensen": {
+    "error": "OpenAlex 400 for A5063029794"
+  },
+  "lene-juel-rasmussen": {
+    "error": "OpenAlex 400 for A5075856075"
+  },
+  "ian-david-hickson": {
+    "error": "OpenAlex 400 for A5085921889"
+  },
+  "rudi-westendorp": {
+    "error": "OpenAlex 400 for A5036896719"
+  },
+  "andres-lopez-contreras": {
+    "error": "OpenAlex 400 for A5072464699"
+  },
+  "sara-wickstrom": {
+    "error": "OpenAlex 400 for A5039376687"
+  },
+  "pekka-katajisto": {
+    "error": "OpenAlex 400 for A5012423760"
+  },
+  "hugo-aguilaniu": {
+    "error": "OpenAlex 400 for A5033838889"
+  },
+  "guido-kroemer": {
+    "error": "OpenAlex 400 for A5075296559"
+  },
+  "oliver-bischof": {
+    "error": "OpenAlex 400 for A5060528905"
+  },
+  "capucine-trollet": {
+    "error": "OpenAlex 400 for A5065046423"
+  },
+  "vincent-mouly": {
+    "error": "OpenAlex 400 for A5079515898"
+  },
+  "shahragim-tajbakhsh": {
+    "error": "OpenAlex 400 for A5003450706"
+  },
+  "gillian-butler-browne": {
+    "error": "OpenAlex 400 for A5057238068"
+  },
+  "gilles-charvin": {
+    "error": "OpenAlex 400 for A5083225830"
+  },
+  "adam-antebi": {
+    "error": "OpenAlex 400 for A5036663290"
+  },
+  "linda-partridge": {
+    "error": "OpenAlex 400 for A5059311261"
+  },
+  "martin-denzel": {
+    "error": "OpenAlex 400 for A5089776656"
+  },
+  "dario-valenzano": {
+    "error": "OpenAlex 400 for A5078075534"
+  },
+  "della-david": {
+    "error": "OpenAlex 400 for A5081218491"
+  },
+  "shahaf-peleg": {
+    "error": "OpenAlex 400 for A5026579039"
+  },
+  "bjorn-schumacher": {
+    "error": "OpenAlex 400 for A5157792740"
+  },
+  "thorsten-hoppe": {
+    "error": "OpenAlex 400 for A5079367986"
+  },
+  "jan-hoeijmakers": {
+    "error": "OpenAlex 400 for A5052209499"
+  },
+  "christoph-englert": {
+    "error": "OpenAlex 400 for A5028310893"
+  },
+  "maria-ermolaeva": {
+    "error": "OpenAlex 400 for A5020945421"
+  },
+  "steve-hoffmann": {
+    "error": "OpenAlex 400 for A5070930800"
+  },
+  "helen-morrison": {
+    "error": "OpenAlex 400 for A5009607061"
+  },
+  "francesco-neri": {
+    "error": "OpenAlex 400 for A5068535122"
+  },
+  "k-lenhard-rudolph": {
+    "error": "OpenAlex 400 for A5053296448"
+  },
+  "julia-von-maltzahn": {
+    "error": "OpenAlex 400 for A5020019518"
+  },
+  "zhao-qi-wang": {
+    "error": "OpenAlex 400 for A5100613098"
+  },
+  "james-bruce-stewart": {
+    "error": "OpenAlex 400 for A5017635714"
+  },
+  "james-adjaye": {
+    "error": "OpenAlex 400 for A5063828019"
+  },
+  "alessandro-cellerino": {
+    "error": "OpenAlex 400 for A5037620435"
+  },
+  "manja-marz": {
+    "error": "OpenAlex 400 for A5041475009"
+  },
+  "cristina-gonzalez-estevez": {
+    "error": "OpenAlex 400 for A5013102982"
+  },
+  "ralf-baumeister": {
+    "error": "OpenAlex 400 for A5053004770"
+  },
+  "holger-bierhoff": {
+    "error": "OpenAlex 400 for A5059411102"
+  },
+  "heinrich-jasper": {
+    "error": "OpenAlex 400 for A5063179526"
+  },
+  "reinier-boon": {
+    "error": "OpenAlex 400 for A5016611690"
+  }
+}
