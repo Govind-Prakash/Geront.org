@@ -1,0 +1,179 @@
+// Fuzzy matching helpers for joining our curated datasets
+// at build time. All pure functions — no runtime side effects.
+
+import type { Researcher } from "@/data/researchers";
+import type { Lab } from "@/data/labs";
+import type { Institute } from "@/data/institutes";
+import type { Company } from "@/data/companies";
+import type { Trial } from "@/data/trials";
+import type { Clock } from "@/data/clocks";
+import type { Dataset } from "@/data/datasets";
+
+// ---------- Tokenization ----------
+
+const STOPWORDS = new Set([
+  "the", "of", "for", "and", "on", "in", "at", "to", "a", "an",
+  "institute", "center", "centre", "university", "college", "school",
+  "research", "laboratory", "lab", "department", "dept",
+]);
+
+function tokenize(s: string): Set<string> {
+  return new Set(
+    s
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}\s]/gu, " ")
+      .split(/\s+/)
+      .filter((t) => t.length > 1 && !STOPWORDS.has(t))
+  );
+}
+
+function tokenOverlap(a: string, b: string): number {
+  const ta = tokenize(a);
+  const tb = tokenize(b);
+  if (!ta.size || !tb.size) return 0;
+  let hits = 0;
+  for (const t of ta) if (tb.has(t)) hits++;
+  return hits / Math.min(ta.size, tb.size);
+}
+
+// ---------- Researchers → Institute ----------
+
+const AFFILIATION_MATCH_THRESHOLD = 0.5;
+
+export function matchResearchersByAffiliation(
+  institute: Institute,
+  researchers: Researcher[]
+): Researcher[] {
+  return researchers.filter((r) => {
+    if (!r.affiliation) return false;
+    return tokenOverlap(r.affiliation, institute.name) >= AFFILIATION_MATCH_THRESHOLD;
+  });
+}
+
+// ---------- Labs → Institute ----------
+
+export function matchLabsByInstitute(
+  institute: Institute,
+  labs: Lab[]
+): Lab[] {
+  return labs.filter((l) => tokenOverlap(l.institute, institute.name) >= AFFILIATION_MATCH_THRESHOLD);
+}
+
+// ---------- Researchers → Institute (reverse: find the institute for a researcher) ----------
+
+export function findInstituteForResearcher(
+  researcher: Researcher,
+  institutes: Institute[]
+): Institute | null {
+  if (!researcher.affiliation) return null;
+  let best: Institute | null = null;
+  let bestScore = 0;
+  for (const inst of institutes) {
+    const score = tokenOverlap(researcher.affiliation, inst.name);
+    if (score > bestScore && score >= AFFILIATION_MATCH_THRESHOLD) {
+      best = inst;
+      bestScore = score;
+    }
+  }
+  return best;
+}
+
+// ---------- Topic → Entities ----------
+
+// Lightweight synonym expansion so "senolytics" also matches "senescence"
+const TOPIC_SYNONYMS: Record<string, string[]> = {
+  senolytics: ["senolytic", "senescence", "senescent", "sasp"],
+  "epigenetic-clocks": ["epigenetic clock", "aging clock", "dnam", "horvath", "grimage", "phenoage", "dunedinpace", "methylation age"],
+  "cellular-reprogramming": ["reprogramming", "yamanaka", "ipsc", "oskm", "osk"],
+  "mtor-rapamycin": ["mtor", "rapamycin", "sirolimus", "torc1"],
+  "nad-metabolism": ["nad+", "nad", "nmn", "nicotinamide", "nr ", "sirtuin"],
+  autophagy: ["autophagy", "mitophagy", "lc3"],
+  sasp: ["sasp", "secretory phenotype", "senescence-associated"],
+  "telomere-biology": ["telomere", "telomerase"],
+  "mitochondrial-dysfunction": ["mitochondria", "mitochondrial", "mitochond", "mtdna"],
+  "hallmarks-of-aging": ["hallmarks of aging", "hallmark"],
+  "stem-cell-exhaustion": ["stem cell", "stem cells", "regenerat"],
+  proteostasis: ["proteostasis", "protein homeostasis", "chaperone", "upr"],
+  "crispr-geroscience": ["crispr", "gene editing", "gene therapy"],
+  centenarians: ["centenarian", "exceptional longevity", "supercentenarian"],
+  "metformin-geroscience": ["metformin", "tame"],
+};
+
+export function matchByTopic<T extends { focus?: string } | { intervention?: string; outcome?: string } | { purpose?: string } | { modality?: string }>(
+  items: T[],
+  topicSlug: string,
+  topicName: string
+): T[] {
+  const hay = [...(TOPIC_SYNONYMS[topicSlug] ?? []), topicName].map((s) => s.toLowerCase());
+  return items.filter((item) => {
+    const combined = [
+      (item as { focus?: string }).focus ?? "",
+      (item as { intervention?: string }).intervention ?? "",
+      (item as { outcome?: string }).outcome ?? "",
+      (item as { purpose?: string }).purpose ?? "",
+      (item as { modality?: string }).modality ?? "",
+    ]
+      .join(" ")
+      .toLowerCase();
+    return hay.some((h) => combined.includes(h));
+  });
+}
+
+// Specialised: researchers → topic (checks focus field)
+export function matchResearchersByTopic(
+  researchers: Researcher[],
+  topicSlug: string,
+  topicName: string
+): Researcher[] {
+  return matchByTopic(researchers, topicSlug, topicName) as Researcher[];
+}
+
+export function matchLabsByTopic(
+  labs: Lab[],
+  topicSlug: string,
+  topicName: string
+): Lab[] {
+  return matchByTopic(labs, topicSlug, topicName) as Lab[];
+}
+
+export function matchCompaniesByTopic(
+  companies: Company[],
+  topicSlug: string,
+  topicName: string
+): Company[] {
+  return matchByTopic(companies, topicSlug, topicName) as Company[];
+}
+
+export function matchTrialsByTopic(
+  trials: Trial[],
+  topicSlug: string,
+  topicName: string
+): Trial[] {
+  return matchByTopic(trials, topicSlug, topicName) as Trial[];
+}
+
+export function matchClocksByTopic(
+  clocks: Clock[],
+  topicSlug: string,
+  topicName: string
+): Clock[] {
+  return matchByTopic(clocks, topicSlug, topicName) as Clock[];
+}
+
+export function matchDatasetsByTopic(
+  datasets: Dataset[],
+  topicSlug: string,
+  topicName: string
+): Dataset[] {
+  return matchByTopic(datasets, topicSlug, topicName) as Dataset[];
+}
+
+// ---------- Ranking ----------
+
+export function sortByPubs<T extends { pubCount?: number }>(items: T[]): T[] {
+  return [...items].sort((a, b) => (b.pubCount ?? 0) - (a.pubCount ?? 0));
+}
+
+export function topN<T>(items: T[], n: number): T[] {
+  return items.slice(0, n);
+}

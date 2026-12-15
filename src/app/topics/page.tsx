@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TOPICS } from "@/data/topics";
 
@@ -9,21 +10,27 @@ export default function Page() {
       <SectionHeader
         eyebrow="Discover"
         title="Research Topics"
-        description="The taxonomy underlying the research graph. Each topic links to the researchers, labs, papers, clocks, trials, and companies working on it."
+        description="The taxonomy underlying the research graph. Each topic aggregates the researchers, labs, companies, trials, clocks, and datasets working on it."
         count={`${TOPICS.length} topics`}
       />
 
       <div className="mt-10 grid gap-5 md:grid-cols-2">
         {TOPICS.map((t) => (
-          <article
+          <Link
             key={t.slug}
-            className="rounded-xl border border-zinc-200 dark:border-zinc-800 p-6 hover:border-rose-500/60 transition-colors"
+            href={`/topics/${t.slug}`}
+            className="group block rounded-xl border border-zinc-200 dark:border-zinc-800 p-6 hover:border-rose-500/60 transition-colors"
           >
-            <h3 className="font-display text-2xl tracking-tight">{t.name}</h3>
+            <div className="flex items-start justify-between gap-3">
+              <h3 className="font-display text-2xl tracking-tight">{t.name}</h3>
+              <span className="text-zinc-400 group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors text-lg leading-none">
+                →
+              </span>
+            </div>
             <p className="mt-1 text-sm font-medium text-rose-600 dark:text-rose-400">
               {t.tagline}
             </p>
-            <p className="mt-3 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+            <p className="mt-3 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed line-clamp-3">
               {t.description}
             </p>
             <div className="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
@@ -41,7 +48,7 @@ export default function Page() {
                 ))}
               </div>
             </div>
-          </article>
+          </Link>
         ))}
       </div>
     </div>
