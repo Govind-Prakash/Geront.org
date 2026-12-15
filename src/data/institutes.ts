@@ -5,6 +5,7 @@ export type Institute = {
   country: string;
   lat: number;
   lng: number;
+  type?: "academic" | "industry" | "government"; // default academic
 };
 
 export const INSTITUTES: Institute[] = [
@@ -99,4 +100,39 @@ export const INSTITUTES: Institute[] = [
   { slug: "princeton-university-lewis-sigler-institute", name: "Princeton University (Lewis-Sigler Institute)", city: "Princeton", country: "USA", lat: 40.345441, lng: -74.655866 },
   { slug: "ut-southwestern-medical-center", name: "UT Southwestern Medical Center", city: "Dallas", country: "USA", lat: 32.811963, lng: -96.837534 },
   { slug: "massachusetts-general-hospital-aging-alzheimer-r", name: "Massachusetts General Hospital (Aging & Alzheimer research)", city: "Boston", country: "USA", lat: 42.363198, lng: -71.068772 },
+
+  // International academic additions (Asia / Latin America / Middle East / Africa / Europe gaps)
+  { slug: "peking-aging", name: "Peking University Center for Healthy Aging and Development", city: "Beijing", country: "China", lat: 39.9880, lng: 116.3062 },
+  { slug: "cas-sinh", name: "Chinese Academy of Sciences — Shanghai Institute of Nutrition and Health", city: "Shanghai", country: "China", lat: 31.1952, lng: 121.4237 },
+  { slug: "hkust-aging", name: "Hong Kong University of Science and Technology — Aging neuroscience", city: "Hong Kong", country: "Hong Kong", lat: 22.3364, lng: 114.2655 },
+  { slug: "kribb-aging", name: "Korea Research Institute of Bioscience and Biotechnology (Aging)", city: "Daejeon", country: "South Korea", lat: 36.4383, lng: 127.3900 },
+  { slug: "snu-aging", name: "Seoul National University — Aging Research Center", city: "Seoul", country: "South Korea", lat: 37.4596, lng: 126.9519 },
+  { slug: "iisc-neuro-aging", name: "Indian Institute of Science — Centre for Neuroscience (Aging)", city: "Bangalore", country: "India", lat: 13.0219, lng: 77.5671 },
+  { slug: "tifr-aging", name: "Tata Institute of Fundamental Research — Neuroscience of Aging", city: "Mumbai", country: "India", lat: 19.0001, lng: 72.8017 },
+  { slug: "aiims-dementia", name: "AIIMS Delhi — Centre for Dementia and Aging", city: "New Delhi", country: "India", lat: 28.5672, lng: 77.2100 },
+  { slug: "aphrc-aging", name: "African Population and Health Research Center — Aging Programme", city: "Nairobi", country: "Kenya", lat: -1.2638, lng: 36.8077 },
+  { slug: "unicamp-aging", name: "UNICAMP — Center for Ageing Biology (OCRC/CPG)", city: "Campinas", country: "Brazil", lat: -22.8196, lng: -47.0691 },
+  { slug: "universidad-chile-neurodeg", name: "Universidad de Chile — Center for Neurodegenerative Diseases", city: "Santiago", country: "Chile", lat: -33.4569, lng: -70.6483 },
+  { slug: "weizmann", name: "Weizmann Institute of Science (Aging research)", city: "Rehovot", country: "Israel", lat: 31.9070, lng: 34.8094 },
+  { slug: "imba-vienna", name: "IMBA Vienna — Institute of Molecular Biotechnology (Aging)", city: "Vienna", country: "Austria", lat: 48.2335, lng: 16.4215 },
+  { slug: "irb-barcelona", name: "IRB Barcelona — Institute for Research in Biomedicine (Aging programs)", city: "Barcelona", country: "Spain", lat: 41.3860, lng: 2.1948 },
+  { slug: "edinburgh-ccace", name: "University of Edinburgh — Centre for Cognitive Ageing and Cognitive Epidemiology", city: "Edinburgh", country: "UK", lat: 55.9445, lng: -3.1878 },
+  { slug: "maastricht-aging", name: "Maastricht University — Centre for Ageing Research", city: "Maastricht", country: "Netherlands", lat: 50.8451, lng: 5.6806 },
+  { slug: "kaust-aging", name: "King Abdullah University of Science and Technology — Aging programs", city: "Thuwal", country: "Saudi Arabia", lat: 22.3094, lng: 39.1024 },
+
+  // Industry research groups — in-house research arms of longevity biotechs.
+  // Kept as institutes with type: "industry" so they appear in the map and
+  // are grouped separately on the /institutes page.
+  { slug: "altos-cambridge", name: "Altos Labs — Cambridge Institute of Science", city: "Cambridge", country: "UK", lat: 52.2070, lng: 0.0974, type: "industry" },
+  { slug: "altos-sanfrancisco", name: "Altos Labs — Bay Area Institute of Science", city: "San Francisco", country: "USA", lat: 37.7749, lng: -122.4194, type: "industry" },
+  { slug: "altos-sandiego", name: "Altos Labs — San Diego Institute of Science", city: "San Diego", country: "USA", lat: 32.8731, lng: -117.2159, type: "industry" },
+  { slug: "calico-labs", name: "Calico Life Sciences — Research Labs", city: "South San Francisco", country: "USA", lat: 37.6577, lng: -122.4064, type: "industry" },
+  { slug: "newlimit-research", name: "NewLimit — Research", city: "San Francisco", country: "USA", lat: 37.7858, lng: -122.3954, type: "industry" },
+  { slug: "retro-research", name: "Retro Biosciences — Research Labs", city: "Redwood City", country: "USA", lat: 37.4852, lng: -122.2364, type: "industry" },
+  { slug: "loyal-research", name: "Loyal — Research", city: "San Francisco", country: "USA", lat: 37.7749, lng: -122.4194, type: "industry" },
+  { slug: "bioage-research", name: "BioAge Labs — Research", city: "Richmond", country: "USA", lat: 37.9358, lng: -122.3477, type: "industry" },
+  { slug: "shift-cambridge", name: "Shift Bioscience — Research", city: "Cambridge", country: "UK", lat: 52.2053, lng: 0.1218, type: "industry" },
+  { slug: "rejuvenate-research", name: "Rejuvenate Bio — Research", city: "San Diego", country: "USA", lat: 32.8812, lng: -117.2340, type: "industry" },
+  { slug: "insilico-research", name: "Insilico Medicine — Research Labs", city: "Hong Kong", country: "Hong Kong", lat: 22.3193, lng: 114.1694, type: "industry" },
+  { slug: "spring-discovery", name: "Spring Discovery — Research", city: "Oakland", country: "USA", lat: 37.8044, lng: -122.2712, type: "industry" },
 ];

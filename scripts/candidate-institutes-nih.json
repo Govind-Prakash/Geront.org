@@ -29,17 +29,17 @@
       },
       {
         "code": "P01",
+        "title": "Mechanisms of Bladder Cancer Development and Its Therapeutic Vulnerabilities to Preventive and Interventive Therapy.",
+        "num": "P01CA296429"
+      },
+      {
+        "code": "P01",
         "title": "Project 2: The Role of Nuclear Receptors Signaling in Bladder Cancer",
         "num": "P01CA296429"
       },
       {
         "code": "P01",
         "title": "Project 3: Identifying Molecular Vulnerabilities to Improve Interferon Gene Therapy in Bladder Cancer",
-        "num": "P01CA296429"
-      },
-      {
-        "code": "P01",
-        "title": "Mechanisms of Bladder Cancer Development and Its Therapeutic Vulnerabilities to Preventive and Interventive Therapy.",
         "num": "P01CA296429"
       },
       {
@@ -69,17 +69,17 @@
       },
       {
         "code": "P01",
+        "title": "InHANCE: Imaging Innovation for Head And Neck Cancer Evaluation & Treatment Delivery",
+        "num": "P01CA278716"
+      },
+      {
+        "code": "P01",
         "title": "Project 3: InHANCE: Fibrosis Imaging Biomarkers of Radiation: An Orphan Drug Study to Evaluate REduction of SeVERity of Symptoms in a Randomized Evaluative Trial (FIBRO2SE-REVERSE)",
         "num": "P01CA278716"
       },
       {
         "code": "P01",
         "title": "Project 2: InHANCE: Radiation Associated Dysphagia",
-        "num": "P01CA278716"
-      },
-      {
-        "code": "P01",
-        "title": "InHANCE: Imaging Innovation for Head And Neck Cancer Evaluation & Treatment Delivery",
         "num": "P01CA278716"
       },
       {
@@ -109,6 +109,11 @@
       },
       {
         "code": "P01",
+        "title": "OPC SURVIVOR: Optimizing OroPharyngeal Cancer SURVIVORship",
+        "num": "P01CA285249"
+      },
+      {
+        "code": "P01",
         "title": "Core A: Administrative",
         "num": "P01CA285249"
       },
@@ -119,27 +124,22 @@
       },
       {
         "code": "P01",
-        "title": "OPC SURVIVOR: Optimizing OroPharyngeal Cancer SURVIVORship",
-        "num": "P01CA285249"
-      },
-      {
-        "code": "P01",
         "title": "Core C: Patient-Reported Outcomes & Function (PROF)",
         "num": "P01CA285249"
       },
       {
         "code": "P01",
         "title": "Core C: Patient-Reported Outcomes & Function (PROF)",
-        "num": "P01CA285249"
-      },
-      {
-        "code": "P01",
-        "title": "Core B: Clinical Informatics & Analytics",
         "num": "P01CA285249"
       },
       {
         "code": "P01",
         "title": "Project 3: OPC-RAD",
+        "num": "P01CA285249"
+      },
+      {
+        "code": "P01",
+        "title": "Core B: Clinical Informatics & Analytics",
         "num": "P01CA285249"
       },
       {
@@ -689,17 +689,12 @@
       },
       {
         "code": "P01",
-        "title": "Core C: Mouse and Cell Phenotyping Core",
-        "num": "P01HL169188"
-      },
-      {
-        "code": "P01",
         "title": "Crosstalk between profibrotic monocyte-derived macrophages and T cells in the pathobiology of CLAD",
         "num": "P01HL169188"
       },
       {
         "code": "P01",
-        "title": "Core A: Administrative Core",
+        "title": "Core C: Mouse and Cell Phenotyping Core",
         "num": "P01HL169188"
       },
       {
@@ -710,6 +705,11 @@
       {
         "code": "P01",
         "title": "Mitochondrial integrated stress response and lung allograft dysfunction",
+        "num": "P01HL169188"
+      },
+      {
+        "code": "P01",
+        "title": "Core A: Administrative Core",
         "num": "P01HL169188"
       },
       {
@@ -934,22 +934,17 @@
       },
       {
         "code": "P01",
-        "title": "Administrative Core",
-        "num": "P01AI179570"
-      },
-      {
-        "code": "P01",
         "title": "Subjects and Samples Core",
         "num": "P01AI179570"
       },
       {
         "code": "P01",
-        "title": "Illuminating pediatric immunology through genetics",
+        "title": "Administrative Core",
         "num": "P01AI179570"
       },
       {
         "code": "P01",
-        "title": "Immune trajectories across the first year of life",
+        "title": "Illuminating pediatric immunology through genetics",
         "num": "P01AI179570"
       },
       {
@@ -960,6 +955,11 @@
       {
         "code": "P01",
         "title": "Pediatric immune set points",
+        "num": "P01AI179570"
+      },
+      {
+        "code": "P01",
+        "title": "Immune trajectories across the first year of life",
         "num": "P01AI179570"
       },
       {
@@ -1189,7 +1189,7 @@
       },
       {
         "code": "P01",
-        "title": "Core B: Computational Genomics Core",
+        "title": "Project 1: Role of emergency myelopoiesis as a driver of clonal evolution in AML",
         "num": "P01CA285250"
       },
       {
@@ -1199,7 +1199,7 @@
       },
       {
         "code": "P01",
-        "title": "Project 1: Role of emergency myelopoiesis as a driver of clonal evolution in AML",
+        "title": "Core B: Computational Genomics Core",
         "num": "P01CA285250"
       },
       {
@@ -1354,17 +1354,17 @@
       },
       {
         "code": "P01",
+        "title": "Advancing Hormone Therapy for Endometrial Cancer",
+        "num": "P01CA278735"
+      },
+      {
+        "code": "P01",
         "title": "Evaluating the potential of progestins to promote the development or progression of mammary tumors",
         "num": "P01CA278735"
       },
       {
         "code": "P01",
         "title": "Administrative Core",
-        "num": "P01CA278735"
-      },
-      {
-        "code": "P01",
-        "title": "Advancing Hormone Therapy for Endometrial Cancer",
         "num": "P01CA278735"
       },
       {
@@ -1574,12 +1574,12 @@
       },
       {
         "code": "P01",
-        "title": "Advanced Imaging and Computational Approaches",
+        "title": "Mechanisms of Replication Stress Tolerance in SCLC",
         "num": "P01CA288368"
       },
       {
         "code": "P01",
-        "title": "Mechanisms of Replication Stress Tolerance in SCLC",
+        "title": "Advanced Imaging and Computational Approaches",
         "num": "P01CA288368"
       },
       {
@@ -1609,6 +1609,11 @@
       },
       {
         "code": "P01",
+        "title": "Investigating and Targeting Replication Stress in  Small Cell Lung Cancer",
+        "num": "P01CA288368"
+      },
+      {
+        "code": "P01",
         "title": "Administrative Core",
         "num": "P01CA288368"
       },
@@ -1620,11 +1625,6 @@
       {
         "code": "P01",
         "title": "Replication Stress Sensing and Signaling Defects in SCLC",
-        "num": "P01CA288368"
-      },
-      {
-        "code": "P01",
-        "title": "Investigating and Targeting Replication Stress in  Small Cell Lung Cancer",
         "num": "P01CA288368"
       },
       {
@@ -1724,17 +1724,17 @@
       },
       {
         "code": "P01",
-        "title": "Project 2 - Epigenetic Drivers of Lineage Plasticity in Lung Cancer",
-        "num": "P01CA295524"
-      },
-      {
-        "code": "P01",
         "title": "Administrative Core",
         "num": "P01CA295524"
       },
       {
         "code": "P01",
         "title": "Project 1 - Epigenetic Control of Normal and Malignant Neuroendocrine Differentiation",
+        "num": "P01CA295524"
+      },
+      {
+        "code": "P01",
+        "title": "Project 2 - Epigenetic Drivers of Lineage Plasticity in Lung Cancer",
         "num": "P01CA295524"
       },
       {
@@ -2219,17 +2219,17 @@
       },
       {
         "code": "P01",
-        "title": "Identifying causal gene programs for vascular disease using high throughput CRISPR genomics",
-        "num": "P01HL180323"
-      },
-      {
-        "code": "P01",
         "title": "Administrative Core",
         "num": "P01HL180323"
       },
       {
         "code": "P01",
         "title": "Scientific Core: CRISPRi mouse husbandry and AAV delivery",
+        "num": "P01HL180323"
+      },
+      {
+        "code": "P01",
+        "title": "Identifying causal gene programs for vascular disease using high throughput CRISPR genomics",
         "num": "P01HL180323"
       },
       {
@@ -2459,11 +2459,6 @@
       },
       {
         "code": "P01",
-        "title": "Regulation of BRCA-dependent Genome Repair via the 53BP1 Axis",
-        "num": "P01CA275717"
-      },
-      {
-        "code": "P01",
         "title": "Admin Core:  Regulation of BRCA-dependent Genome Repair via the 53BP1 Axis",
         "num": "P01CA275717"
       },
@@ -2474,12 +2469,17 @@
       },
       {
         "code": "P01",
-        "title": "Project 2: BRCA1-dependent DNA End Resection and Regulation via the 53BP1 Axis",
+        "title": "Regulation of BRCA-dependent Genome Repair via the 53BP1 Axis",
         "num": "P01CA275717"
       },
       {
         "code": "P01",
         "title": "Core 3: Structural Biology and Biophysics (SBB) Core",
+        "num": "P01CA275717"
+      },
+      {
+        "code": "P01",
+        "title": "Project 2: BRCA1-dependent DNA End Resection and Regulation via the 53BP1 Axis",
         "num": "P01CA275717"
       },
       {
@@ -2504,17 +2504,17 @@
       },
       {
         "code": "P01",
+        "title": "Regulation of BRCA-dependent Genome Repair via the 53BP1 Axis",
+        "num": "P01CA275717"
+      },
+      {
+        "code": "P01",
         "title": "Project 1:  Role of DYNLL1 in the 53BP1 Axis of HDR Regulation",
         "num": "P01CA275717"
       },
       {
         "code": "P01",
         "title": "Core 2: Chromosome Replication and Analysis (CRA) Core",
-        "num": "P01CA275717"
-      },
-      {
-        "code": "P01",
-        "title": "Regulation of BRCA-dependent Genome Repair via the 53BP1 Axis",
         "num": "P01CA275717"
       },
       {
@@ -2709,7 +2709,12 @@
       },
       {
         "code": "P30",
-        "title": "Genomic and Molecular Biology (GMB)",
+        "title": "Immune Monitoring and Flow Cytometry (IMFC)",
+        "num": "P30CA023108"
+      },
+      {
+        "code": "P30",
+        "title": "Clinical Protocol and Data Management (CPDM)",
         "num": "P30CA023108"
       },
       {
@@ -2734,12 +2739,7 @@
       },
       {
         "code": "P30",
-        "title": "Immune Monitoring and Flow Cytometry (IMFC)",
-        "num": "P30CA023108"
-      },
-      {
-        "code": "P30",
-        "title": "Clinical Protocol and Data Management (CPDM)",
+        "title": "Genomic and Molecular Biology (GMB)",
         "num": "P30CA023108"
       }
     ]
@@ -2834,17 +2834,17 @@
       },
       {
         "code": "P01",
+        "title": "Leveraging Observational (Real World) Data to Advance Precision Oncology",
+        "num": "P01CA275746"
+      },
+      {
+        "code": "P01",
         "title": "Administrative Core",
         "num": "P01CA275746"
       },
       {
         "code": "P01",
         "title": "Core A: Curation and Statistical Analysis Core",
-        "num": "P01CA275746"
-      },
-      {
-        "code": "P01",
-        "title": "Leveraging Observational (Real World) Data to Advance Precision Oncology",
         "num": "P01CA275746"
       },
       {
@@ -2889,11 +2889,6 @@
       },
       {
         "code": "P01",
-        "title": "Improving causal inference in Alzheimer's Disease prevention research on modifiable risk factors: the Triangulation of Innovative Methods to EndAD (TIME-AD) project",
-        "num": "P01AG082653"
-      },
-      {
-        "code": "P01",
         "title": "Core A: Administrative Core",
         "num": "P01AG082653"
       },
@@ -2910,6 +2905,11 @@
       {
         "code": "P01",
         "title": "Project 3: Prevention and Treatment of Hearing and Vision Impairments for Reducing AD/ADRD risk",
+        "num": "P01AG082653"
+      },
+      {
+        "code": "P01",
+        "title": "Improving causal inference in Alzheimer's Disease prevention research on modifiable risk factors: the Triangulation of Innovative Methods to EndAD (TIME-AD) project",
         "num": "P01AG082653"
       },
       {
@@ -2949,17 +2949,17 @@
       },
       {
         "code": "P01",
+        "title": "Core D: Cognition, Exposure, and Covariates (CEC) Data Core",
+        "num": "P01AG082653"
+      },
+      {
+        "code": "P01",
         "title": "Core B: Analytics Core",
         "num": "P01AG082653"
       },
       {
         "code": "P01",
         "title": "Equity and Dissemination Core",
-        "num": "P01AG082653"
-      },
-      {
-        "code": "P01",
-        "title": "Core D: Cognition, Exposure, and Covariates (CEC) Data Core",
         "num": "P01AG082653"
       }
     ]
@@ -3374,17 +3374,17 @@
       },
       {
         "code": "P30",
+        "title": "Georgetown University Lombardi Comprehensive Cancer Center Support Grant",
+        "num": "P30CA051008"
+      },
+      {
+        "code": "P30",
         "title": "Cancer Cell Biology Program",
         "num": "P30CA051008"
       },
       {
         "code": "P30",
         "title": "Shared Resource Management",
-        "num": "P30CA051008"
-      },
-      {
-        "code": "P30",
-        "title": "Georgetown University Lombardi Comprehensive Cancer Center Support Grant",
         "num": "P30CA051008"
       },
       {
@@ -3479,12 +3479,12 @@
       },
       {
         "code": "P01",
-        "title": "Project 1: Care Integration for Patients with Cancer Treated in Health Systems",
+        "title": "Project 3: Care Integration for Patients with Cancer Receiving Post-Acute Care and Hospice",
         "num": "P01CA281850"
       },
       {
         "code": "P01",
-        "title": "Project 3: Care Integration for Patients with Cancer Receiving Post-Acute Care and Hospice",
+        "title": "Project 1: Care Integration for Patients with Cancer Treated in Health Systems",
         "num": "P01CA281850"
       },
       {
@@ -3579,12 +3579,12 @@
       },
       {
         "code": "P01",
-        "title": "Project 2 Bacterial determinants of host adaptation and evolutionary success",
+        "title": "Core B Computational Modeling and Analysis",
         "num": "P01AI181898"
       },
       {
         "code": "P01",
-        "title": "Core B Computational Modeling and Analysis",
+        "title": "Project 2 Bacterial determinants of host adaptation and evolutionary success",
         "num": "P01AI181898"
       }
     ]
@@ -3849,12 +3849,12 @@
       },
       {
         "code": "P01",
-        "title": "Administrative Core",
+        "title": "Modulation of the immune response to B cell lineage-based immunization by other immune interventions administered in infancy",
         "num": "P01AI189362"
       },
       {
         "code": "P01",
-        "title": "Modulation of the immune response to B cell lineage-based immunization by other immune interventions administered in infancy",
+        "title": "Administrative Core",
         "num": "P01AI189362"
       },
       {
@@ -3919,7 +3919,7 @@
       },
       {
         "code": "P01",
-        "title": "Immunology of Post-Treatment Lyme Disease Syndrome",
+        "title": "Epidemiology of Post-Treatment Lyme Disease Syndrome",
         "num": "P01AI181934"
       },
       {
@@ -3929,7 +3929,7 @@
       },
       {
         "code": "P01",
-        "title": "Epidemiology of Post-Treatment Lyme Disease Syndrome",
+        "title": "Immunology of Post-Treatment Lyme Disease Syndrome",
         "num": "P01AI181934"
       },
       {
@@ -3959,12 +3959,12 @@
       },
       {
         "code": "P01",
-        "title": "Clinical Coordination Core",
+        "title": "Epidemiology of Post-Treatment Lyme Disease Syndrome",
         "num": "P01AI181934"
       },
       {
         "code": "P01",
-        "title": "Epidemiology of Post-Treatment Lyme Disease Syndrome",
+        "title": "Clinical Coordination Core",
         "num": "P01AI181934"
       }
     ]
@@ -4024,12 +4024,12 @@
       },
       {
         "code": "P01",
-        "title": "Genetics Core for Mucin Degrading Bacteria",
+        "title": "Mucin preserving strategies to reduce allo HCT toxicities",
         "num": "P01HL170046"
       },
       {
         "code": "P01",
-        "title": "Mucin preserving strategies to reduce allo HCT toxicities",
+        "title": "Genetics Core for Mucin Degrading Bacteria",
         "num": "P01HL170046"
       },
       {
@@ -4089,17 +4089,17 @@
       },
       {
         "code": "P30",
-        "title": "Research Education Core",
-        "num": "P30AG083257"
-      },
-      {
-        "code": "P30",
         "title": "Resource Center for Alzheimer's and Dementia Research in Asian and Pacific Americans",
         "num": "P30AG083257"
       },
       {
         "code": "P30",
         "title": "Analytical Core",
+        "num": "P30AG083257"
+      },
+      {
+        "code": "P30",
+        "title": "Research Education Core",
         "num": "P30AG083257"
       },
       {
@@ -4274,11 +4274,6 @@
       },
       {
         "code": "P30",
-        "title": "Bioactive Lipid Mediators Core (BLMC)",
-        "num": "P30DA056410"
-      },
-      {
-        "code": "P30",
         "title": "Indiana University Bloomington (IUB) Center for  Cannabis, Cannabinoids, and Addiction (C3A)",
         "num": "P30DA056410"
       },
@@ -4291,1331 +4286,11 @@
         "code": "P30",
         "title": "Multi-Scale Imaging Core (MSIC)",
         "num": "P30DA056410"
-      }
-    ]
-  },
-  {
-    "name": "Baylor College of Medicine",
-    "city": "HOUSTON",
-    "state": "TX",
-    "country": "USA",
-    "lat": 29.70926,
-    "lng": -95.400851,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Houston Nutrition Obesity Research Center Admin-Core",
-        "num": "P30DK144025"
-      },
-      {
-        "code": "P30",
-        "title": "Pilot and Feasibility",
-        "num": "P30DK144025"
-      },
-      {
-        "code": "P30",
-        "title": "Enrichment",
-        "num": "P30DK144025"
-      },
-      {
-        "code": "P30",
-        "title": "Houston Nutrition Obesity Research Center",
-        "num": "P30DK144025"
-      },
-      {
-        "code": "P30",
-        "title": "Clinical and Translational Obesity Research Core (CTORC)",
-        "num": "P30DK144025"
-      },
-      {
-        "code": "P30",
-        "title": "Cellular and Molecular Metabolism Core",
-        "num": "P30DK144025"
-      },
-      {
-        "code": "P30",
-        "title": "Neuroendocrine Core",
-        "num": "P30DK144025"
-      },
-      {
-        "code": "P50",
-        "title": "Clinical trial readiness biomarkers for gene dosage-dependent disorders",
-        "num": "P50HD103555"
-      },
-      {
-        "code": "P50",
-        "title": "Baylor College of Medicine Intellectual and Developmental Disabilities Research Center",
-        "num": "P50HD103555"
-      }
-    ]
-  },
-  {
-    "name": "St. Jude Children'S Research Hospital",
-    "city": "MEMPHIS",
-    "state": "TN",
-    "country": "USA",
-    "lat": 35.155607,
-    "lng": -90.045279,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "P30 Administrative Supplement for Multi-Channel Communication Campaigns for Improvements in Cancer Education and Outcomes (MICEO) in Underserved Populations",
-        "num": "P30CA021765"
-      },
-      {
-        "code": "P30",
-        "title": "P30 Administrative Supplement for Assessing and Enhancing Survivorship Care",
-        "num": "P30CA021765"
-      },
-      {
-        "code": "P01",
-        "title": "Fusion oncoprotein condensates in pediatric cancers",
-        "num": "P01CA298963"
-      },
-      {
-        "code": "P01",
-        "title": "Condensates in Ependymoma",
-        "num": "P01CA298963"
-      },
-      {
-        "code": "P01",
-        "title": "CRISPR Tiling",
-        "num": "P01CA298963"
-      },
-      {
-        "code": "P01",
-        "title": "Administration and Statistics",
-        "num": "P01CA298963"
-      },
-      {
-        "code": "P01",
-        "title": "Condensates Biophysics",
-        "num": "P01CA298963"
-      },
-      {
-        "code": "P01",
-        "title": "Condensates in Leukemias",
-        "num": "P01CA298963"
-      },
-      {
-        "code": "P01",
-        "title": "LAMPS",
-        "num": "P01CA298963"
-      }
-    ]
-  },
-  {
-    "name": "Univ of Maryland, College Park",
-    "city": "COLLEGE PARK",
-    "state": "MD",
-    "country": "USA",
-    "lat": 38.992333,
-    "lng": -76.952986,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Center for Seniors Uniting Nationwide to Support Health, INtegrated care, and Economics (SUNSHINE)",
-        "num": "P30AG097158"
-      },
-      {
-        "code": "P30",
-        "title": "Core B - Program Development (Pilot) Core",
-        "num": "P30AG097132"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative and Research Support Core (Core A)",
-        "num": "P30AG097158"
-      },
-      {
-        "code": "P30",
-        "title": "Southern Population Aging Research Center (SPARC)",
-        "num": "P30AG097132"
-      },
-      {
-        "code": "P30",
-        "title": "Core A - Administrative and Research Support Core",
-        "num": "P30AG097132"
-      },
-      {
-        "code": "P30",
-        "title": "Core C - Communication and Dissemination Core",
-        "num": "P30AG097132"
-      },
-      {
-        "code": "P30",
-        "title": "Program Development (Pilot) Core (Core B)",
-        "num": "P30AG097158"
-      },
-      {
-        "code": "P30",
-        "title": "Communication and Dissemination Core (Core C)",
-        "num": "P30AG097158"
-      }
-    ]
-  },
-  {
-    "name": "Montana State University - Bozeman",
-    "city": "BOZEMAN",
-    "state": "MT",
-    "country": "USA",
-    "lat": 45.661963,
-    "lng": -111.059937,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Center for American Indian and Rural Health Equity (CAIRHE)",
-        "num": "P30GM154593"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core, Center for American Indian and Rural Health Equity (CAIRHE)",
-        "num": "P30GM154593"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core, Center for American Indian and Rural Health Excellence (CAIRHE)",
-        "num": "P30GM154593"
-      },
-      {
-        "code": "P30",
-        "title": "Translational Biomarkers Core, Center for American Indian and Rural Health Excellence (CAIRHE)",
-        "num": "P30GM154593"
-      },
-      {
-        "code": "P30",
-        "title": "Montana IDeA Community Engagement Core, Center for American Indian and Rural Health Excellence (CAIRHE)",
-        "num": "P30GM154593"
-      },
-      {
-        "code": "P30",
-        "title": "Translational Biomarkers Core, Center for American Indian and Rural Health Equity (CAIRHE)",
-        "num": "P30GM154593"
-      },
-      {
-        "code": "P30",
-        "title": "Center for American Indian and Rural Health Excellence (CAIRHE)",
-        "num": "P30GM154593"
-      },
-      {
-        "code": "P30",
-        "title": "Montana IDeA Community Engagement Core, Center for American Indian and Rural Health Equity (CAIRHE)",
-        "num": "P30GM154593"
-      }
-    ]
-  },
-  {
-    "name": "University of Oklahoma Hlth Sciences Ctr",
-    "city": "OKLAHOMA CITY",
-    "state": "OK",
-    "country": "USA",
-    "lat": 35.47459,
-    "lng": -97.505034,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Mentoring Translational Cancer Research in Oklahoma",
-        "num": "P30GM154635"
-      },
-      {
-        "code": "P30",
-        "title": "Mentoring Translational Cancer Research in Oklahoma",
-        "num": "P30GM154635"
-      },
-      {
-        "code": "P30",
-        "title": "Cell and Tissue Analysis Core",
-        "num": "P30GM154635"
-      },
-      {
-        "code": "P30",
-        "title": "Admin Core",
-        "num": "P30GM154635"
-      },
-      {
-        "code": "P30",
-        "title": "Cell and Tissue Analysis Core",
-        "num": "P30GM154635"
-      },
-      {
-        "code": "P30",
-        "title": "Cell and Molecular Imaging Core",
-        "num": "P30GM154635"
-      },
-      {
-        "code": "P30",
-        "title": "Admin Core",
-        "num": "P30GM154635"
-      },
-      {
-        "code": "P30",
-        "title": "Cell and Molecular Imaging Core",
-        "num": "P30GM154635"
-      }
-    ]
-  },
-  {
-    "name": "Sanford Research/Usd",
-    "city": "SIOUX FALLS",
-    "state": "SD",
-    "country": "USA",
-    "lat": 43.601788,
-    "lng": -96.697948,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Biochemistry Core",
-        "num": "P30GM154633"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30GM154633"
-      },
-      {
-        "code": "P30",
-        "title": "Center for Pediatric Research",
-        "num": "P30GM154633"
-      },
-      {
-        "code": "P30",
-        "title": "Functional Genomics and Bioinformatics Core",
-        "num": "P30GM154633"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30GM154633"
-      },
-      {
-        "code": "P30",
-        "title": "Functional Genomics and Bioinformatics Core",
-        "num": "P30GM154633"
-      },
-      {
-        "code": "P30",
-        "title": "Center for Pediatric Research",
-        "num": "P30GM154633"
-      },
-      {
-        "code": "P30",
-        "title": "Biochemistry Core",
-        "num": "P30GM154633"
-      }
-    ]
-  },
-  {
-    "name": "University of Vermont & St Agric College",
-    "city": "BURLINGTON",
-    "state": "VT",
-    "country": "USA",
-    "lat": 44.478282,
-    "lng": -73.201079,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "CORE B: Behavioral Economics and Intervention Science (BEIS) Core",
-        "num": "P30GM149331"
-      },
-      {
-        "code": "P30",
-        "title": "Pilot Project Program",
-        "num": "P30GM149331"
-      },
-      {
-        "code": "P30",
-        "title": "Vermont Center on Behavior and Health",
-        "num": "P30GM149331"
-      },
-      {
-        "code": "P30",
-        "title": "Vermont Center on Behavior and Health",
-        "num": "P30GM149331"
-      },
-      {
-        "code": "P30",
-        "title": "Core A: Administrative Core",
-        "num": "P30GM149331"
-      },
-      {
-        "code": "P30",
-        "title": "Core A: Administrative Core",
-        "num": "P30GM149331"
-      },
-      {
-        "code": "P30",
-        "title": "Pilot Project Program",
-        "num": "P30GM149331"
-      },
-      {
-        "code": "P30",
-        "title": "CORE B: Behavioral Economics and Intervention Science (BEIS) Core",
-        "num": "P30GM149331"
-      }
-    ]
-  },
-  {
-    "name": "Thomas Jefferson University",
-    "city": "PHILADELPHIA",
-    "state": "PA",
-    "country": "USA",
-    "lat": 39.948207,
-    "lng": -75.157825,
-    "projects": [
-      {
-        "code": "P01",
-        "title": "Diacylglycerol kinase regulation of airway smooth muscle functions",
-        "num": "P01HL180318"
-      },
-      {
-        "code": "P01",
-        "title": "ABCC1 mediates b2AR effects on excitation-contraction (E-C) coupling of human airway smooth muscle",
-        "num": "P01HL180318"
-      },
-      {
-        "code": "P01",
-        "title": "Strategies for biasing and augmenting b2-adrenoceptor signaling and function in ASM",
-        "num": "P01HL180318"
-      },
-      {
-        "code": "P01",
-        "title": "Human Cell and Tissue Acquisition Core",
-        "num": "P01HL180318"
-      },
-      {
-        "code": "P01",
-        "title": "Exploiting emerging ideas in G protein-coupled receptor biology and pharmacology to treat asthma",
-        "num": "P01HL180318"
-      },
-      {
-        "code": "P01",
-        "title": "Strategic targeting of GPRC5A and GPRC5B in airway smooth muscle",
-        "num": "P01HL180318"
-      },
-      {
-        "code": "P01",
-        "title": "Administrative Core",
-        "num": "P01HL180318"
-      },
-      {
-        "code": "P01",
-        "title": "Discovery/Signaling Core",
-        "num": "P01HL180318"
-      }
-    ]
-  },
-  {
-    "name": "Boston Children'S Hospital",
-    "city": "BOSTON",
-    "state": "MA",
-    "country": "USA",
-    "lat": 42.337481,
-    "lng": -71.104964,
-    "projects": [
-      {
-        "code": "P01",
-        "title": "\tProject 1: Human and Non-human Primate Influenza B-cell Repertoires",
-        "num": "P01AI089618"
-      },
-      {
-        "code": "P01",
-        "title": "Core A: Administrative Core",
-        "num": "P01AI089618"
-      },
-      {
-        "code": "P01",
-        "title": "Core D: Bmem Analysis Core",
-        "num": "P01AI089618"
-      },
-      {
-        "code": "P01",
-        "title": "Project 4: Structural Biology of Influenza Antibody-Antigen Interactions",
-        "num": "P01AI089618"
-      },
-      {
-        "code": "P01",
-        "title": "Core B: Virology Core",
-        "num": "P01AI089618"
-      },
-      {
-        "code": "P01",
-        "title": "Project 2: Affinity Maturation of the B-cell Repertoire",
-        "num": "P01AI089618"
-      },
-      {
-        "code": "P01",
-        "title": "Core C: IgSeq and NGS Core",
-        "num": "P01AI089618"
-      },
-      {
-        "code": "P01",
-        "title": "Project 3: Influenza Virus HA and NA Immunogen Design",
-        "num": "P01AI089618"
-      }
-    ]
-  },
-  {
-    "name": "University of Miami Coral Gables",
-    "city": "CORAL GABLES",
-    "state": "FL",
-    "country": "USA",
-    "lat": 25.713468,
-    "lng": -80.277246,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO",
-        "num": "P50MD019468"
-      },
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO - Investigator Development Core",
-        "num": "P50MD019468"
-      },
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO - Administrative Core",
-        "num": "P50MD019468"
-      },
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO",
-        "num": "P50MD019468"
-      },
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO - Investigator Development Core",
-        "num": "P50MD019468"
-      },
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO - Administrative Core",
-        "num": "P50MD019468"
-      },
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO - Community Engagement & Dissemination Core",
-        "num": "P50MD019468"
-      },
-      {
-        "code": "P50",
-        "title": "Center for Latino Health Research Opportunities-CLaRO - Community Engagement & Dissemination Core",
-        "num": "P50MD019468"
-      }
-    ]
-  },
-  {
-    "name": "State University of New York at Buffalo",
-    "city": "AMHERST",
-    "state": "NY",
-    "country": "USA",
-    "lat": 43.003074,
-    "lng": -78.785924,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo New York communities: Training the Next Generation of Health Equity Researchers",
-        "num": "P50MD019473"
-      },
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo NY Communities: Training the Next Generation of Public Health Researchers",
-        "num": "P50MD019473"
-      },
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo New York communities: Training the Next Generation of Health Equity Researchers",
-        "num": "P50MD019473"
-      },
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo New York Communities: Training the Next Generation of Health Equity Researchers",
-        "num": "P50MD019473"
-      },
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo New York communities: Training the Next Generation of Health Equity Researchers",
-        "num": "P50MD019473"
-      },
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo New York communities: Training the Next Generation of Health Equity Researchers",
-        "num": "P50MD019473"
-      },
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo New York communities: Training the Next Generation of Health Equity Researchers",
-        "num": "P50MD019473"
-      },
-      {
-        "code": "P50",
-        "title": "Igniting Hope in Buffalo New York communities: Training the Next Generation of Health Equity Researchers",
-        "num": "P50MD019473"
-      }
-    ]
-  },
-  {
-    "name": "University of Texas El Paso",
-    "city": "EL PASO",
-    "state": "TX",
-    "country": "USA",
-    "lat": 31.770518,
-    "lng": -106.504149,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Investigator Development Core",
-        "num": "P50MD019494"
-      },
-      {
-        "code": "P50",
-        "title": "Administrative Core",
-        "num": "P50MD019494"
-      },
-      {
-        "code": "P50",
-        "title": "Community Engagement and Dissemination Core",
-        "num": "P50MD019494"
-      },
-      {
-        "code": "P50",
-        "title": "UTEP Center for Investigator Training and Community Engagement in Transdisciplinary Minority Health Disparities Research",
-        "num": "P50MD019494"
-      },
-      {
-        "code": "P50",
-        "title": "Community Engagement and Dissemination Core",
-        "num": "P50MD019494"
-      },
-      {
-        "code": "P50",
-        "title": "Administrative Core",
-        "num": "P50MD019494"
-      },
-      {
-        "code": "P50",
-        "title": "Investigator Development Core",
-        "num": "P50MD019494"
-      },
-      {
-        "code": "P50",
-        "title": "UTEP Center for Investigator Training and Community Engagement in Transdisciplinary Minority Health Disparities Research",
-        "num": "P50MD019494"
-      }
-    ]
-  },
-  {
-    "name": "Cedars-Sinai Medical Center",
-    "city": "LOS ANGELES",
-    "state": "CA",
-    "country": "USA",
-    "lat": 34.076544,
-    "lng": -118.380004,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Resource Core 3 (RC3), Data Science",
-        "num": "P30AG094848"
-      },
-      {
-        "code": "P30",
-        "title": "Los Angeles Claude D. Pepper Older Americans Independence Center",
-        "num": "P30AG094848"
-      },
-      {
-        "code": "P30",
-        "title": "Leadership and Administrative Core (LAC)",
-        "num": "P30AG094848"
-      },
-      {
-        "code": "P30",
-        "title": "Pilot and Exploratory Studies Core",
-        "num": "P30AG094848"
-      },
-      {
-        "code": "P30",
-        "title": "Resource Core 1 (RC1) Advanced Gerotherapeutics",
-        "num": "P30AG094848"
-      },
-      {
-        "code": "P30",
-        "title": "Resource Core 2 (RC2), Clinical Research",
-        "num": "P30AG094848"
-      },
-      {
-        "code": "P30",
-        "title": "Research Education Component",
-        "num": "P30AG094848"
-      }
-    ]
-  },
-  {
-    "name": "Lundquist Institute for Biomedical Innovation at Harbor-Ucla Medical Center",
-    "city": "TORRANCE",
-    "state": "CA",
-    "country": "USA",
-    "lat": 33.831471,
-    "lng": -118.295432,
-    "projects": [
-      {
-        "code": "P01",
-        "title": "Administrative Core",
-        "num": "P01AI186818"
-      },
-      {
-        "code": "P01",
-        "title": "Project 1",
-        "num": "P01AI186818"
-      },
-      {
-        "code": "P01",
-        "title": "Clinical Core",
-        "num": "P01AI186818"
-      },
-      {
-        "code": "P01",
-        "title": "Deciphering Immunopathogenesis of MUCORmycosis to ADVANCE Risk stratification, Diagnosis and Management of the Disease",
-        "num": "P01AI186818"
-      },
-      {
-        "code": "P01",
-        "title": "Genomics and Transcriptional Core",
-        "num": "P01AI186818"
-      },
-      {
-        "code": "P01",
-        "title": "Project 2",
-        "num": "P01AI186818"
-      },
-      {
-        "code": "P01",
-        "title": "Project 3",
-        "num": "P01AI186818"
-      }
-    ]
-  },
-  {
-    "name": "Hugo W. Moser Res Inst Kennedy Krieger",
-    "city": "BALTIMORE",
-    "state": "MD",
-    "country": "USA",
-    "lat": 39.298699,
-    "lng": -76.593679,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Discovery, Implementation, and Integration of Precision Rehabilitation Across the Lifespan",
-        "num": "P50HD118624"
-      },
-      {
-        "code": "P50",
-        "title": "Precision Rehabilitation Across the Lifespan",
-        "num": "P50HD118624"
-      },
-      {
-        "code": "P50",
-        "title": "Community Engagement and Outreach Core",
-        "num": "P50HD118624"
-      },
-      {
-        "code": "P50",
-        "title": "Resource Core",
-        "num": "P50HD118624"
-      },
-      {
-        "code": "P50",
-        "title": "Administrative Core",
-        "num": "P50HD118624"
-      },
-      {
-        "code": "P50",
-        "title": "ADMINISTRATIVE CORE ",
-        "num": "P50HD103538"
-      },
-      {
-        "code": "P50",
-        "title": "Intellectual and Developmental Disabilities Research Centers",
-        "num": "P50HD103538"
-      }
-    ]
-  },
-  {
-    "name": "University of Texas Hlth Sci Ctr Houston",
-    "city": "HOUSTON",
-    "state": "TX",
-    "country": "USA",
-    "lat": 29.703025,
-    "lng": -95.403303,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Behavioral Intervention Development Core",
-        "num": "P30AG086563"
-      },
-      {
-        "code": "P30",
-        "title": "Roybal Center for Elder Mistreatment Intervention Research",
-        "num": "P30AG086563"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30AG086563"
-      },
-      {
-        "code": "P30",
-        "title": "Behavioral Intervention Development Core",
-        "num": "P30AG086563"
-      },
-      {
-        "code": "P30",
-        "title": "Roybal Center for Elder Mistreatment Intervention Research",
-        "num": "P30AG086563"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30AG086563"
-      }
-    ]
-  },
-  {
-    "name": "Arizona State University-Tempe Campus",
-    "city": "SCOTTSDALE",
-    "state": "AZ",
-    "country": "USA",
-    "lat": 33.423954,
-    "lng": -111.940687,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "ASU Roybal Behavioral Intervention Development (BID) Core",
-        "num": "P30AG086561"
-      },
-      {
-        "code": "P30",
-        "title": "ASU Roybal Behavioral Intervention Development (BID) Core",
-        "num": "P30AG086561"
-      },
-      {
-        "code": "P30",
-        "title": "ASU Roybal Administrative Core",
-        "num": "P30AG086561"
-      },
-      {
-        "code": "P30",
-        "title": "Arizona State University Roybal Center for Older Adults Living Alone with Cognitive Decline: Technology-Enabled Behavioral and Lifestyle Change to Delay Alzheimer's Disease and Improve Quality of Life",
-        "num": "P30AG086561"
-      },
-      {
-        "code": "P30",
-        "title": "Arizona State University Roybal Center for Older Adults Living Alone with Cognitive Decline: Technology-Enabled Behavioral and Lifestyle Change to Delay Alzheimer's Disease and Improve Quality of Life",
-        "num": "P30AG086561"
-      },
-      {
-        "code": "P30",
-        "title": "ASU Roybal Administrative Core",
-        "num": "P30AG086561"
-      }
-    ]
-  },
-  {
-    "name": "Utah State Higher Education System--University of Utah",
-    "city": "SALT LAKE CITY",
-    "state": "UT",
-    "country": "USA",
-    "lat": 40.764542,
-    "lng": -111.850317,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Evaluation of the tumor microenvironment in serous uterine cancers",
-        "num": "P30CA042014"
-      },
-      {
-        "code": "P30",
-        "title": "Cancer Center Administration",
-        "num": "P30CA042014"
-      },
-      {
-        "code": "P30",
-        "title": "Strengthening Research, Training and Outreach Capacity in Huntsman Cancer Institute's Mountain West Service Area",
-        "num": "P30CA042014"
-      },
-      {
-        "code": "P30",
-        "title": "Cancer Center Administration",
-        "num": "P30CA042014"
-      },
-      {
-        "code": "P30",
-        "title": "Cancer Center Administration",
-        "num": "P30CA042014"
-      },
-      {
-        "code": "P30",
-        "title": "American Indian/Alaskan Native Think Tank",
-        "num": "P30CA042014"
-      }
-    ]
-  },
-  {
-    "name": "University of North Dakota",
-    "city": "GRAND FORKS",
-    "state": "ND",
-    "country": "USA",
-    "lat": 47.919868,
-    "lng": -97.072819,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30GM154634"
-      },
-      {
-        "code": "P30",
-        "title": "Genomics Core",
-        "num": "P30GM154634"
-      },
-      {
-        "code": "P30",
-        "title": "Genomics Core",
-        "num": "P30GM154634"
-      },
-      {
-        "code": "P30",
-        "title": "Center for Biomedical Research Excellence, Epigenomics of Development and Disease",
-        "num": "P30GM154634"
-      },
-      {
-        "code": "P30",
-        "title": "Center for Biomedical Research Excellence, Epigenomics of Development and Disease",
-        "num": "P30GM154634"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30GM154634"
-      }
-    ]
-  },
-  {
-    "name": "University of Nebraska Lincoln",
-    "city": "LINCOLN",
-    "state": "NE",
-    "country": "USA",
-    "lat": 40.823017,
-    "lng": -96.673442,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Nebraska Center for the Prevention of Obesity Diseases through Dietary Molecules",
-        "num": "P30GM154608"
-      },
-      {
-        "code": "P30",
-        "title": "Biomedical and Obesity Research Core",
-        "num": "P30GM154608"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30GM154608"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30GM154608"
-      },
-      {
-        "code": "P30",
-        "title": "Nebraska Center for the Prevention of Obesity Diseases through Dietary Molecules",
-        "num": "P30GM154608"
-      },
-      {
-        "code": "P30",
-        "title": "Biomedical and Obesity Research Core",
-        "num": "P30GM154608"
-      }
-    ]
-  },
-  {
-    "name": "Emory University",
-    "city": "ATLANTA",
-    "state": "GA",
-    "country": "USA",
-    "lat": 33.791247,
-    "lng": -84.3249,
-    "projects": [
-      {
-        "code": "P01",
-        "title": "Clinical Core:  Drivers of influenza A virus transmission in humans",
-        "num": "P01AI186819"
-      },
-      {
-        "code": "P01",
-        "title": "Administrative Core - Drivers of influenza A virus transmission in humans",
-        "num": "P01AI186819"
-      },
-      {
-        "code": "P01",
-        "title": "Modeling Core - Drivers of influenza A virus transmission in humans",
-        "num": "P01AI186819"
-      },
-      {
-        "code": "P01",
-        "title": "Virology and aerosol science of IAV infection, explusion and transmission",
-        "num": "P01AI186819"
-      },
-      {
-        "code": "P01",
-        "title": "Drivers of influenza A virus transmission in humans",
-        "num": "P01AI186819"
-      },
-      {
-        "code": "P01",
-        "title": "Innate and adaptive immune factors in the acquisition, expulsion and transmission of influenza virus infection",
-        "num": "P01AI186819"
-      }
-    ]
-  },
-  {
-    "name": "Virginia Commonwealth University",
-    "city": "RICHMOND",
-    "state": "VA",
-    "country": "USA",
-    "lat": 37.549807,
-    "lng": -77.452775,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Preparing for Therapeutics across the Spectrum of Myotonic Dystrophy",
-        "num": "P50AR085906"
-      },
-      {
-        "code": "P50",
-        "title": "Administrative Core",
-        "num": "P50AR085906"
-      },
-      {
-        "code": "P50",
-        "title": "Genome Wide Association Study",
-        "num": "P50AR085906"
-      },
-      {
-        "code": "P50",
-        "title": "Shared Resource Core",
-        "num": "P50AR085906"
-      },
-      {
-        "code": "P50",
-        "title": "Pediatric Natural History",
-        "num": "P50AR085906"
-      },
-      {
-        "code": "P50",
-        "title": "Training Core",
-        "num": "P50AR085906"
-      }
-    ]
-  },
-  {
-    "name": "University of Nebraska Omaha",
-    "city": "OMAHA",
-    "state": "NE",
-    "country": "USA",
-    "lat": 41.257804,
-    "lng": -96.010358,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Admin Core",
-        "num": "P30GM159554"
-      },
-      {
-        "code": "P30",
-        "title": "Movement Analysis Research Core (MOVAN)",
-        "num": "P30GM159554"
-      },
-      {
-        "code": "P30",
-        "title": "Harnessing Movement Variability to Treat and Prevent Motor Related Disorder",
-        "num": "P30GM159554"
-      },
-      {
-        "code": "P30",
-        "title": "Quantitative Analysis Research Core (QuARC)",
-        "num": "P30GM159554"
-      },
-      {
-        "code": "P30",
-        "title": "Machining and Prototyping Research Core (MAPRO)",
-        "num": "P30GM159554"
-      }
-    ]
-  },
-  {
-    "name": "Univ of Arkansas for Med Scis",
-    "city": "LITTLE ROCK",
-    "state": "AR",
-    "country": "USA",
-    "lat": 34.749005,
-    "lng": -92.320097,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Bioanalytical Core (Core B)",
-        "num": "P30GM159561"
-      },
-      {
-        "code": "P30",
-        "title": "Admin Core",
-        "num": "P30GM159561"
-      },
-      {
-        "code": "P30",
-        "title": "Core C",
-        "num": "P30GM159561"
-      },
-      {
-        "code": "P30",
-        "title": "COBRE Phase III",
-        "num": "P30GM159561"
-      },
-      {
-        "code": "P50",
-        "title": "The Center for Research, Health, and Social Justice",
-        "num": "P50MD017319"
-      }
-    ]
-  },
-  {
-    "name": "University of Mississippi Med Ctr",
-    "city": "JACKSON",
-    "state": "MS",
-    "country": "USA",
-    "lat": 32.328724,
-    "lng": -90.175537,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Cardiorenal and Metabolic Diseases Research Center",
-        "num": "P30GM149404"
-      },
-      {
-        "code": "P30",
-        "title": "Administrative, Mentoring and Education Core",
-        "num": "P30GM149404"
-      },
-      {
-        "code": "P30",
-        "title": "Omics, Bioinformatics and Flow Cytometry Core",
-        "num": "P30GM149404"
-      },
-      {
-        "code": "P30",
-        "title": "Pilot Projects Program",
-        "num": "P30GM149404"
-      },
-      {
-        "code": "P30",
-        "title": "Bioanalytical, Cardiometabolic Phenotyping, Imaging and Histology Core",
-        "num": "P30GM149404"
-      }
-    ]
-  },
-  {
-    "name": "Cincinnati Childrens Hosp Med Ctr",
-    "city": "CINCINNATI",
-    "state": "OH",
-    "country": "USA",
-    "lat": 39.140663,
-    "lng": -84.501007,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Neurophysiological and Developmental Mechanisms Underlying Phenotypic Heterogeneity in Boy and Girls with FXS",
-        "num": "P50HD118717"
-      },
-      {
-        "code": "P50",
-        "title": "Circuit pathophysiology, phenotypic heterogeneity and translational electrophysiological biomarkers in mouse models of FXS",
-        "num": "P50HD118717"
-      },
-      {
-        "code": "P50",
-        "title": "Mechanistic and translational medicine studies of brain neurophysiology and phenotypic heterogeneity in fragile X syndrome",
-        "num": "P50HD118717"
-      },
-      {
-        "code": "P50",
-        "title": "Synaptic, microcircuit and network mechanisms of cortical dysfunction in mouse models of Fragile X Syndrome",
-        "num": "P50HD118717"
-      },
-      {
-        "code": "P50",
-        "title": "Mechanistic and translational medicine studies of brain neurophysiology and phenotypic heterogeneity in fragile X syndrome",
-        "num": "P50HD118717"
-      }
-    ]
-  },
-  {
-    "name": "West Virginia University",
-    "city": "MORGANTOWN",
-    "state": "WV",
-    "country": "USA",
-    "lat": 39.618877,
-    "lng": -79.973319,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Administrative Core",
-        "num": "P30GM159569"
       },
       {
         "code": "P30",
-        "title": "Rodent Behavior Core",
-        "num": "P30GM159569"
-      },
-      {
-        "code": "P30",
-        "title": "Rodent Experimental Stroke and Surgery Core",
-        "num": "P30GM159569"
-      },
-      {
-        "code": "P30",
-        "title": "West Virginia University Stroke COBRE",
-        "num": "P30GM159569"
-      }
-    ]
-  },
-  {
-    "name": "Pennsylvania State University, the",
-    "city": "UNIVERSITY PARK",
-    "state": "PA",
-    "country": "USA",
-    "lat": 40.870717,
-    "lng": -77.83415,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Penn State Roybal Center for Promoting Adherence to Behavior Change and Enhancing Cognitive Function",
-        "num": "P30AG086637"
-      },
-      {
-        "code": "P30",
-        "title": "Penn State Roybal Center for Promoting Adherence to Behavior Change and Enhancing Cognitive Function",
-        "num": "P30AG086637"
-      },
-      {
-        "code": "P30",
-        "title": "Penn State Roybal Center for Promoting Adherence to Behavior Change and Enhancing Cognitive Function",
-        "num": "P30AG086637"
-      }
-    ]
-  },
-  {
-    "name": "Purdue University",
-    "city": "WEST LAFAYETTE",
-    "state": "IN",
-    "country": "USA",
-    "lat": 40.41872,
-    "lng": -86.910361,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Cell Identity and Signaling (CIS)",
-        "num": "P30CA023168"
-      },
-      {
-        "code": "P30",
-        "title": "Cancer Center Support Grant",
-        "num": "P30CA023168"
-      }
-    ]
-  },
-  {
-    "name": "Wake Forest University Health Sciences",
-    "city": "WINSTON-SALEM",
-    "state": "NC",
-    "country": "USA",
-    "lat": 36.059402,
-    "lng": -80.321981,
-    "projects": [
-      {
-        "code": "P30",
-        "title": "Federated Learning Framework for Multimodal Survival Analysis in Pediatric Cancers",
-        "num": "P30CA012197"
-      },
-      {
-        "code": "P30",
-        "title": "Communication in American Indians thru Strategies for Equity 4 Cancer (CASE4Cancer)",
-        "num": "P30CA012197"
-      }
-    ]
-  },
-  {
-    "name": "Harvard University D/B/A Harvard School of Public Health",
-    "city": "BOSTON",
-    "state": "MA",
-    "country": "USA",
-    "lat": 42.335306,
-    "lng": -71.102775,
-    "projects": [
-      {
-        "code": "P01",
-        "title": "Tsepamo Plus: Expanded Congenital Abnormalities Surveillance with an Emulated Clinical Trial to Evaluate Weight Impact on Birth Outcomes for Newer ART Regimens",
-        "num": "P01HD107670"
-      },
-      {
-        "code": "P01",
-        "title": "Point-of-Care HIV Testing and Early Dolutegravir Use for Infants",
-        "num": "P01HD107670"
-      }
-    ]
-  },
-  {
-    "name": "Univ of North Carolina Chapel Hill",
-    "city": "CHAPEL HILL",
-    "state": "NC",
-    "country": "USA",
-    "lat": 35.9316,
-    "lng": -79.057377,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Clinical Translational Research Center for Neurodevelopmental Disorders",
-        "num": "P50HD103573"
-      }
-    ]
-  },
-  {
-    "name": "Roswell Park Cancer Institute Corp",
-    "city": "BUFFALO",
-    "state": "NY",
-    "country": "USA",
-    "lat": 42.873378,
-    "lng": -78.869243,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Enhancing Personalized Care in Ovarian Cancer Through Prospective Exercise Interventions and AI-Driven Data Integration",
-        "num": "P50CA159981"
-      }
-    ]
-  },
-  {
-    "name": "Children'S Hospital of Los Angeles",
-    "city": "LOS ANGELES",
-    "state": "CA",
-    "country": "USA",
-    "lat": 34.098065,
-    "lng": -118.29069,
-    "projects": [
-      {
-        "code": "P50",
-        "title": "Diabetes prevention intervention for Latinos  combining smartphone continuous glucose monitoring and narrative video clips",
-        "num": "P50MD017344"
+        "title": "Bioactive Lipid Mediators Core (BLMC)",
+        "num": "P30DA056410"
       }
     ]
   }

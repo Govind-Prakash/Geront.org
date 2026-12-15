@@ -1,36 +1,78 @@
 import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
-import { INSTITUTES } from "@/data/institutes";
+import { INSTITUTES, type Institute } from "@/data/institutes";
 
 export const metadata = { title: "Institutes" };
 
+function groupByCountry(list: Institute[]) {
+  const byCountry = list.reduce<Record<string, Institute[]>>((acc, i) => {
+    (acc[i.country] ??= []).push(i);
+    return acc;
+  }, {});
+  return { byCountry, countries: Object.keys(byCountry).sort() };
+}
+
 export default function Page() {
-  const byCountry = INSTITUTES.reduce<Record<string, typeof INSTITUTES>>(
-    (acc, i) => {
-      (acc[i.country] ??= []).push(i);
-      return acc;
-    },
-    {}
-  );
-  const countries = Object.keys(byCountry).sort();
+  const academic = INSTITUTES.filter((i) => (i.type ?? "academic") !== "industry");
+  const industry = INSTITUTES.filter((i) => i.type === "industry");
+
+  const acad = groupByCountry(academic);
+  const ind = groupByCountry(industry);
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
       <SectionHeader
         eyebrow="People"
         title="Institutes & Universities"
-        description="Dedicated aging research centers around the world. Auto-populated for v1, enriched via OpenAlex affiliation data in later phases."
-        count={`${INSTITUTES.length} institutes · ${countries.length} countries`}
+        description="Dedicated aging research centers around the world — both academic/government and industry research labs. Coverage: all NIA-funded centers and curated international institutes."
+        count={`${INSTITUTES.length} total · ${academic.length} academic · ${industry.length} industry research`}
       />
 
-      <div className="mt-10 space-y-10">
-        {countries.map((country) => (
+      <Section
+        heading="Academic & government"
+        subtitle={`${academic.length} institutes across ${acad.countries.length} countries`}
+        groups={acad}
+        accent="emerald"
+      />
+
+      <Section
+        heading="Industry research labs"
+        subtitle={`${industry.length} in-house research labs of longevity biotechs`}
+        groups={ind}
+        accent="amber"
+      />
+    </div>
+  );
+}
+
+function Section({
+  heading,
+  subtitle,
+  groups,
+  accent,
+}: {
+  heading: string;
+  subtitle: string;
+  groups: { byCountry: Record<string, Institute[]>; countries: string[] };
+  accent: "emerald" | "amber";
+}) {
+  if (groups.countries.length === 0) return null;
+  const dot = accent === "emerald" ? "bg-emerald-500" : "bg-amber-500";
+  return (
+    <section className="mt-12">
+      <div className="flex items-baseline gap-3 mb-6">
+        <span className={`inline-block h-2 w-2 rounded-full ${dot}`} />
+        <h2 className="font-display text-2xl tracking-tight">{heading}</h2>
+        <span className="text-xs text-zinc-500">{subtitle}</span>
+      </div>
+      <div className="space-y-8">
+        {groups.countries.map((country) => (
           <section key={country}>
-            <h2 className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500 mb-3">
+            <h3 className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500 mb-3">
               {country}
-            </h2>
+            </h3>
             <ul className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
-              {byCountry[country].map((i) => (
+              {groups.byCountry[country].map((i) => (
                 <li key={i.slug}>
                   <Link
                     href={`/institutes/${i.slug}`}
@@ -47,6 +89,6 @@ export default function Page() {
           </section>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
