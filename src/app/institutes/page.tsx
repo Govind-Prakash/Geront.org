@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
 import { INSTITUTES } from "@/data/institutes";
 
@@ -30,16 +31,16 @@ export default function Page() {
             </h2>
             <ul className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
               {byCountry[country].map((i) => (
-                <li
-                  key={i.slug}
-                  className="py-3 flex items-baseline justify-between gap-4"
-                >
-                  <div className="min-w-0">
-                    <div className="font-medium">{i.name}</div>
-                  </div>
-                  <div className="shrink-0 text-sm text-zinc-500">
-                    {i.city}
-                  </div>
+                <li key={i.slug}>
+                  <Link
+                    href={`/institutes/${i.slug}`}
+                    className="py-3 flex items-baseline justify-between gap-4 hover:bg-zinc-50 dark:hover:bg-zinc-900/60 -mx-3 px-3 rounded transition-colors"
+                  >
+                    <div className="min-w-0 font-medium">{i.name}</div>
+                    <div className="shrink-0 text-sm text-zinc-500">
+                      {i.city}
+                    </div>
+                  </Link>
                 </li>
               ))}
             </ul>
