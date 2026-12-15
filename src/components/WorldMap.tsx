@@ -7,7 +7,7 @@ import {
   Marker,
   ZoomableGroup,
 } from "react-simple-maps";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { INSTITUTES } from "@/data/institutes";
 import { UPCOMING_CONFERENCES } from "@/data/conferences";
 
@@ -36,6 +36,21 @@ export function WorldMap() {
   const zoomIn = () => setPosition((p) => ({ ...p, zoom: Math.min(MAX_ZOOM, p.zoom * 1.5) }));
   const zoomOut = () => setPosition((p) => ({ ...p, zoom: Math.max(MIN_ZOOM, p.zoom / 1.5) }));
   const reset = () => setPosition({ zoom: INITIAL_ZOOM, coordinates: INITIAL_CENTER });
+
+  // Stop the browser from page-zooming when the user trackpad-pinches over the map.
+  // On macOS the pinch gesture is dispatched as a wheel event with ctrlKey=true, and
+  // the browser's default action is to zoom the whole page. React's synthetic wheel
+  // handler is passive, so we need a native non-passive listener to preventDefault.
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    const handleWheel = (e: WheelEvent) => {
+      // Any wheel event over the map is meant for the map, not page scroll/zoom.
+      e.preventDefault();
+    };
+    el.addEventListener("wheel", handleWheel, { passive: false });
+    return () => el.removeEventListener("wheel", handleWheel);
+  }, []);
 
   return (
     <div
@@ -71,6 +86,16 @@ export function WorldMap() {
           center={position.coordinates}
           minZoom={MIN_ZOOM}
           maxZoom={MAX_ZOOM}
+          filterZoomEvent={(event) => {
+            // Explicitly accept wheel events (including trackpad pinch,
+            // which arrives with ctrlKey=true). Reject secondary mouse
+            // button clicks. d3-zoom's default filter already allows
+            // ctrlKey wheels but we make it explicit so a future lib
+            // upgrade can't break this.
+            if (event.type === "wheel") return true;
+            const me = event as MouseEvent;
+            return !me.button;
+          }}
           onMoveEnd={({ zoom, coordinates }) => {
             if (zoom === undefined || coordinates === undefined) return;
             setPosition({ zoom, coordinates: coordinates as [number, number] });

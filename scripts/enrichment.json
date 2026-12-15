@@ -8,7 +8,7 @@
     "pubCount": 1,
     "citedBy": 47,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "matt-piper": {
     "displayName": "Matt G. Piper",
@@ -19,7 +19,7 @@
     "pubCount": 1,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "lindsay-wu": {
     "displayName": "Lindsay E. Wu",
@@ -63,7 +63,7 @@
     "pubCount": 1,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "elly-tanaka": {
     "displayName": "Elly Margaret Tanaka",
@@ -118,7 +118,7 @@
     "pubCount": 1,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "oliver-pusch": {
     "displayName": "Oliver Pusch",
@@ -355,15 +355,15 @@
     "_countryMatched": false
   },
   "christian-gonzalez-billault": {
-    "displayName": "Christian González-Billault",
-    "openAlexId": "A5163669345",
-    "orcid": null,
-    "affiliation": "Universidad de Chile",
+    "displayName": "Christian Enrique González-Billault",
+    "openAlexId": "A5046496720",
+    "orcid": "0000-0003-0335-1482",
+    "affiliation": "Universidad de Santiago de Chile",
     "affiliationCountry": "CL",
-    "pubCount": 7,
-    "citedBy": 29,
+    "pubCount": 166,
+    "citedBy": 8282,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "andrea-slachevsky": {
     "displayName": "Andrea Slachevsky",
@@ -407,7 +407,7 @@
     "pubCount": 1,
     "citedBy": 6,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "yidong-shen": {
     "displayName": "Yi-Dong Shen",
@@ -440,7 +440,7 @@
     "pubCount": 6,
     "citedBy": 479,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "philipp-khaitovich": {
     "displayName": "Philipp Khaitovich",
@@ -751,7 +751,7 @@
     "pubCount": 1,
     "citedBy": 7,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "bjorn-schumacher": {
     "displayName": "Björn Schumacher",
@@ -1136,7 +1136,7 @@
     "pubCount": 7,
     "citedBy": 1,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "michael-klutstein": {
     "displayName": "Michael Klutstein",
@@ -1224,7 +1224,7 @@
     "pubCount": 1,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "cor-calkhoven": {
     "displayName": "Cor F. Calkhoven",
@@ -1235,7 +1235,7 @@
     "pubCount": 1,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "michael-chang": {
     "displayName": "Michael Chang",
@@ -1411,7 +1411,7 @@
     "pubCount": 1,
     "citedBy": 2,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "alexey-moskalev": {
     "displayName": "Alexey Moskalev",
@@ -1455,7 +1455,7 @@
     "pubCount": 2,
     "citedBy": 84,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "brian-kennedy": {
     "displayName": "Brian Keith Kennedy",
@@ -1502,15 +1502,15 @@
     "_countryMatched": true
   },
   "june-m-kwak": {
-    "displayName": "Kwak June M",
-    "openAlexId": "A5006623735",
-    "orcid": null,
-    "affiliation": "University of Maryland, College Park",
-    "affiliationCountry": "US",
-    "pubCount": 1,
-    "citedBy": 0,
+    "displayName": "June Myoung Kwak",
+    "openAlexId": "A5083518122",
+    "orcid": "0000-0001-6948-5155",
+    "affiliation": "Daegu Gyeongbuk Institute of Science and Technology",
+    "affiliationCountry": "KR",
+    "pubCount": 88,
+    "citedBy": 15127,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "nicholas-stroustrup": {
     "displayName": "Nicholas Stroustrup",
@@ -1609,7 +1609,7 @@
     "pubCount": 2,
     "citedBy": 1011,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "christian-riedel": {
     "displayName": "Christian G. Riedel",
@@ -2041,7 +2041,7 @@
     "pubCount": 2,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "lynne-cox": {
     "displayName": "Lynne S. Cox",
@@ -2154,7 +2154,15 @@
     "_countryMatched": true
   },
   "aziz-aboobaker": {
-    "error": "OpenAlex 429 for Aziz Aboobaker"
+    "displayName": "Aziz A. Aboobaker",
+    "openAlexId": "A5035281303",
+    "orcid": "0000-0003-4902-5797",
+    "affiliation": "University of Oxford",
+    "affiliationCountry": "GB",
+    "pubCount": 113,
+    "citedBy": 4302,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "olivia-casanueva": {
     "displayName": "Olivia Casanueva",
@@ -2220,7 +2228,7 @@
     "pubCount": 1,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "adam-sharples": {
     "displayName": "Adam Sharples",
@@ -2231,7 +2239,7 @@
     "pubCount": 3,
     "citedBy": 17,
     "_confidence": 1,
-    "_countryMatched": true
+    "_countryFiltered": false
   },
   "deborah-dunn-walters": {
     "displayName": "Deborah Dunn-Walters",
@@ -2242,7 +2250,7 @@
     "pubCount": 2,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "bradley-elliott": {
     "displayName": "Bradley Elliott",
@@ -2462,7 +2470,7 @@
     "pubCount": 1,
     "citedBy": 0,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "judith-campisi": {
     "displayName": "Judith Campisi",
@@ -2575,15 +2583,15 @@
     "_countryMatched": true
   },
   "ana-maria-cuervo": {
-    "displayName": "Ana Maria Cuervo Rojas",
-    "openAlexId": "A5139137050",
-    "orcid": null,
-    "affiliation": "Universidad La Salle",
-    "affiliationCountry": "BO",
-    "pubCount": 1,
-    "citedBy": 2,
+    "displayName": "Ana María Cuervo",
+    "openAlexId": "A5063410689",
+    "orcid": "0000-0002-0771-700X",
+    "affiliation": "Albert Einstein College of Medicine",
+    "affiliationCountry": "US",
+    "pubCount": 407,
+    "citedBy": 98492,
     "_confidence": 1,
-    "_countryMatched": false
+    "_countryFiltered": false
   },
   "david-sabatini": {
     "displayName": "David D. Sabatini",
@@ -3257,79 +3265,231 @@
     "_countryMatched": true
   },
   "jessica-bernard": {
-    "error": "OpenAlex 429 for Jessica A. Bernard"
+    "displayName": "Jessica A. Bernard",
+    "openAlexId": "A5018238510",
+    "orcid": "0000-0001-7697-3675",
+    "affiliation": "Texas A&M University",
+    "affiliationCountry": "US",
+    "pubCount": 138,
+    "citedBy": 7173,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "mike-lustgarten": {
-    "error": "fetch failed"
+    "error": "no-results"
   },
   "luis-de-lecea": {
-    "error": "fetch failed"
+    "displayName": "Luís de Lecea",
+    "openAlexId": "A5055709520",
+    "orcid": "0000-0002-8921-5942",
+    "affiliation": "Stanford Medicine",
+    "affiliationCountry": "US",
+    "pubCount": 384,
+    "citedBy": 35411,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "john-h-morrison": {
-    "error": "fetch failed"
+    "displayName": "John H. Morrison",
+    "openAlexId": "A5045886993",
+    "orcid": "0000-0002-8292-0964",
+    "affiliation": "University of California, Davis",
+    "affiliationCountry": "US",
+    "pubCount": 362,
+    "citedBy": 44830,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "stuart-kim": {
-    "error": "fetch failed"
+    "displayName": "Stuart K. Kim",
+    "openAlexId": "A5037896009",
+    "orcid": "0000-0001-8887-5095",
+    "affiliation": "Stanford Medicine",
+    "affiliationCountry": "US",
+    "pubCount": 173,
+    "citedBy": 23660,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "emmanuelle-passegue": {
-    "error": "fetch failed"
+    "displayName": "Emmanuelle A. Passegue",
+    "openAlexId": "A5016128169",
+    "orcid": "0000-0002-3516-297X",
+    "affiliation": "Columbia University Irving Medical Center",
+    "affiliationCountry": "US",
+    "pubCount": 186,
+    "citedBy": 24991,
+    "_confidence": 0.9,
+    "_countryFiltered": false
   },
   "maulik-patel": {
-    "error": "fetch failed"
+    "displayName": "Maulik R Patel",
+    "openAlexId": "A5039668456",
+    "orcid": "0000-0003-3749-0122",
+    "affiliation": "AbbVie (United States)",
+    "affiliationCountry": "US",
+    "pubCount": 788,
+    "citedBy": 2641,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "scott-pletcher": {
-    "error": "fetch failed"
+    "displayName": "Scott D. Pletcher",
+    "openAlexId": "A5082554084",
+    "orcid": "0000-0002-4812-3785",
+    "affiliation": "University of Michigan",
+    "affiliationCountry": "US",
+    "pubCount": 140,
+    "citedBy": 14435,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "caleb-finch": {
-    "error": "fetch failed"
+    "displayName": "Caleb E. Finch",
+    "openAlexId": "A5058186185",
+    "orcid": "0000-0002-7617-3958",
+    "affiliation": "University of Southern California",
+    "affiliationCountry": "US",
+    "pubCount": 676,
+    "citedBy": 51061,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "hassy-cohen": {
-    "error": "fetch failed"
+    "error": "no-results"
   },
   "sean-curran": {
-    "error": "fetch failed"
+    "displayName": "Sean P. Curran",
+    "openAlexId": "A5030553063",
+    "orcid": "0000-0001-7791-6453",
+    "affiliation": "University of Southern California",
+    "affiliationCountry": "US",
+    "pubCount": 106,
+    "citedBy": 3557,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "alexander-soukas": {
-    "error": "fetch failed"
+    "displayName": "Alexander A. Soukas",
+    "openAlexId": "A5002538089",
+    "orcid": "0000-0002-9100-2436",
+    "affiliation": "Broad Institute",
+    "affiliationCountry": "US",
+    "pubCount": 71,
+    "citedBy": 10832,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "kelvin-davies": {
-    "error": "fetch failed"
+    "displayName": "Kelvin J.A. Davies",
+    "openAlexId": "A5035047534",
+    "orcid": "0000-0001-7790-3003",
+    "affiliation": "University of Southern California",
+    "affiliationCountry": "US",
+    "pubCount": 378,
+    "citedBy": 56508,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "christian-pike": {
-    "error": "fetch failed"
+    "displayName": "Christian J. Pike",
+    "openAlexId": "A5007207994",
+    "orcid": "0000-0003-4577-7668",
+    "affiliation": "University of Southern California",
+    "affiliationCountry": "US",
+    "pubCount": 166,
+    "citedBy": 18491,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "tony-wyss-coray": {
-    "error": "fetch failed"
+    "displayName": "Tony Wyss‐Coray",
+    "openAlexId": "A5027893468",
+    "orcid": "0000-0001-5893-0831",
+    "affiliation": "VA Palo Alto Health Care System",
+    "affiliationCountry": "US",
+    "pubCount": 465,
+    "citedBy": 72627,
+    "_confidence": 0.9,
+    "_countryFiltered": false
   },
   "daniel-trott": {
-    "error": "fetch failed"
+    "displayName": "Daniel Wayne Trott",
+    "openAlexId": "A5083118197",
+    "orcid": "0000-0003-4872-4422",
+    "affiliation": "The University of Texas at Arlington",
+    "affiliationCountry": "US",
+    "pubCount": 81,
+    "citedBy": 2290,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "james-traniello": {
-    "error": "fetch failed"
+    "displayName": "James F. A. Traniello",
+    "openAlexId": "A5000012188",
+    "orcid": "0000-0002-5315-6987",
+    "affiliation": "Boston University",
+    "affiliationCountry": "US",
+    "pubCount": 222,
+    "citedBy": 10379,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "erzsebet-kokovay": {
-    "error": "fetch failed"
+    "displayName": "Erzsebet Kokovay",
+    "openAlexId": "A5052708426",
+    "orcid": null,
+    "affiliation": "The University of Texas at San Antonio Health Science Center",
+    "affiliationCountry": "US",
+    "pubCount": 37,
+    "citedBy": 3345,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "craig-atwood": {
-    "error": "fetch failed"
+    "displayName": "Craig Atwood",
+    "openAlexId": "A5067709976",
+    "orcid": "0000-0001-5040-1679",
+    "affiliation": "University of Wisconsin–Madison",
+    "affiliationCountry": "US",
+    "pubCount": 230,
+    "citedBy": 31010,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "steven-n-austad": {
-    "error": "fetch failed"
+    "displayName": "Steven N. Austad",
+    "openAlexId": "A5036998014",
+    "orcid": "0000-0003-4798-8442",
+    "affiliation": "University of Alabama at Birmingham",
+    "affiliationCountry": "US",
+    "pubCount": 298,
+    "citedBy": 18501,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "andrzej-bartke": {
-    "error": "fetch failed"
+    "displayName": "Andrzej Bartke",
+    "openAlexId": "A5018886262",
+    "orcid": "0000-0002-2569-557X",
+    "affiliation": "SIU Medicine",
+    "affiliationCountry": "US",
+    "pubCount": 786,
+    "citedBy": 36691,
+    "_confidence": 1,
+    "_countryFiltered": false
   },
   "elizabeth-blackburn": {
-    "error": "fetch failed"
+    "error": "OpenAlex 429"
   },
   "marian-walhout": {
-    "error": "fetch failed"
+    "error": "OpenAlex 429"
   },
   "john-tower": {
-    "error": "fetch failed"
+    "error": "OpenAlex 429"
   },
   "holly-van-remmen": {
-    "error": "fetch failed"
+    "error": "OpenAlex 429"
   },
   "douglas-c-wallace": {
     "error": "fetch failed"
