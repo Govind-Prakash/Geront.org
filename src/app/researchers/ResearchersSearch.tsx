@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { RESEARCHERS, type Researcher } from "@/data/researchers";
 
@@ -137,24 +138,14 @@ function ResearcherRow({
                 ▸
               </span>
             )}
-            <a
-              href={`https://scholar.google.com/scholar?q=${encodeURIComponent(r.name)}`}
-              target="_blank"
-              rel="noreferrer"
+            <Link
+              href={`/researchers/${r.slug}`}
               onClick={(e) => e.stopPropagation()}
-              className="inline-flex items-center gap-1 hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline underline-offset-2"
-              title={`Search ${r.name} on Google Scholar`}
+              className="hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline underline-offset-2"
+              title={`${r.name} profile`}
             >
               <Highlight text={r.name} query={query} />
-              <svg
-                aria-hidden
-                viewBox="0 0 20 20"
-                fill="currentColor"
-                className="h-3 w-3 opacity-40 shrink-0"
-              >
-                <path d="M12.75 2a.75.75 0 0 0 0 1.5h2.69L8.22 10.72a.75.75 0 1 0 1.06 1.06L16.5 4.56v2.69a.75.75 0 0 0 1.5 0v-4.5a.75.75 0 0 0-.75-.75h-4.5zM4.75 4A2.75 2.75 0 0 0 2 6.75v8.5A2.75 2.75 0 0 0 4.75 18h8.5A2.75 2.75 0 0 0 16 15.25v-3.5a.75.75 0 0 0-1.5 0v3.5c0 .69-.56 1.25-1.25 1.25h-8.5c-.69 0-1.25-.56-1.25-1.25v-8.5c0-.69.56-1.25 1.25-1.25h3.5a.75.75 0 0 0 0-1.5h-3.5z" />
-              </svg>
-            </a>
+            </Link>
           </div>
         </td>
         <td className="py-3 pr-4 align-top text-zinc-600 dark:text-zinc-400 w-1/2">
