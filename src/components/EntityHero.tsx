@@ -7,6 +7,7 @@ export function EntityHero({
   subtitle,
   description,
   stats,
+  avatar,
   children,
 }: {
   eyebrow: string;
@@ -14,6 +15,7 @@ export function EntityHero({
   subtitle?: string;
   description?: string;
   stats?: { label: string; value: ReactNode }[];
+  avatar?: ReactNode;
   children?: ReactNode;
 }) {
   return (
@@ -30,15 +32,20 @@ export function EntityHero({
         </Link>
       </div>
 
-      <h1 className="mt-3 font-display text-5xl tracking-tight leading-[1.05]">
-        {title}
-      </h1>
+      <div className="mt-3 flex items-start gap-5">
+        {avatar && <div className="shrink-0">{avatar}</div>}
+        <div className="min-w-0 flex-1">
+          <h1 className="font-display text-5xl tracking-tight leading-[1.05]">
+            {title}
+          </h1>
 
-      {subtitle && (
-        <p className="mt-2 text-lg text-emerald-700 dark:text-emerald-400">
-          {subtitle}
-        </p>
-      )}
+          {subtitle && (
+            <p className="mt-2 text-lg text-emerald-700 dark:text-emerald-400">
+              {subtitle}
+            </p>
+          )}
+        </div>
+      </div>
 
       {description && (
         <p className="mt-4 max-w-3xl text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">

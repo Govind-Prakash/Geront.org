@@ -3,6 +3,7 @@ import Link from "next/link";
 import { EntityHero } from "@/components/EntityHero";
 import { RelatedList, type RelatedItem } from "@/components/RelatedList";
 import { ExternalLinks } from "@/components/ExternalLinks";
+import { Avatar } from "@/components/Avatar";
 import { RESEARCHERS } from "@/data/researchers";
 import { INSTITUTES } from "@/data/institutes";
 import { TOPICS } from "@/data/topics";
@@ -98,6 +99,7 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
         eyebrow="Researcher · People"
         title={researcher.name}
         subtitle={[researcher.affiliation, researcher.country].filter(Boolean).join(" · ")}
+        avatar={<Avatar name={researcher.name} photo={researcher.photo} size={88} />}
         stats={[
           ...(typeof researcher.pubCount === "number"
             ? [{ label: "Publications", value: researcher.pubCount.toLocaleString() }]

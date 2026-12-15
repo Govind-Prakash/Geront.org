@@ -12,6 +12,7 @@ export type Researcher = {
   website?: string;
   twitter?: string;
   linkedin?: string;
+  photo?: string;
 };
 
 // Source: curated list from https://geront.org/biogerontologists/
@@ -416,5 +417,5 @@ export const RESEARCHERS: Researcher[] = [
   { slug: "francesca-duncan", name: "Francesca E. Duncan", country: "USA", focus: "Reproductive aging", model: "Mammals, humans"   , website: "https://labs.feinberg.northwestern.edu/duncan/", twitter: "NUDuncanLab" },
   { slug: "dorota-skowronska-krawczyk", name: "Dorota Skowronska-Krawczyk", country: "USA", focus: "Nuclear organization in aging", model: "Cell culture, mice"   , website: "http://dsklab.ucsd.edu/", twitter: "DrDorotaSK" },
   // Founder entry
-  { slug: "govind-prakash", name: "Govind Prakash", country: "Multiple (EU / India)", focus: "Biogerontology, bioinformatics, platform building", model: "Multi-species + data", twitter: "drgovindprakash", linkedin: "https://www.linkedin.com/in/drgovind" },
+  { slug: "govind-prakash", name: "Govind Prakash", country: "Multiple (EU / India)", focus: "Biogerontology, bioinformatics, platform building", model: "Multi-species + data", twitter: "drgovindprakash", linkedin: "https://www.linkedin.com/in/drgovind", photo: "/geront-images/govind.jpg" },
 ];
