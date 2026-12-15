@@ -48,6 +48,7 @@ const COLUMNS = [
       { href: "/topics", label: "Topics" },
       { href: "/digest", label: "Weekly Digest" },
       { href: "/ask", label: "Ask Geront" },
+      { href: "/about", label: "About" },
     ],
   },
 ];
@@ -80,13 +81,15 @@ export function Footer() {
 
         <div className="mt-10 pt-6 border-t border-zinc-200 dark:border-zinc-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex items-center gap-3 text-sm text-zinc-500">
-            <Image
-              src="/geront-images/geront.org.png"
-              alt="Geront"
-              width={876}
-              height={200}
-              className="h-5 w-auto dark:invert"
-            />
+            <Link href="/" aria-label="Geront home">
+              <Image
+                src="/geront-images/geront.org.png"
+                alt="Geront"
+                width={876}
+                height={200}
+                className="h-5 w-auto dark:invert hover:opacity-80 transition-opacity"
+              />
+            </Link>
             <span>· The aging research intelligence layer · © 2026</span>
           </div>
           <div className="flex items-center gap-4">

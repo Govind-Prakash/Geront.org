@@ -11,12 +11,12 @@ import { UPCOMING_CONFERENCES } from "@/data/conferences";
 
 export function WorldMap() {
   return (
-    <div className="map-ocean relative w-full rounded-2xl border border-zinc-200 dark:border-zinc-800 overflow-hidden">
+    <div className="map-ocean relative w-full overflow-hidden">
       <ComposableMap
         projection="geoNaturalEarth1"
-        projectionConfig={{ scale: 175 }}
-        width={980}
-        height={460}
+        projectionConfig={{ scale: 220, center: [10, 25] }}
+        width={1400}
+        height={520}
         style={{ width: "100%", height: "auto" }}
       >
         <defs>
@@ -52,7 +52,7 @@ export function WorldMap() {
         {INSTITUTES.map((i) => (
           <Marker key={i.slug} coordinates={[i.lng, i.lat]}>
             <circle
-              r={3}
+              r={4}
               className="fill-emerald-500 dark:fill-emerald-400"
               filter="url(#instGlow)"
             >
@@ -63,10 +63,10 @@ export function WorldMap() {
 
         {UPCOMING_CONFERENCES.map((c) => (
           <Marker key={c.slug} coordinates={[c.lng, c.lat]}>
-            <circle r={5} className="pulse-ring-outer fill-amber-500/25" />
-            <circle r={5} className="pulse-ring-inner fill-amber-500/40" />
+            <circle r={6} className="pulse-ring-outer fill-amber-500/25" />
+            <circle r={6} className="pulse-ring-inner fill-amber-500/40" />
             <circle
-              r={3.5}
+              r={4.5}
               className="fill-amber-500 dark:fill-amber-400"
               filter="url(#confGlow)"
             >
@@ -75,20 +75,6 @@ export function WorldMap() {
           </Marker>
         ))}
       </ComposableMap>
-
-      <div className="flex flex-wrap items-center justify-center gap-6 border-t border-zinc-200 dark:border-zinc-800 bg-white/60 dark:bg-black/40 px-4 py-3 text-xs text-zinc-600 dark:text-zinc-400 backdrop-blur">
-        <span className="inline-flex items-center gap-2">
-          <span className="inline-block h-2 w-2 rounded-full bg-emerald-500 dark:bg-emerald-400" />
-          Aging research institute
-        </span>
-        <span className="inline-flex items-center gap-2">
-          <span className="relative inline-block h-3 w-3">
-            <span className="pulse-ring-outer absolute inset-0 rounded-full bg-amber-500/30" />
-            <span className="absolute inset-[3px] rounded-full bg-amber-500 dark:bg-amber-400" />
-          </span>
-          Upcoming conference
-        </span>
-      </div>
     </div>
   );
 }
