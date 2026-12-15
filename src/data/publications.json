@@ -44544,5 +44544,56 @@
   },
   "luis-de-lecea": {
     "error": "OpenAlex 429 for A5055709520"
+  },
+  "john-h-morrison": {
+    "error": "OpenAlex 429 for A5045886993"
+  },
+  "stuart-kim": {
+    "error": "OpenAlex 429 for A5037896009"
+  },
+  "emmanuelle-passegue": {
+    "error": "OpenAlex 429 for A5016128169"
+  },
+  "maulik-patel": {
+    "error": "OpenAlex 429 for A5039668456"
+  },
+  "scott-pletcher": {
+    "error": "OpenAlex 429 for A5082554084"
+  },
+  "caleb-finch": {
+    "error": "OpenAlex 429 for A5058186185"
+  },
+  "sean-curran": {
+    "error": "OpenAlex 429 for A5030553063"
+  },
+  "alexander-soukas": {
+    "error": "OpenAlex 429 for A5002538089"
+  },
+  "kelvin-davies": {
+    "error": "OpenAlex 429 for A5035047534"
+  },
+  "christian-pike": {
+    "error": "OpenAlex 429 for A5007207994"
+  },
+  "tony-wyss-coray": {
+    "error": "OpenAlex 429 for A5027893468"
+  },
+  "daniel-trott": {
+    "error": "OpenAlex 429 for A5083118197"
+  },
+  "james-traniello": {
+    "error": "OpenAlex 429 for A5000012188"
+  },
+  "erzsebet-kokovay": {
+    "error": "OpenAlex 429 for A5052708426"
+  },
+  "craig-atwood": {
+    "error": "OpenAlex 429 for A5067709976"
+  },
+  "steven-n-austad": {
+    "error": "OpenAlex 429 for A5036998014"
+  },
+  "andrzej-bartke": {
+    "error": "OpenAlex 429 for A5018886262"
   }
 }

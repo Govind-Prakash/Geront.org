@@ -1,0 +1,1562 @@
+{
+  "eduardo-m-castano": {
+    "status": "skipped-no-orcid"
+  },
+  "matt-piper": {
+    "status": "skipped-no-orcid"
+  },
+  "lindsay-wu": {
+    "status": "no-photo",
+    "qid": "Q59640782"
+  },
+  "andrea-maier": {
+    "status": "ok",
+    "qid": "Q25693002",
+    "filename": "Andrea Maier.png",
+    "licence": "CC BY 3.0",
+    "author": "Universiteit van Nederland",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pidder-jansen-durr": {
+    "status": "no-photo",
+    "qid": "Q57081628"
+  },
+  "jerome-mertens": {
+    "status": "skipped-no-orcid"
+  },
+  "elly-tanaka": {
+    "status": "ok",
+    "qid": "Q41048178",
+    "filename": "Elly Tanaka - Buch Wien 2025.JPG",
+    "licence": "CC BY-SA 4.0",
+    "author": "C.Stadler/Bwag",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "beatrix-grubeck-loebenstein": {
+    "status": "skipped-no-orcid"
+  },
+  "frank-madeo": {
+    "status": "no-photo",
+    "qid": "Q87617373"
+  },
+  "guenter-lepperdinger": {
+    "status": "no-photo",
+    "qid": "Q137023449"
+  },
+  "regina-grillari": {
+    "status": "skipped-no-orcid"
+  },
+  "oliver-pusch": {
+    "status": "no-photo",
+    "qid": "Q57082097"
+  },
+  "bart-braeckman": {
+    "status": "no-photo",
+    "qid": "Q56296403"
+  },
+  "liesbet-temmerman": {
+    "status": "no-photo",
+    "qid": "Q38322258"
+  },
+  "stuart-maudsley": {
+    "status": "no-photo",
+    "qid": "Q101047833"
+  },
+  "olivier-toussaint": {
+    "status": "skipped-no-orcid"
+  },
+  "marcelo-mori": {
+    "status": "no-photo",
+    "qid": "Q57006246"
+  },
+  "alicia-kowaltowski": {
+    "status": "ok",
+    "qid": "Q93093999",
+    "filename": "Alicia Kowaltowski at AAAS 2025 01 (cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "John Sears",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "juliana-camacho": {
+    "status": "no-entry",
+    "orcid": "0000-0001-8473-2636"
+  },
+  "fernanda-marques-da-cunha": {
+    "status": "no-photo",
+    "qid": "Q61037236"
+  },
+  "wilson-jacob-filho": {
+    "status": "no-photo",
+    "qid": "Q88798782"
+  },
+  "seigfried-hekimi": {
+    "status": "skipped-no-orcid"
+  },
+  "james-w-dennis": {
+    "status": "no-photo",
+    "qid": "Q97643593"
+  },
+  "stefan-taubert": {
+    "status": "no-photo",
+    "qid": "Q55292985"
+  },
+  "karl-riabowol": {
+    "status": "no-photo",
+    "qid": "Q91378069"
+  },
+  "matthew-pamenter": {
+    "status": "no-photo",
+    "qid": "Q89636220"
+  },
+  "mylene-aubertin-leheudre": {
+    "status": "no-entry",
+    "orcid": "0000-0002-6796-6710"
+  },
+  "jeremy-van-raamsdonk": {
+    "status": "no-photo",
+    "qid": "Q88011528"
+  },
+  "judd-aiken": {
+    "status": "no-photo",
+    "qid": "Q42672302"
+  },
+  "florian-bentzinger": {
+    "status": "no-photo",
+    "qid": "Q81795999"
+  },
+  "claudio-hetz": {
+    "status": "no-photo",
+    "qid": "Q97544960"
+  },
+  "andrea-calixto": {
+    "status": "no-photo",
+    "qid": "Q78838019"
+  },
+  "rebeca-aldunate": {
+    "status": "no-entry",
+    "orcid": "0000-0002-5540-3187"
+  },
+  "christian-gonzalez-billault": {
+    "status": "no-photo",
+    "qid": "Q92609186"
+  },
+  "andrea-slachevsky": {
+    "status": "no-photo",
+    "qid": "Q42837721"
+  },
+  "felipe-court": {
+    "status": "no-photo",
+    "qid": "Q89665191"
+  },
+  "miguel-concha": {
+    "status": "no-photo",
+    "qid": "Q88846279"
+  },
+  "meng-qiu-dong": {
+    "status": "skipped-no-orcid"
+  },
+  "yidong-shen": {
+    "status": "no-entry",
+    "orcid": "0000-0002-4930-8976"
+  },
+  "ying-liu": {
+    "status": "no-photo",
+    "qid": "Q90117452"
+  },
+  "shi-qing-cai": {
+    "status": "skipped-no-orcid"
+  },
+  "philipp-khaitovich": {
+    "status": "no-entry",
+    "orcid": "0000-0002-4305-0054"
+  },
+  "manlio-vinciguerra": {
+    "status": "no-photo",
+    "qid": "Q37369918"
+  },
+  "martin-reichard": {
+    "status": "ok",
+    "qid": "Q21502517",
+    "filename": "Martin Reichard, zoolog.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Akademie věd České republiky",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "morten-scheibye-knudsen": {
+    "status": "ok",
+    "qid": "Q37375226",
+    "filename": "Morten Scheibye-Knudsen by Christian Ursilva.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Christian Ursilva from København, Danmark",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "vilhelm-bohr": {
+    "status": "no-photo",
+    "qid": "Q89667423"
+  },
+  "martin-lauritzen": {
+    "status": "ok",
+    "qid": "Q37828860",
+    "filename": "Martin Lauritzen Wiki.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Imussumi",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "simon-holst-bekker-jensen": {
+    "status": "ok",
+    "qid": "Q27523475",
+    "filename": "SimonBekkerJensen13.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Stefan64",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "lene-juel-rasmussen": {
+    "status": "no-photo",
+    "qid": "Q42427537"
+  },
+  "ian-david-hickson": {
+    "status": "no-photo",
+    "qid": "Q21165114"
+  },
+  "rudi-westendorp": {
+    "status": "no-photo",
+    "qid": "Q27070673"
+  },
+  "andres-lopez-contreras": {
+    "status": "no-photo",
+    "qid": "Q51774482"
+  },
+  "sara-wickstrom": {
+    "status": "no-photo",
+    "qid": "Q141156064"
+  },
+  "pekka-katajisto": {
+    "status": "no-photo",
+    "qid": "Q56507041"
+  },
+  "juha-saarikangas": {
+    "status": "skipped-no-orcid"
+  },
+  "hugo-aguilaniu": {
+    "status": "ok",
+    "qid": "Q91546476",
+    "filename": "Hugo Aguilaniu.jpg",
+    "licence": "CC BY 4.0",
+    "author": "Ricardo Borges",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "guido-kroemer": {
+    "status": "no-photo",
+    "qid": "Q19508945"
+  },
+  "oliver-bischof": {
+    "status": "no-photo",
+    "qid": "Q96230662"
+  },
+  "capucine-trollet": {
+    "status": "no-photo",
+    "qid": "Q42323052"
+  },
+  "vincent-mouly": {
+    "status": "no-photo",
+    "qid": "Q38304925"
+  },
+  "shahragim-tajbakhsh": {
+    "status": "no-photo",
+    "qid": "Q62560517"
+  },
+  "gillian-butler-browne": {
+    "status": "no-photo",
+    "qid": "Q56381067"
+  },
+  "gilles-charvin": {
+    "status": "no-photo",
+    "qid": "Q58808291"
+  },
+  "adam-antebi": {
+    "status": "no-photo",
+    "qid": "Q92214488"
+  },
+  "linda-partridge": {
+    "status": "ok",
+    "qid": "Q6551889",
+    "filename": "Linda Partridge 01.JPG",
+    "licence": "CC BY-SA 4.0",
+    "author": "Bengt Oberger",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "martin-denzel": {
+    "status": "no-photo",
+    "qid": "Q59700442"
+  },
+  "dario-valenzano": {
+    "status": "no-photo",
+    "qid": "Q40085781"
+  },
+  "della-david": {
+    "status": "no-photo",
+    "qid": "Q50638255"
+  },
+  "shahaf-peleg": {
+    "status": "no-photo",
+    "qid": "Q40629360"
+  },
+  "david-vilchez": {
+    "status": "skipped-no-orcid"
+  },
+  "bjorn-schumacher": {
+    "status": "no-photo",
+    "qid": "Q37376145"
+  },
+  "thorsten-hoppe": {
+    "status": "no-photo",
+    "qid": "Q38642281"
+  },
+  "jan-hoeijmakers": {
+    "status": "no-entry",
+    "orcid": "0000-0003-3526-7795"
+  },
+  "christoph-englert": {
+    "status": "no-photo",
+    "qid": "Q51818540"
+  },
+  "maria-ermolaeva": {
+    "status": "no-photo",
+    "qid": "Q101166913"
+  },
+  "steve-hoffmann": {
+    "status": "no-photo",
+    "qid": "Q133495027"
+  },
+  "helen-morrison": {
+    "status": "no-photo",
+    "qid": "Q37380020"
+  },
+  "francesco-neri": {
+    "status": "no-photo",
+    "qid": "Q56812779"
+  },
+  "k-lenhard-rudolph": {
+    "status": "no-photo",
+    "qid": "Q21491023"
+  },
+  "julia-von-maltzahn": {
+    "status": "no-photo",
+    "qid": "Q21263855"
+  },
+  "zhao-qi-wang": {
+    "status": "no-entry",
+    "orcid": "0000-0003-0894-8165"
+  },
+  "james-bruce-stewart": {
+    "status": "no-photo",
+    "qid": "Q42048741"
+  },
+  "james-adjaye": {
+    "status": "no-photo",
+    "qid": "Q71770517"
+  },
+  "alessandro-cellerino": {
+    "status": "no-photo",
+    "qid": "Q21388521"
+  },
+  "manja-marz": {
+    "status": "ok",
+    "qid": "Q87730329",
+    "filename": "Manja Marz.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "SoundChameleon",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cristina-gonzalez-estevez": {
+    "status": "no-photo",
+    "qid": "Q80477449"
+  },
+  "ralf-baumeister": {
+    "status": "no-photo",
+    "qid": "Q99521"
+  },
+  "holger-bierhoff": {
+    "status": "no-photo",
+    "qid": "Q100748128"
+  },
+  "heinrich-jasper": {
+    "status": "no-photo",
+    "qid": "Q17505142"
+  },
+  "reinier-boon": {
+    "status": "no-photo",
+    "qid": "Q40531532"
+  },
+  "celia-martinez-jimenez": {
+    "status": "no-photo",
+    "qid": "Q79787054"
+  },
+  "leo-kurian": {
+    "status": "no-photo",
+    "qid": "Q41679236"
+  },
+  "nektarios-tavernarakis": {
+    "status": "ok",
+    "qid": "Q20986533",
+    "filename": "Nektarios Tavernarakis.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Kastritis",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "efstathios-gonos": {
+    "status": "no-entry",
+    "orcid": "0000-0001-8956-9954"
+  },
+  "george-garinis": {
+    "status": "no-photo",
+    "qid": "Q37376118"
+  },
+  "alex-zhavoronkov": {
+    "status": "ok",
+    "qid": "Q16218945",
+    "filename": "Alex Zhavoronkov at WEF 2024 Annual Meeting of the New Champions.png",
+    "licence": "CC BY 3.0",
+    "author": "World Economic Forum",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "orsolya-kapuy": {
+    "status": "no-photo",
+    "qid": "Q88323431"
+  },
+  "csaba-soti": {
+    "status": "no-photo",
+    "qid": "Q86477465"
+  },
+  "tibor-vellai": {
+    "status": "no-photo",
+    "qid": "Q89165859"
+  },
+  "arnab-mukhopadhyay": {
+    "status": "no-photo",
+    "qid": "Q56929993"
+  },
+  "daman-saluja": {
+    "status": "no-entry",
+    "orcid": "0000-0002-9544-5170"
+  },
+  "sanjeev-galande": {
+    "status": "no-photo",
+    "qid": "Q89620371"
+  },
+  "ehud-cohen": {
+    "status": "no-photo",
+    "qid": "Q37834766"
+  },
+  "kinneret-keren": {
+    "status": "ok",
+    "qid": "Q25493875",
+    "filename": "KinneretKeren.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Amirz2001",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "anat-ben-zvi": {
+    "status": "skipped-no-orcid"
+  },
+  "michael-klutstein": {
+    "status": "no-photo",
+    "qid": "Q91571487"
+  },
+  "fabrizio-dadda-di-fagagna": {
+    "status": "no-photo",
+    "qid": "Q63134071"
+  },
+  "raffaella-di-micco": {
+    "status": "no-photo",
+    "qid": "Q79394349"
+  },
+  "naoki-hisamoto": {
+    "status": "no-photo",
+    "qid": "Q92351151"
+  },
+  "eisuke-nishida": {
+    "status": "no-photo",
+    "qid": "Q88734790"
+  },
+  "tamotsu-yoshimori": {
+    "status": "no-photo",
+    "qid": "Q56654210"
+  },
+  "alexander-deluna": {
+    "status": "no-photo",
+    "qid": "Q56383967"
+  },
+  "eugene-berezikov": {
+    "status": "skipped-no-orcid"
+  },
+  "cor-calkhoven": {
+    "status": "skipped-no-orcid"
+  },
+  "michael-chang": {
+    "status": "no-photo",
+    "qid": "Q37393331"
+  },
+  "marco-demaria": {
+    "status": "no-photo",
+    "qid": "Q41389841"
+  },
+  "victor-guryev": {
+    "status": "no-photo",
+    "qid": "Q55292817"
+  },
+  "gerald-de-haan": {
+    "status": "no-photo",
+    "qid": "Q21552183"
+  },
+  "ellen-nollen": {
+    "status": "no-photo",
+    "qid": "Q21552116"
+  },
+  "liesbeth-veenhoff": {
+    "status": "no-photo",
+    "qid": "Q64682098"
+  },
+  "eline-slagboom": {
+    "status": "ok",
+    "qid": "Q5361119",
+    "filename": "Eline Slagboom.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "Molepi",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "riekelt-houtkooper": {
+    "status": "no-photo",
+    "qid": "Q37370489"
+  },
+  "peter-de-keizer": {
+    "status": "no-photo",
+    "qid": "Q63389959"
+  },
+  "fei-fang": {
+    "status": "no-photo",
+    "qid": "Q60716340"
+  },
+  "claudia-almeida": {
+    "status": "no-photo",
+    "qid": "Q56505302"
+  },
+  "claudia-cavadas": {
+    "status": "ok",
+    "qid": "Q42452365",
+    "filename": "Cláudia Cavadas.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Daniel Rocha",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "miguel-ferreira": {
+    "status": "no-photo",
+    "qid": "Q41800174"
+  },
+  "elsa-logarinho": {
+    "status": "ok",
+    "qid": "Q47503339",
+    "filename": "Elsa Logarinho.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Augusto Brázio",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "miguel-seabra": {
+    "status": "no-photo",
+    "qid": "Q37382816"
+  },
+  "tacutu-robi": {
+    "status": "skipped-no-orcid"
+  },
+  "alexey-moskalev": {
+    "status": "ok",
+    "qid": "Q15073761",
+    "filename": "Алексей Москалев 21 ноября 2018 года.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Иван Абатуров",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "peter-fedichev": {
+    "status": "no-photo",
+    "qid": "Q58366562"
+  },
+  "jan-gruber": {
+    "status": "no-photo",
+    "qid": "Q90699140"
+  },
+  "shih-yin-tsai": {
+    "status": "skipped-no-orcid"
+  },
+  "brian-kennedy": {
+    "status": "no-photo",
+    "qid": "Q57312179"
+  },
+  "hong-gil-nam": {
+    "status": "ok",
+    "qid": "Q16180427",
+    "filename": "남홍길.png",
+    "licence": "CC BY-SA 3.0",
+    "author": "남홍길",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pyung-ok-lim": {
+    "status": "no-photo",
+    "qid": "Q98176124"
+  },
+  "hye-ryun-woo": {
+    "status": "no-photo",
+    "qid": "Q92218304"
+  },
+  "june-m-kwak": {
+    "status": "no-photo",
+    "qid": "Q91329953"
+  },
+  "nicholas-stroustrup": {
+    "status": "no-photo",
+    "qid": "Q42698196"
+  },
+  "maria-blasco": {
+    "status": "ok",
+    "qid": "Q1525754",
+    "filename": "María Antonia Blasco Marhuenda recibiendo los Premios a la Investigación 2014-2015 de la Comunidad de Madrid (cropped).jpg",
+    "licence": "CC BY 2.0",
+    "author": "Cristina Cifuentes",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "manuel-serrano": {
+    "status": "ok",
+    "qid": "Q5994349",
+    "filename": "Manuel Serrano.png",
+    "licence": "CC BY-SA 4.0",
+    "author": "Nuclearcats4",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pura-munoz-canoves": {
+    "status": "no-photo",
+    "qid": "Q23505252"
+  },
+  "manuel-collado": {
+    "status": "skipped-no-orcid"
+  },
+  "maria-d-mayan": {
+    "status": "no-photo",
+    "qid": "Q96206616"
+  },
+  "thomas-nystrom": {
+    "status": "no-photo",
+    "qid": "Q6020781"
+  },
+  "martin-lind": {
+    "status": "no-photo",
+    "qid": "Q46384341"
+  },
+  "nils-goran-larsson": {
+    "status": "skipped-no-orcid"
+  },
+  "christian-riedel": {
+    "status": "no-photo",
+    "qid": "Q42723210"
+  },
+  "ulf-brunk": {
+    "status": "skipped-no-orcid"
+  },
+  "johan-auwerx": {
+    "status": "no-photo",
+    "qid": "Q28468898"
+  },
+  "michael-ristow": {
+    "status": "ok",
+    "qid": "Q99346",
+    "filename": "ETH-BIB-Ristow, Michael (1967-)-Portr 18968.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Giulia Marthaler",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "laurent-keller": {
+    "status": "no-photo",
+    "qid": "Q6501152"
+  },
+  "claudio-de-virgilio": {
+    "status": "no-photo",
+    "qid": "Q28321872"
+  },
+  "simon-blanchoud": {
+    "status": "no-photo",
+    "qid": "Q57321160"
+  },
+  "anna-jazwinska-muller": {
+    "status": "skipped-no-orcid"
+  },
+  "alexander-eggel": {
+    "status": "no-photo",
+    "qid": "Q57073200"
+  },
+  "thomas-flatt": {
+    "status": "no-photo",
+    "qid": "Q37373736"
+  },
+  "rudiyanto-gunawan": {
+    "status": "no-photo",
+    "qid": "Q41047084"
+  },
+  "matthias-altmeyer": {
+    "status": "no-photo",
+    "qid": "Q47093646"
+  },
+  "collin-ewald": {
+    "status": "ok",
+    "qid": "Q57023696",
+    "filename": "ETH-BIB-Collin, Ewald-Portr 17410.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Marthaler, Giulia",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "michael-hall": {
+    "status": "ok",
+    "qid": "Q1928689",
+    "filename": "Michael N Hall.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Ingrid Singh, Photo Department, Biozentrum, University of Basel, Switzerland",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "christoph-handschin": {
+    "status": "ok",
+    "qid": "Q14865377",
+    "filename": "Christoph Handschin 2012.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Ingrid Singh, Photographer, Biozentrum, University of Basel",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "alejandro-ocampo": {
+    "status": "no-photo",
+    "qid": "Q60220757"
+  },
+  "brigitte-galliot": {
+    "status": "no-photo",
+    "qid": "Q43110827"
+  },
+  "joachim-lingner": {
+    "status": "ok",
+    "qid": "Q55302211",
+    "filename": "200902 EPFL Joachim Lingner Portrait.jpg",
+    "licence": "CC BY 4.0",
+    "author": "EPFL-MEDIACOM",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "benjamin-towbin": {
+    "status": "no-photo",
+    "qid": "Q57334728"
+  },
+  "artur-kadurin": {
+    "status": "no-photo",
+    "qid": "Q56468564"
+  },
+  "ao-lin-hsu": {
+    "status": "no-photo",
+    "qid": "Q60976790"
+  },
+  "joao-pedro-magalhaes": {
+    "status": "no-photo",
+    "qid": "Q20049095"
+  },
+  "david-gems": {
+    "status": "no-photo",
+    "qid": "Q5234076"
+  },
+  "rebecca-taylor": {
+    "status": "no-photo",
+    "qid": "Q83192586"
+  },
+  "nazif-alic": {
+    "status": "no-photo",
+    "qid": "Q30362466"
+  },
+  "jurg-bahler": {
+    "status": "no-photo",
+    "qid": "Q53588046"
+  },
+  "lazaros-foukas": {
+    "status": "no-photo",
+    "qid": "Q88737094"
+  },
+  "john-labbadia": {
+    "status": "no-photo",
+    "qid": "Q90963076"
+  },
+  "david-weinkove": {
+    "status": "no-photo",
+    "qid": "Q39646966"
+  },
+  "alexei-maklakov": {
+    "status": "no-photo",
+    "qid": "Q88313900"
+  },
+  "janet-thornton": {
+    "status": "ok",
+    "qid": "Q6153626",
+    "filename": "Plos thornton.jpg",
+    "licence": "CC BY 3.0",
+    "author": "Unknown authorUnknown author",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "colin-selman": {
+    "status": "no-photo",
+    "qid": "Q43197641"
+  },
+  "mirre-simons": {
+    "status": "no-photo",
+    "qid": "Q60731349"
+  },
+  "cathy-slack": {
+    "status": "no-photo",
+    "qid": "Q57032071"
+  },
+  "paul-shiels": {
+    "status": "no-photo",
+    "qid": "Q46191715"
+  },
+  "alessio-vagnoni": {
+    "status": "no-photo",
+    "qid": "Q88200758"
+  },
+  "natalia-sanchez-soriano": {
+    "status": "no-photo",
+    "qid": "Q88081210"
+  },
+  "alex-gould": {
+    "status": "no-photo",
+    "qid": "Q51956194"
+  },
+  "helena-cocheme": {
+    "status": "no-photo",
+    "qid": "Q103745262"
+  },
+  "dan-lambert": {
+    "status": "skipped-no-orcid"
+  },
+  "lynne-cox": {
+    "status": "no-photo",
+    "qid": "Q47503394"
+  },
+  "neil-metcalfe": {
+    "status": "no-photo",
+    "qid": "Q51169837"
+  },
+  "pat-monaghan": {
+    "status": "no-photo",
+    "qid": "Q20687752"
+  },
+  "john-speakman": {
+    "status": "ok",
+    "qid": "Q11252032",
+    "filename": "John Speakman Royal Society.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Duncan.Hull",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "alexandra-stolzing": {
+    "status": "ok",
+    "qid": "Q42314826",
+    "filename": "Lift Basel 2015-205 (22557971330).jpg",
+    "licence": "CC BY 2.0",
+    "author": "liftconferencephotos from Geneva, Switzerland",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "janet-m-lord": {
+    "status": "ok",
+    "qid": "Q56014747",
+    "filename": "Janet Lord on Move it or Lose it UK.jpg",
+    "licence": "CC BY 3.0",
+    "author": "Move it or Lose it UK",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "fabrice-caudron": {
+    "status": "no-photo",
+    "qid": "Q57958362"
+  },
+  "daniel-munoz-espin": {
+    "status": "no-photo",
+    "qid": "Q90252207"
+  },
+  "cleo-bishop": {
+    "status": "no-entry",
+    "orcid": "0000-0002-6189-8163"
+  },
+  "david-steinsaltz": {
+    "status": "no-entry",
+    "orcid": "0000-0003-3044-5433"
+  },
+  "aziz-aboobaker": {
+    "status": "no-photo",
+    "qid": "Q54206627"
+  },
+  "olivia-casanueva": {
+    "status": "no-photo",
+    "qid": "Q80214621"
+  },
+  "peter-d-adams": {
+    "status": "no-photo",
+    "qid": "Q92534374"
+  },
+  "ilaria-bellantuono": {
+    "status": "no-photo",
+    "qid": "Q57414970"
+  },
+  "myriam-chimen": {
+    "status": "no-photo",
+    "qid": "Q59706260"
+  },
+  "jennifer-tullet": {
+    "status": "no-photo",
+    "qid": "Q59103970"
+  },
+  "sian-henson": {
+    "status": "skipped-no-orcid"
+  },
+  "adam-sharples": {
+    "status": "skipped-no-orcid"
+  },
+  "deborah-dunn-walters": {
+    "status": "skipped-no-orcid"
+  },
+  "bradley-elliott": {
+    "status": "no-photo",
+    "qid": "Q88045290"
+  },
+  "elizabeth-veal": {
+    "status": "no-photo",
+    "qid": "Q44026974"
+  },
+  "patricija-van-oosten-hawle": {
+    "status": "no-photo",
+    "qid": "Q59951154"
+  },
+  "alexandre-benedetto": {
+    "status": "no-photo",
+    "qid": "Q47502172"
+  },
+  "kristina-kirschner": {
+    "status": "no-photo",
+    "qid": "Q50068106"
+  },
+  "taranjit-singh-rai": {
+    "status": "no-photo",
+    "qid": "Q55293961"
+  },
+  "c-ronald-kahn": {
+    "status": "ok",
+    "qid": "Q16106681",
+    "filename": "Dr. C. Ronald Kahn.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Joslin Diabetes Center",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "cynthia-kenyon": {
+    "status": "ok",
+    "qid": "Q437333",
+    "filename": "Cyntia Kenyon 01.JPG",
+    "licence": "CC BY-SA 4.0",
+    "author": "Bengt Oberger",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "william-mair": {
+    "status": "no-photo",
+    "qid": "Q47452466"
+  },
+  "andrew-dillin": {
+    "status": "no-photo",
+    "qid": "Q19938273"
+  },
+  "keith-blackwell": {
+    "status": "no-entry",
+    "orcid": "0000-0003-3763-9134"
+  },
+  "david-sinclair": {
+    "status": "ok",
+    "qid": "Q5239823",
+    "filename": "David Sinclair.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Editor5627",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tom-misteli": {
+    "status": "ok",
+    "qid": "Q7816902",
+    "filename": "Director of the Center for Cancer Research at the National Cancer Institute Tom Misteli.png",
+    "licence": "Public domain",
+    "author": "Staff Photographer at The National Institutes of Health Chia-Chi Charlie Chang",
+    "licenceUrl": null
+  },
+  "michael-petrascheck": {
+    "status": "no-photo",
+    "qid": "Q57161602"
+  },
+  "gary-ruvkun": {
+    "status": "ok",
+    "qid": "Q504021",
+    "filename": "Gary Ruvkun, 2024 Nobel Prize Laureate in Medicine.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Arthur Petron",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "coleen-murphy": {
+    "status": "no-photo",
+    "qid": "Q57215245"
+  },
+  "anne-brunet": {
+    "status": "no-photo",
+    "qid": "Q17489571"
+  },
+  "peter-douglas": {
+    "status": "no-photo",
+    "qid": "Q42883482"
+  },
+  "hyun-eui-kim": {
+    "status": "no-entry",
+    "orcid": "0000-0003-1495-1993"
+  },
+  "celine-riera": {
+    "status": "skipped-no-orcid"
+  },
+  "judith-campisi": {
+    "status": "no-photo",
+    "qid": "Q19956736"
+  },
+  "monica-driscoll": {
+    "status": "no-photo",
+    "qid": "Q78823057"
+  },
+  "matt-kaeberlein": {
+    "status": "ok",
+    "qid": "Q6788872",
+    "filename": "Kaeberlein headshot2026.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "MatthewGorelik1",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "marcia-haigis": {
+    "status": "no-photo",
+    "qid": "Q89295268"
+  },
+  "thomas-rando": {
+    "status": "ok",
+    "qid": "Q79331501",
+    "filename": "Thomas A. Rando.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Jessica Washington",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rochelle-buffenstein": {
+    "status": "ok",
+    "qid": "Q17488221",
+    "filename": "Rochelle Buffenstein.png",
+    "licence": "CC BY-SA 4.0",
+    "author": "VAmoroso13",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "yousin-suh": {
+    "status": "no-photo",
+    "qid": "Q97905875"
+  },
+  "dana-miller": {
+    "status": "skipped-no-orcid"
+  },
+  "malene-hansen": {
+    "status": "no-photo",
+    "qid": "Q57337638"
+  },
+  "nir-barzilai": {
+    "status": "no-photo",
+    "qid": "Q16727406"
+  },
+  "ana-maria-cuervo": {
+    "status": "ok",
+    "qid": "Q19766132",
+    "filename": "Ana Maria Cuervo.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Ana María Cuervo and Gustavocarra",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "david-sabatini": {
+    "status": "skipped-no-orcid"
+  },
+  "steve-horvath": {
+    "status": "ok",
+    "qid": "Q30595792",
+    "filename": "Steve Horvath, UCLA professor, presenting a talk June 2015.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Joe Bio",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "vera-gorbunova": {
+    "status": "ok",
+    "qid": "Q30089943",
+    "filename": "VeraGorbunova.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Lisichka88",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "daniel-promislow": {
+    "status": "no-photo",
+    "qid": "Q23683437"
+  },
+  "james-r-mitchell": {
+    "status": "no-entry",
+    "orcid": "0000-0003-1565-603X"
+  },
+  "hao-li": {
+    "status": "skipped-no-orcid"
+  },
+  "rafael-de-cabo": {
+    "status": "no-photo",
+    "qid": "Q20675650"
+  },
+  "marc-tatar": {
+    "status": "no-photo",
+    "qid": "Q61115357"
+  },
+  "james-kirkland": {
+    "status": "no-photo",
+    "qid": "Q90246574"
+  },
+  "eduardo-chini": {
+    "status": "no-photo",
+    "qid": "Q102075635"
+  },
+  "richard-a-miller": {
+    "status": "no-photo",
+    "qid": "Q92687565"
+  },
+  "alejandro-sanchez-alvarado": {
+    "status": "ok",
+    "qid": "Q27916228",
+    "filename": "Photo A. Sanchez Alvarado Si'an Kaan.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Alejo1",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "peter-reddien": {
+    "status": "no-photo",
+    "qid": "Q88073376"
+  },
+  "george-church": {
+    "status": "ok",
+    "qid": "Q3298995",
+    "filename": "George Church in 2023 06.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Christopher Michel",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "amy-wagers": {
+    "status": "no-photo",
+    "qid": "Q93183706"
+  },
+  "richard-morimoto": {
+    "status": "no-photo",
+    "qid": "Q11248878"
+  },
+  "dena-dubal": {
+    "status": "no-photo",
+    "qid": "Q86899606"
+  },
+  "pankaj-kapahi": {
+    "status": "no-photo",
+    "qid": "Q67220597"
+  },
+  "gordon-lithgow": {
+    "status": "no-photo",
+    "qid": "Q121878382"
+  },
+  "lizhen-chen": {
+    "status": "no-photo",
+    "qid": "Q95328246"
+  },
+  "rong-li": {
+    "status": "ok",
+    "qid": "Q21174073",
+    "filename": "RongLi.png",
+    "licence": "CC BY-SA 4.0",
+    "author": "Jmesser5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bess-frost": {
+    "status": "no-photo",
+    "qid": "Q56241080"
+  },
+  "andrew-m-pickering": {
+    "status": "no-entry",
+    "orcid": "0000-0001-5530-9046"
+  },
+  "karl-a-rodriguez": {
+    "status": "skipped-no-orcid"
+  },
+  "corinna-n-ross": {
+    "status": "no-photo",
+    "qid": "Q89534903"
+  },
+  "suzette-tardif": {
+    "status": "no-photo",
+    "qid": "Q89534901"
+  },
+  "murat-acar": {
+    "status": "skipped-no-orcid"
+  },
+  "juan-carlos-izpisua-belmonte": {
+    "status": "ok",
+    "qid": "Q6299291",
+    "filename": "Juan Carlos Izpisua Belmonte 2018.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Chris Keeney",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "satchidananda-panda": {
+    "status": "no-photo",
+    "qid": "Q89419411"
+  },
+  "valter-longo": {
+    "status": "ok",
+    "qid": "Q3554167",
+    "filename": "Valter Longo 2022.png",
+    "licence": "CC BY 3.0",
+    "author": "The Dr. Gundry Podcast",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "leonard-guarente": {
+    "status": "no-photo",
+    "qid": "Q6525606"
+  },
+  "norbert-perrimon": {
+    "status": "no-photo",
+    "qid": "Q38523404"
+  },
+  "shawn-ahmed": {
+    "status": "no-photo",
+    "qid": "Q92675201"
+  },
+  "beth-levine": {
+    "status": "no-photo",
+    "qid": "Q4897570"
+  },
+  "meng-wang": {
+    "status": "no-entry",
+    "orcid": "0000-0003-2085-6191"
+  },
+  "susana-gonzalo": {
+    "status": "no-photo",
+    "qid": "Q57416940"
+  },
+  "shin-ichiro-imai": {
+    "status": "skipped-no-orcid"
+  },
+  "berenice-benayoun": {
+    "status": "no-photo",
+    "qid": "Q57331707"
+  },
+  "javier-apfeld": {
+    "status": "no-photo",
+    "qid": "Q57321261"
+  },
+  "anastasia-baryshnikova": {
+    "status": "no-photo",
+    "qid": "Q37830985"
+  },
+  "carmela-sidrauski": {
+    "status": "no-photo",
+    "qid": "Q83235691"
+  },
+  "vadim-gladyshev": {
+    "status": "no-photo",
+    "qid": "Q44066308"
+  },
+  "andrew-brack": {
+    "status": "no-entry",
+    "orcid": "0000-0002-8798-7084"
+  },
+  "zhixun-dou": {
+    "status": "no-photo",
+    "qid": "Q100316292"
+  },
+  "ashani-weeraratna": {
+    "status": "no-photo",
+    "qid": "Q55434958"
+  },
+  "ursula-jakob": {
+    "status": "no-photo",
+    "qid": "Q90167292"
+  },
+  "dudley-lamming": {
+    "status": "no-photo",
+    "qid": "Q53998109"
+  },
+  "celina-juliano": {
+    "status": "no-photo",
+    "qid": "Q89790352"
+  },
+  "alicia-melendez": {
+    "status": "no-entry",
+    "orcid": "0000-0002-1362-7705"
+  },
+  "rozalyn-anderson": {
+    "status": "no-photo",
+    "qid": "Q17505047"
+  },
+  "john-sedivy": {
+    "status": "no-photo",
+    "qid": "Q21062965"
+  },
+  "alessandro-bartolomucci": {
+    "status": "no-photo",
+    "qid": "Q95319126"
+  },
+  "stephen-helfand": {
+    "status": "skipped-no-orcid"
+  },
+  "ashley-webb": {
+    "status": "no-photo",
+    "qid": "Q60055344"
+  },
+  "nicola-neretti": {
+    "status": "no-photo",
+    "qid": "Q39272307"
+  },
+  "david-rand": {
+    "status": "ok",
+    "qid": "Q5233944",
+    "filename": "DavidGRandPic.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "NBeale",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "louis-lapierre": {
+    "status": "skipped-no-orcid"
+  },
+  "christopher-martens": {
+    "status": "skipped-no-orcid"
+  },
+  "hua-bai": {
+    "status": "no-photo",
+    "qid": "Q60058332"
+  },
+  "mark-mccormick": {
+    "status": "no-entry",
+    "orcid": "0000-0002-4916-8280"
+  },
+  "jennifer-garrison": {
+    "status": "no-entry",
+    "orcid": "0000-0002-5621-2139"
+  },
+  "jessica-bernard": {
+    "status": "no-photo",
+    "qid": "Q60446353"
+  },
+  "mike-lustgarten": {
+    "status": "skipped-no-orcid"
+  },
+  "luis-de-lecea": {
+    "status": "no-photo",
+    "qid": "Q59820744"
+  },
+  "john-h-morrison": {
+    "status": "no-photo",
+    "qid": "Q92198197"
+  },
+  "stuart-kim": {
+    "status": "no-photo",
+    "qid": "Q59558205"
+  },
+  "emmanuelle-passegue": {
+    "status": "no-photo",
+    "qid": "Q85405999"
+  },
+  "maulik-patel": {
+    "status": "no-photo",
+    "qid": "Q77512762"
+  },
+  "scott-pletcher": {
+    "status": "no-photo",
+    "qid": "Q96249486"
+  },
+  "caleb-finch": {
+    "status": "no-photo",
+    "qid": "Q5019237"
+  },
+  "hassy-cohen": {
+    "status": "skipped-no-orcid"
+  },
+  "sean-curran": {
+    "status": "no-photo",
+    "qid": "Q87388296"
+  },
+  "alexander-soukas": {
+    "status": "no-photo",
+    "qid": "Q90701944"
+  },
+  "kelvin-davies": {
+    "status": "ok",
+    "qid": "Q6386644",
+    "filename": "Kelvin Davies.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "The original uploader was Jriggs2012 at Wikipedia.",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "christian-pike": {
+    "status": "no-photo",
+    "qid": "Q5110032"
+  },
+  "tony-wyss-coray": {
+    "status": "no-photo",
+    "qid": "Q23782672"
+  },
+  "daniel-trott": {
+    "status": "no-photo",
+    "qid": "Q92039575"
+  },
+  "james-traniello": {
+    "status": "no-photo",
+    "qid": "Q98656067"
+  },
+  "erzsebet-kokovay": {
+    "status": "skipped-no-orcid"
+  },
+  "craig-atwood": {
+    "status": "no-photo",
+    "qid": "Q89917685"
+  },
+  "steven-n-austad": {
+    "status": "no-photo",
+    "qid": "Q19865075"
+  },
+  "andrzej-bartke": {
+    "status": "no-photo",
+    "qid": "Q12404084"
+  },
+  "elizabeth-blackburn": {
+    "status": "skipped-no-orcid"
+  },
+  "marian-walhout": {
+    "status": "skipped-no-orcid"
+  },
+  "john-tower": {
+    "status": "skipped-no-orcid"
+  },
+  "holly-van-remmen": {
+    "status": "skipped-no-orcid"
+  },
+  "douglas-c-wallace": {
+    "status": "skipped-no-orcid"
+  },
+  "eugenia-wang": {
+    "status": "skipped-no-orcid"
+  },
+  "christi-a-walter": {
+    "status": "skipped-no-orcid"
+  },
+  "richard-weindruch": {
+    "status": "skipped-no-orcid"
+  },
+  "stephen-l-welle": {
+    "status": "skipped-no-orcid"
+  },
+  "heidi-tissenbaum": {
+    "status": "skipped-no-orcid"
+  },
+  "stephen-r-spindler": {
+    "status": "skipped-no-orcid"
+  },
+  "jerry-shay": {
+    "status": "skipped-no-orcid"
+  },
+  "catherine-a-wolkow": {
+    "status": "skipped-no-orcid"
+  },
+  "arjumand-ghazi": {
+    "status": "skipped-no-orcid"
+  },
+  "amy-k-walker": {
+    "status": "skipped-no-orcid"
+  },
+  "michael-shapira": {
+    "status": "skipped-no-orcid"
+  },
+  "cole-haynes": {
+    "status": "skipped-no-orcid"
+  },
+  "dennis-kim": {
+    "status": "skipped-no-orcid"
+  },
+  "frank-slack": {
+    "status": "skipped-no-orcid"
+  },
+  "lin-chao": {
+    "status": "skipped-no-orcid"
+  },
+  "sylvia-lee": {
+    "status": "skipped-no-orcid"
+  },
+  "fabio-demontis": {
+    "status": "skipped-no-orcid"
+  },
+  "diana-jurk": {
+    "status": "skipped-no-orcid"
+  },
+  "joao-passos": {
+    "status": "skipped-no-orcid"
+  },
+  "scott-mcisaac": {
+    "status": "skipped-no-orcid"
+  },
+  "martin-picard": {
+    "status": "skipped-no-orcid"
+  },
+  "charles-brenner": {
+    "status": "skipped-no-orcid"
+  },
+  "marc-van-gilst": {
+    "status": "skipped-no-orcid"
+  },
+  "ashley-walker": {
+    "status": "skipped-no-orcid"
+  },
+  "kristopher-burkewitz": {
+    "status": "skipped-no-orcid"
+  },
+  "elcin-unal": {
+    "status": "skipped-no-orcid"
+  },
+  "david-walker": {
+    "status": "skipped-no-orcid"
+  },
+  "nan-hao": {
+    "status": "skipped-no-orcid"
+  },
+  "kristin-e-gribble": {
+    "status": "skipped-no-orcid"
+  },
+  "daniel-gottschling": {
+    "status": "skipped-no-orcid"
+  },
+  "matthew-quinn": {
+    "status": "skipped-no-orcid"
+  },
+  "patrick-hu": {
+    "status": "skipped-no-orcid"
+  },
+  "aric-rogers": {
+    "status": "skipped-no-orcid"
+  },
+  "jennifer-elisseeff": {
+    "status": "skipped-no-orcid"
+  },
+  "shelley-berger": {
+    "status": "skipped-no-orcid"
+  },
+  "francesca-duncan": {
+    "status": "skipped-no-orcid"
+  },
+  "dorota-skowronska-krawczyk": {
+    "status": "skipped-no-orcid"
+  },
+  "govind-prakash": {
+    "status": "skipped-no-orcid"
+  }
+}

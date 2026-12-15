@@ -49,6 +49,7 @@ const COLUMNS = [
       { href: "/digest", label: "Weekly Digest" },
       { href: "/ask", label: "Ask Geront" },
       { href: "/about", label: "About" },
+      { href: "/credits", label: "Photo credits" },
     ],
   },
 ];
