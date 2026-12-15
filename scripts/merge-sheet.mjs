@@ -23,13 +23,22 @@ const TS = path.join(ROOT, "src/data/researchers.ts");
 const CSV = "/tmp/researchers-sheet.csv";
 const REPORT = path.join(__dirname, "sheet-merge-report.md");
 
-// Normalise names for matching: lowercase, strip accents/punctuation/spaces
+// Normalise names for matching: lowercase, strip accents/punctuation,
+// then split into tokens, sort them, rejoin. This makes
+// "Aubertin-Leheudre Mylene" === "Mylene Aubertin-Leheudre".
 function normalise(s) {
-  return s
+  const stripped = s
     .toLowerCase()
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "") // strip accent marks
-    .replace(/[^a-z0-9]/g, ""); // strip punctuation and whitespace
+    .replace(/[­‌‍‎‏]/g, "") // strip soft hyphens and zero-width chars (invisible)
+    .replace(/[^a-z0-9\s-]/g, " "); // whatever's left non-alnum → word break
+  const tokens = stripped
+    .replace(/-/g, " ")
+    .split(/\s+/)
+    .filter((t) => t.length > 0)
+    .sort();
+  return tokens.join("");
 }
 
 // Parse CSV handling quoted fields with commas
