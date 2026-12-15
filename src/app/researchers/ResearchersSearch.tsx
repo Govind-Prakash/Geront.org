@@ -1,16 +1,17 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { RESEARCHERS } from "@/data/researchers";
+import { RESEARCHERS, type Researcher } from "@/data/researchers";
 
 export function ResearchersSearch() {
   const [query, setQuery] = useState("");
+  const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return RESEARCHERS;
     return RESEARCHERS.filter((r) => {
-      const hay = `${r.name} ${r.country} ${r.focus} ${r.model}`.toLowerCase();
+      const hay = `${r.name} ${r.country} ${r.focus} ${r.model} ${r.affiliation ?? ""}`.toLowerCase();
       return hay.includes(q);
     });
   }, [query]);
@@ -24,6 +25,15 @@ export function ResearchersSearch() {
 
   const countries = useMemo(() => Object.keys(byCountry).sort(), [byCountry]);
 
+  const toggleExpand = (slug: string) => {
+    setExpanded((prev) => {
+      const next = new Set(prev);
+      if (next.has(slug)) next.delete(slug);
+      else next.add(slug);
+      return next;
+    });
+  };
+
   return (
     <>
       <div className="sticky top-14 md:top-16 z-10 mt-8 -mx-6 px-6 py-3 bg-white/85 dark:bg-black/85 backdrop-blur border-b border-zinc-200 dark:border-zinc-800">
@@ -33,7 +43,7 @@ export function ResearchersSearch() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search by name, country, focus, or model organism — e.g. “Horvath”, “C. elegans”, “Germany”, “senescence”"
+              placeholder="Search by name, country, focus, affiliation, or model organism"
               aria-label="Search researchers"
               className="w-full rounded-md border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 px-4 py-2 text-sm placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/40 focus:border-emerald-500"
             />
@@ -73,33 +83,13 @@ export function ResearchersSearch() {
                 <table className="w-full text-sm">
                   <tbody className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
                     {byCountry[country].map((r) => (
-                      <tr key={r.slug} className="hover:bg-zinc-50 dark:hover:bg-zinc-900/60">
-                        <td className="py-3 pr-4 align-top font-medium w-1/3">
-                          <a
-                            href={`https://scholar.google.com/scholar?q=${encodeURIComponent(r.name)}`}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="inline-flex items-center gap-1 hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline underline-offset-2"
-                            title={`Search ${r.name} on Google Scholar`}
-                          >
-                            <Highlight text={r.name} query={query} />
-                            <svg
-                              aria-hidden
-                              viewBox="0 0 20 20"
-                              fill="currentColor"
-                              className="h-3 w-3 opacity-40 shrink-0"
-                            >
-                              <path d="M12.75 2a.75.75 0 0 0 0 1.5h2.69L8.22 10.72a.75.75 0 1 0 1.06 1.06L16.5 4.56v2.69a.75.75 0 0 0 1.5 0v-4.5a.75.75 0 0 0-.75-.75h-4.5zM4.75 4A2.75 2.75 0 0 0 2 6.75v8.5A2.75 2.75 0 0 0 4.75 18h8.5A2.75 2.75 0 0 0 16 15.25v-3.5a.75.75 0 0 0-1.5 0v3.5c0 .69-.56 1.25-1.25 1.25h-8.5c-.69 0-1.25-.56-1.25-1.25v-8.5c0-.69.56-1.25 1.25-1.25h3.5a.75.75 0 0 0 0-1.5h-3.5z" />
-                            </svg>
-                          </a>
-                        </td>
-                        <td className="py-3 pr-4 align-top text-zinc-600 dark:text-zinc-400 w-1/2">
-                          <Highlight text={r.focus} query={query} />
-                        </td>
-                        <td className="py-3 pr-0 align-top text-zinc-500 text-xs hidden sm:table-cell whitespace-nowrap">
-                          <Highlight text={r.model} query={query} />
-                        </td>
-                      </tr>
+                      <ResearcherRow
+                        key={r.slug}
+                        researcher={r}
+                        query={query}
+                        isExpanded={expanded.has(r.slug)}
+                        onToggle={() => toggleExpand(r.slug)}
+                      />
                     ))}
                   </tbody>
                 </table>
@@ -109,6 +99,178 @@ export function ResearchersSearch() {
         </div>
       )}
     </>
+  );
+}
+
+function ResearcherRow({
+  researcher: r,
+  query,
+  isExpanded,
+  onToggle,
+}: {
+  researcher: Researcher;
+  query: string;
+  isExpanded: boolean;
+  onToggle: () => void;
+}) {
+  const hasEnrichment = Boolean(
+    r.orcid || r.openAlexId || r.affiliation || r.pubCount !== undefined
+  );
+
+  return (
+    <>
+      <tr
+        className={`hover:bg-zinc-50 dark:hover:bg-zinc-900/60 ${
+          hasEnrichment ? "cursor-pointer" : ""
+        }`}
+        onClick={hasEnrichment ? onToggle : undefined}
+      >
+        <td className="py-3 pr-4 align-top font-medium w-1/3">
+          <div className="flex items-center gap-2">
+            {hasEnrichment && (
+              <span
+                aria-hidden
+                className={`inline-block text-zinc-400 transition-transform ${
+                  isExpanded ? "rotate-90" : ""
+                }`}
+              >
+                ▸
+              </span>
+            )}
+            <a
+              href={`https://scholar.google.com/scholar?q=${encodeURIComponent(r.name)}`}
+              target="_blank"
+              rel="noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="inline-flex items-center gap-1 hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline underline-offset-2"
+              title={`Search ${r.name} on Google Scholar`}
+            >
+              <Highlight text={r.name} query={query} />
+              <svg
+                aria-hidden
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                className="h-3 w-3 opacity-40 shrink-0"
+              >
+                <path d="M12.75 2a.75.75 0 0 0 0 1.5h2.69L8.22 10.72a.75.75 0 1 0 1.06 1.06L16.5 4.56v2.69a.75.75 0 0 0 1.5 0v-4.5a.75.75 0 0 0-.75-.75h-4.5zM4.75 4A2.75 2.75 0 0 0 2 6.75v8.5A2.75 2.75 0 0 0 4.75 18h8.5A2.75 2.75 0 0 0 16 15.25v-3.5a.75.75 0 0 0-1.5 0v3.5c0 .69-.56 1.25-1.25 1.25h-8.5c-.69 0-1.25-.56-1.25-1.25v-8.5c0-.69.56-1.25 1.25-1.25h3.5a.75.75 0 0 0 0-1.5h-3.5z" />
+              </svg>
+            </a>
+          </div>
+        </td>
+        <td className="py-3 pr-4 align-top text-zinc-600 dark:text-zinc-400 w-1/2">
+          <Highlight text={r.focus} query={query} />
+        </td>
+        <td className="py-3 pr-0 align-top text-zinc-500 text-xs hidden sm:table-cell whitespace-nowrap">
+          <Highlight text={r.model} query={query} />
+        </td>
+      </tr>
+      {isExpanded && hasEnrichment && (
+        <tr className="bg-zinc-50/60 dark:bg-zinc-900/40">
+          <td colSpan={3} className="px-6 py-4">
+            <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3 text-sm">
+              {r.affiliation && (
+                <DetailRow label="Affiliation" value={r.affiliation} />
+              )}
+              {typeof r.pubCount === "number" && (
+                <DetailRow
+                  label="Publications"
+                  value={
+                    <>
+                      <span className="tabular-nums">{r.pubCount.toLocaleString()}</span>
+                      {typeof r.citedBy === "number" && r.citedBy > 0 && (
+                        <>
+                          {" · "}
+                          <span className="tabular-nums">
+                            {r.citedBy.toLocaleString()}
+                          </span>{" "}
+                          citations
+                        </>
+                      )}
+                    </>
+                  }
+                />
+              )}
+              {r.orcid && (
+                <DetailRow
+                  label="ORCID"
+                  value={
+                    <a
+                      href={`https://orcid.org/${r.orcid}`}
+                      target="_blank"
+                      rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="font-mono text-xs underline underline-offset-2 hover:text-emerald-600 dark:hover:text-emerald-400"
+                    >
+                      {r.orcid}
+                    </a>
+                  }
+                />
+              )}
+            </div>
+            <div className="mt-4 pt-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center gap-4 text-xs">
+              <span className="uppercase tracking-[0.15em] text-zinc-500">Open on</span>
+              <a
+                href={`https://scholar.google.com/scholar?q=${encodeURIComponent(r.name)}`}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
+              >
+                Google Scholar
+              </a>
+              {r.openAlexId && (
+                <a
+                  href={`https://openalex.org/${r.openAlexId}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
+                >
+                  OpenAlex
+                </a>
+              )}
+              <a
+                href={`https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(r.name)}`}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
+              >
+                PubMed
+              </a>
+              {r.orcid && (
+                <a
+                  href={`https://orcid.org/${r.orcid}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
+                >
+                  ORCID
+                </a>
+              )}
+            </div>
+          </td>
+        </tr>
+      )}
+    </>
+  );
+}
+
+function DetailRow({
+  label,
+  value,
+}: {
+  label: string;
+  value: React.ReactNode;
+}) {
+  return (
+    <div>
+      <div className="text-[10px] uppercase tracking-[0.15em] text-zinc-500 mb-0.5">
+        {label}
+      </div>
+      <div className="text-zinc-800 dark:text-zinc-200">{value}</div>
+    </div>
   );
 }
 

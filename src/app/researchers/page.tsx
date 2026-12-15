@@ -12,7 +12,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="People"
         title="Biogerontologists"
-        description="Curated directory of biogerontology researchers worldwide, ported from geront.org/biogerontologists. In Phase 1 this will be auto-expanded to ~10,000+ via OpenAlex ingestion with ORCID-based claim flow for self-edits."
+        description="Curated directory of biogerontology researchers worldwide, ported from geront.org/biogerontologists and enriched with ORCID, affiliation, and publication metrics from OpenAlex. Click a row to see details. Phase 1 expands this to ~10,000+ via full OpenAlex ingestion with ORCID claim flow."
         count={`${RESEARCHERS.length} researchers · ${countries.length} countries`}
       />
 
