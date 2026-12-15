@@ -1,13 +1,12 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import fs from "node:fs/promises";
-import path from "node:path";
 import { EntityHero } from "@/components/EntityHero";
 import { RelatedList, type RelatedItem } from "@/components/RelatedList";
 import { ExternalLinks } from "@/components/ExternalLinks";
 import { RESEARCHERS } from "@/data/researchers";
 import { INSTITUTES } from "@/data/institutes";
 import { TOPICS } from "@/data/topics";
+import PUBLICATIONS from "@/data/publications.json";
 import {
   findInstituteForResearcher,
   matchResearchersByAffiliation,
@@ -39,28 +38,14 @@ type Work = {
 
 type PublicationsFile = Record<string, { works?: Work[]; error?: string } | undefined>;
 
-let publicationsCache: PublicationsFile | null = null;
-
-async function loadPublications(): Promise<PublicationsFile> {
-  if (publicationsCache) return publicationsCache;
-  const p = path.join(process.cwd(), "src/data/publications.json");
-  try {
-    const raw = await fs.readFile(p, "utf8");
-    publicationsCache = JSON.parse(raw);
-    return publicationsCache!;
-  } catch {
-    publicationsCache = {};
-    return publicationsCache;
-  }
-}
+const publications = PUBLICATIONS as PublicationsFile;
 
 export default async function Page({ params }: PageProps<"/researchers/[slug]">) {
   const { slug } = await params;
   const researcher = RESEARCHERS.find((r) => r.slug === slug);
   if (!researcher) notFound();
 
-  const pubs = await loadPublications();
-  const works = pubs[researcher.slug]?.works ?? [];
+  const works = publications[researcher.slug]?.works ?? [];
 
   // Find institute match
   const institute = findInstituteForResearcher(researcher, INSTITUTES);
