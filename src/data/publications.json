@@ -44526,5 +44526,23 @@
         "venue": "Genes & Development"
       }
     ]
+  },
+  "christian-gonzalez-billault": {
+    "error": "OpenAlex 429 for A5046496720"
+  },
+  "june-m-kwak": {
+    "error": "OpenAlex 429 for A5083518122"
+  },
+  "aziz-aboobaker": {
+    "error": "OpenAlex 429 for A5035281303"
+  },
+  "ana-maria-cuervo": {
+    "error": "OpenAlex 429 for A5063410689"
+  },
+  "jessica-bernard": {
+    "error": "OpenAlex 429 for A5018238510"
+  },
+  "luis-de-lecea": {
+    "error": "OpenAlex 429 for A5055709520"
   }
 }

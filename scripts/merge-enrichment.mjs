@@ -71,7 +71,11 @@ async function parseResearchers(src) {
           continue;
         }
       }
-      const m = line.match(/\{\s*slug:\s*"([^"]+)",\s*name:\s*"([^"]+)",\s*country:\s*"([^"]+)",\s*focus:\s*"([^"]+)",\s*model:\s*"([^"]+)"\s*\}/);
+      // Match entries regardless of whether they already have enrichment fields
+      // (orcid, openAlexId, affiliation, pubCount, citedBy appended). We only
+      // extract the 5 core fields and reapply enrichment from enrichment.json
+      // during this merge pass.
+      const m = line.match(/\{\s*slug:\s*"([^"]+)",\s*name:\s*"([^"]+)",\s*country:\s*"([^"]+)",\s*focus:\s*"([^"]+)",\s*model:\s*"([^"]+)"(?:\s*,[^}]*)?\s*\}/);
       if (m) {
         entries.push({ type: "entry", slug: m[1], name: m[2], country: m[3], focus: m[4], model: m[5] });
         continue;

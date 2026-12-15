@@ -115,7 +115,7 @@ function ResearcherRow({
   onToggle: () => void;
 }) {
   const hasEnrichment = Boolean(
-    r.orcid || r.openAlexId || r.affiliation || r.pubCount !== undefined
+    r.orcid || r.openAlexId || r.affiliation || r.pubCount !== undefined || r.website || r.twitter
   );
 
   return (
@@ -200,6 +200,17 @@ function ResearcherRow({
             </div>
             <div className="mt-4 pt-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center gap-4 text-xs">
               <span className="uppercase tracking-[0.15em] text-zinc-500">Open on</span>
+              {r.website && (
+                <a
+                  href={r.website}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2 font-medium"
+                >
+                  Lab website
+                </a>
+              )}
               <a
                 href={`https://scholar.google.com/scholar?q=${encodeURIComponent(r.name)}`}
                 target="_blank"
@@ -209,6 +220,17 @@ function ResearcherRow({
               >
                 Google Scholar
               </a>
+              {r.twitter && (
+                <a
+                  href={`https://x.com/${r.twitter}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
+                >
+                  X / Twitter
+                </a>
+              )}
               {r.openAlexId && (
                 <a
                   href={`https://openalex.org/${r.openAlexId}`}

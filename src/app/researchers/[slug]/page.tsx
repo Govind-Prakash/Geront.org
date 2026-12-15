@@ -67,6 +67,9 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
     : [];
 
   const externalLinks = [
+    ...(researcher.website
+      ? [{ label: "Lab website", href: researcher.website }]
+      : []),
     {
       label: "Google Scholar",
       href: `https://scholar.google.com/scholar?q=${encodeURIComponent(researcher.name)}`,
@@ -81,6 +84,12 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
       label: "PubMed",
       href: `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(researcher.name)}`,
     },
+    ...(researcher.twitter
+      ? [{ label: "Twitter / X", href: `https://x.com/${researcher.twitter}` }]
+      : []),
+    ...(researcher.linkedin
+      ? [{ label: "LinkedIn", href: researcher.linkedin }]
+      : []),
   ];
 
   return (

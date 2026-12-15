@@ -1,7 +1,7 @@
 # Enrichment merge report — 2026-12-15
 
-Of 89 researchers in the curated list:
-- ✅ **23** merged with OpenAlex data (ORCID / affiliation / pub count)
+Of 363 researchers in the curated list:
+- ✅ **297** merged with OpenAlex data (ORCID / affiliation / pub count)
 - 🚫 **18** low-quality matches skipped (pubCount < 10 and no ORCID)
 - ⚪ **48** without any OpenAlex result
 
