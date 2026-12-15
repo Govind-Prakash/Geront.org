@@ -37,16 +37,22 @@ export function WorldMap() {
   const zoomOut = () => setPosition((p) => ({ ...p, zoom: Math.max(MIN_ZOOM, p.zoom / 1.5) }));
   const reset = () => setPosition({ zoom: INITIAL_ZOOM, coordinates: INITIAL_CENTER });
 
-  // Stop the browser from page-zooming when the user trackpad-pinches over the map.
-  // On macOS the pinch gesture is dispatched as a wheel event with ctrlKey=true, and
-  // the browser's default action is to zoom the whole page. React's synthetic wheel
-  // handler is passive, so we need a native non-passive listener to preventDefault.
+  // Cooperative gestures (industry standard for embedded maps since ~2020):
+  // - Plain scroll over the map → page scrolls (we don't intercept)
+  // - Trackpad pinch over the map → map zooms (we intercept + prevent page zoom)
+  // - Ctrl + scroll → map zooms (Google Maps convention for mouse users)
+  //
+  // Pinch and Ctrl+scroll both arrive as wheel events with ctrlKey=true.
+  // We preventDefault only on those so the browser doesn't page-zoom, and let
+  // d3-zoom handle them via filterZoomEvent. Normal scrolls bubble to the
+  // page normally — no scroll trap.
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const handleWheel = (e: WheelEvent) => {
-      // Any wheel event over the map is meant for the map, not page scroll/zoom.
-      e.preventDefault();
+      if (e.ctrlKey) {
+        e.preventDefault();
+      }
     };
     el.addEventListener("wheel", handleWheel, { passive: false });
     return () => el.removeEventListener("wheel", handleWheel);
@@ -55,7 +61,7 @@ export function WorldMap() {
   return (
     <div
       ref={containerRef}
-      className="map-ocean relative w-full overflow-hidden touch-none select-none"
+      className="map-ocean relative w-full overflow-hidden touch-pan-y select-none"
     >
       <ComposableMap
         projection="geoNaturalEarth1"
@@ -87,14 +93,14 @@ export function WorldMap() {
           minZoom={MIN_ZOOM}
           maxZoom={MAX_ZOOM}
           filterZoomEvent={(event) => {
-            // Explicitly accept wheel events (including trackpad pinch,
-            // which arrives with ctrlKey=true). Reject secondary mouse
-            // button clicks. d3-zoom's default filter already allows
-            // ctrlKey wheels but we make it explicit so a future lib
-            // upgrade can't break this.
-            if (event.type === "wheel") return true;
-            const me = event as MouseEvent;
-            return !me.button;
+            // Cooperative gestures: only accept wheel events that are
+            // pinch (ctrlKey=true) or explicit Ctrl+scroll. Plain scroll
+            // bubbles up to the page so the user can scroll past the map.
+            if (event.type === "wheel") {
+              return (event as WheelEvent).ctrlKey;
+            }
+            // Mouse drag / touch gestures stay allowed.
+            return !(event as MouseEvent).button;
           }}
           onMoveEnd={({ zoom, coordinates }) => {
             if (zoom === undefined || coordinates === undefined) return;
@@ -211,7 +217,7 @@ export function WorldMap() {
       </div>
 
       <div className="absolute bottom-3 left-3 text-[10px] text-zinc-500 bg-white/70 dark:bg-zinc-900/70 backdrop-blur rounded px-2 py-1 pointer-events-none">
-        Drag · scroll · pinch to explore · {position.zoom.toFixed(1)}×
+        Drag to pan · pinch or Ctrl+scroll to zoom · {position.zoom.toFixed(1)}×
       </div>
 
       {tooltip && (
