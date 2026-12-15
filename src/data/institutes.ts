@@ -119,20 +119,4 @@ export const INSTITUTES: Institute[] = [
   { slug: "edinburgh-ccace", name: "University of Edinburgh — Centre for Cognitive Ageing and Cognitive Epidemiology", city: "Edinburgh", country: "UK", lat: 55.9445, lng: -3.1878 },
   { slug: "maastricht-aging", name: "Maastricht University — Centre for Ageing Research", city: "Maastricht", country: "Netherlands", lat: 50.8451, lng: 5.6806 },
   { slug: "kaust-aging", name: "King Abdullah University of Science and Technology — Aging programs", city: "Thuwal", country: "Saudi Arabia", lat: 22.3094, lng: 39.1024 },
-
-  // Industry research groups — in-house research arms of longevity biotechs.
-  // Kept as institutes with type: "industry" so they appear in the map and
-  // are grouped separately on the /institutes page.
-  { slug: "altos-cambridge", name: "Altos Labs — Cambridge Institute of Science", city: "Cambridge", country: "UK", lat: 52.2070, lng: 0.0974, type: "industry" },
-  { slug: "altos-sanfrancisco", name: "Altos Labs — Bay Area Institute of Science", city: "San Francisco", country: "USA", lat: 37.7749, lng: -122.4194, type: "industry" },
-  { slug: "altos-sandiego", name: "Altos Labs — San Diego Institute of Science", city: "San Diego", country: "USA", lat: 32.8731, lng: -117.2159, type: "industry" },
-  { slug: "calico-labs", name: "Calico Life Sciences — Research Labs", city: "South San Francisco", country: "USA", lat: 37.6577, lng: -122.4064, type: "industry" },
-  { slug: "newlimit-research", name: "NewLimit — Research", city: "San Francisco", country: "USA", lat: 37.7858, lng: -122.3954, type: "industry" },
-  { slug: "retro-research", name: "Retro Biosciences — Research Labs", city: "Redwood City", country: "USA", lat: 37.4852, lng: -122.2364, type: "industry" },
-  { slug: "loyal-research", name: "Loyal — Research", city: "San Francisco", country: "USA", lat: 37.7749, lng: -122.4194, type: "industry" },
-  { slug: "bioage-research", name: "BioAge Labs — Research", city: "Richmond", country: "USA", lat: 37.9358, lng: -122.3477, type: "industry" },
-  { slug: "shift-cambridge", name: "Shift Bioscience — Research", city: "Cambridge", country: "UK", lat: 52.2053, lng: 0.1218, type: "industry" },
-  { slug: "rejuvenate-research", name: "Rejuvenate Bio — Research", city: "San Diego", country: "USA", lat: 32.8812, lng: -117.2340, type: "industry" },
-  { slug: "insilico-research", name: "Insilico Medicine — Research Labs", city: "Hong Kong", country: "Hong Kong", lat: 22.3193, lng: 114.1694, type: "industry" },
-  { slug: "spring-discovery", name: "Spring Discovery — Research", city: "Oakland", country: "USA", lat: 37.8044, lng: -122.2712, type: "industry" },
 ];
