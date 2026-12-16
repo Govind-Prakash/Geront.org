@@ -73,7 +73,7 @@ const SECTIONS: Section[] = [
     title: "Labs",
     category: "people",
     status: "live",
-    counter: `${LABS.length} curated`,
+    counter: `${LABS.length} groups`,
     preview: [
       "Sinclair Lab (Harvard)", "Campisi Lab (Buck)",
       "Kirkland Lab (Mayo)", "Blasco Lab (CNIO)",
