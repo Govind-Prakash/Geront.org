@@ -6,8 +6,7 @@ export default function Page() {
   return (
     <Placeholder
       title="Ask Geront"
-      phase="Phase 4"
-      summary="RAG over the aging literature. Ask anything — 'what's the current evidence on rapamycin + metformin in mice?' or 'what phase-2 senolytic trials are running now?' — and get a cited answer linked back to source papers and their authors' Geront profiles."
+      summary="Ask any question about aging research — from mechanisms and trials to specific researchers and papers. Get answers backed by citations from the field's own literature."
     />
   );
 }

@@ -6,8 +6,7 @@ export default function Page() {
   return (
     <Placeholder
       title="Weekly Digest"
-      phase="Phase 3"
-      summary="LLM-summarized new aging papers, every week. Automated pipeline from PubMed + bioRxiv → topic classification → 3-sentence TL;DRs → static post and email."
+      summary="A weekly summary of new aging research — the most important papers, distilled into short takeaways and delivered to your inbox."
     />
   );
 }

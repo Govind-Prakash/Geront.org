@@ -15,7 +15,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Events"
         title="Seminar Series"
-        description="Recurring aging-field seminar series worldwide. Phase 3 adds iCal aggregation per series and an opt-in weekly email digest."
+        description="Recurring aging-research seminar series hosted by institutes and consortia worldwide."
         count={`${SEMINARS.length} series`}
       />
 

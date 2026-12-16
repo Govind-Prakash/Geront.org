@@ -142,7 +142,7 @@ const SECTIONS: Section[] = [
       "Computational biologist at NewLimit",
       "Clinical trials lead at Loyal",
     ],
-    cta: "Phase 3 — feed",
+    cta: "Coming soon",
   },
   {
     href: "/clocks",
@@ -235,7 +235,7 @@ const SECTIONS: Section[] = [
       "Classified into topics + ranked by novelty.",
       "Shipped to your inbox each Sunday.",
     ],
-    cta: "Phase 3 — subscribe",
+    cta: "Coming soon",
   },
   {
     href: "/ask",
@@ -248,7 +248,7 @@ const SECTIONS: Section[] = [
       "\"Who has published on klotho + cognition?\"",
       "RAG with inline citations to source papers.",
     ],
-    cta: "Phase 4 — ask",
+    cta: "Coming soon",
   },
 ];
 
@@ -307,11 +307,10 @@ export default function Home() {
       <section className="mx-auto max-w-6xl px-6 pb-24 mt-20">
         <div className="flex items-baseline justify-between mb-8">
           <h2 className="font-display text-3xl tracking-tight">
-            Explore the graph
+            Explore
           </h2>
           <p className="text-sm text-zinc-500 hidden sm:block">
-            Each node reinforces the others — researchers link to labs, labs to
-            institutes, trials to compounds, papers to everything.
+            Every corner of aging research, cross-linked — researchers, labs, institutes, trials, companies, clocks, and more.
           </p>
         </div>
 
@@ -339,7 +338,7 @@ function SectionCard({ section }: { section: Section }) {
           />
           {CATEGORY_LABEL[category]}
         </span>
-        {status === "building" && <span className="text-zinc-400">Building</span>}
+        {status === "building" && <span className="text-zinc-400">Coming soon</span>}
         {status === "live" && counter && (
           <span className="text-emerald-600 dark:text-emerald-400">
             {counter}

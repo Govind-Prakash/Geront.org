@@ -52,7 +52,7 @@ export function RelatedList({
 
       {items.length === 0 ? (
         <div className="rounded-lg border border-dashed border-zinc-300 dark:border-zinc-700 px-4 py-6 text-sm text-zinc-500">
-          {emptyNote ?? "Phase 1 ingestion will expand this."}
+          {emptyNote ?? "Nothing to show here yet."}
         </div>
       ) : (
         <ul className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">

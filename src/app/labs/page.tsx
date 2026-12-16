@@ -21,8 +21,8 @@ export default function Page() {
       <SectionHeader
         eyebrow="People"
         title="Labs"
-        description="Research groups led by principal investigators — derived from the Researchers directory so every PI has a corresponding lab entry. Names default to “{Last} Lab” with specific overrides for well-known groups (Sinclair Lab, Campisi Lab, etc.). In Phase 1 OpenAlex ingestion, each lab also lists its postdocs, graduate students, and recent publications."
-        count={`${LABS.length} labs (one per PI)`}
+        description="Research groups across the aging field, each led by a principal investigator. Browse by institute, country, or focus to find labs working on a specific area."
+        count={`${LABS.length} labs`}
       />
 
       <div className="mt-10 overflow-x-auto">

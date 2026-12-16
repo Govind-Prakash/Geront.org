@@ -19,7 +19,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Events"
         title="Conferences & Deadlines"
-        description="Major aging-field meetings worldwide. Deadline tracking for abstracts, early-bird registration, and travel grants comes online in Phase 3."
+        description="Upcoming conferences and symposia in aging research. Click any event to see its dates, location, and days remaining."
         count={`${UPCOMING_CONFERENCES.length} upcoming`}
       />
 

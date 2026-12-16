@@ -74,7 +74,7 @@ export default async function Page({ params }: PageProps<"/institutes/[slug]">) 
                 ? `See all ${researchers.length} →`
                 : "Open directory →"
             }
-            emptyNote={`No researchers in the curated set are matched to ${institute.name} yet. Phase 1 OpenAlex ingestion will auto-affiliate thousands more researchers.`}
+            emptyNote={`No researchers currently matched to ${institute.name}.`}
           />
 
           <RelatedList

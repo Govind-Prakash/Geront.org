@@ -10,7 +10,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Discover"
         title="Research Topics"
-        description="The taxonomy underlying the research graph. Each topic aggregates the researchers, labs, companies, trials, clocks, and datasets working on it."
+        description="Major areas of aging research. Click any topic to see the researchers, labs, companies, trials, clocks, and datasets working on it."
         count={`${TOPICS.length} topics`}
       />
 

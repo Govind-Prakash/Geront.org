@@ -16,7 +16,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="People"
         title="Longevity Companies"
-        description="Private and public biotech companies with aging or age-related disease programs. Pipeline and financing data to be enriched from public filings in Phase 3."
+        description="Longevity biotech companies working on aging and age-related disease — from early discovery to clinical-stage programs."
         count={`${COMPANIES.length} companies`}
       />
 

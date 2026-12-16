@@ -2,24 +2,22 @@ import Link from "next/link";
 
 export function Placeholder({
   title,
-  phase,
+  eyebrow = "Coming soon",
   summary,
 }: {
   title: string;
-  phase: string;
+  eyebrow?: string;
   summary: string;
 }) {
   return (
     <section className="mx-auto max-w-3xl px-6 py-24">
-      <p className="text-xs uppercase tracking-wide text-zinc-500">{phase}</p>
+      <p className="text-xs uppercase tracking-wide text-zinc-500">{eyebrow}</p>
       <h1 className="mt-3 font-display text-5xl tracking-tight">{title}</h1>
       <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed">
         {summary}
       </p>
       <div className="mt-8 rounded-lg border border-dashed border-zinc-300 dark:border-zinc-700 p-6 text-sm text-zinc-500">
-        Under construction. The scope and data sources for this section are
-        locked in the project plan — this page will fill in as the ingestion
-        pipelines come online.
+        This section is in active development. Check back soon.
       </div>
       <Link
         href="/"

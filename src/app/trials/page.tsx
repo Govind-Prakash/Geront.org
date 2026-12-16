@@ -17,7 +17,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Data"
         title="Clinical Trials"
-        description="Notable geroscience and age-related clinical trials — spanning senolytics, mTOR inhibition, NAD+ precursors, metformin, SGLT2 inhibitors, and GLP-1 agonists. Full ClinicalTrials.gov integration ships in Phase 3."
+        description="Clinical trials testing interventions on aging biology — senolytics, mTOR inhibitors, NAD+ precursors, metformin, GLP-1 agonists, and more."
         count={`${TRIALS.length} trials listed`}
       />
 
