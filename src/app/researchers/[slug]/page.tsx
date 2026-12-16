@@ -6,6 +6,7 @@ import { ExternalLinks } from "@/components/ExternalLinks";
 import { Avatar } from "@/components/Avatar";
 import { RESEARCHERS } from "@/data/researchers";
 import { INSTITUTES } from "@/data/institutes";
+import { LABS } from "@/data/labs";
 import { TOPICS } from "@/data/topics";
 import PUBLICATIONS from "@/data/publications.json";
 import {
@@ -50,6 +51,12 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
 
   // Find institute match
   const institute = findInstituteForResearcher(researcher, INSTITUTES);
+
+  // Find lab (matched by PI name — multi-PI labs use "A / B" so split)
+  const leadsLab = LABS.find((l) => {
+    const pis = l.pi.split("/").map((p) => p.trim().toLowerCase());
+    return pis.includes(researcher.name.toLowerCase());
+  });
 
   // Find topics researcher is tagged with
   const matchedTopics = TOPICS.filter((t) => {
@@ -208,6 +215,26 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
         </div>
 
         <aside className="space-y-6">
+          {leadsLab && (
+            <div>
+              <div className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500 mb-2">
+                Leads research group
+              </div>
+              <Link
+                href="/labs"
+                className="block rounded-lg border border-zinc-200 dark:border-zinc-800 px-4 py-3 hover:border-emerald-500/60"
+              >
+                <div className="font-medium text-sm">{leadsLab.name}</div>
+                <div className="text-xs text-zinc-500 mt-0.5">
+                  {leadsLab.institute} · {leadsLab.country}
+                </div>
+                <div className="text-xs text-zinc-500 mt-1">
+                  {leadsLab.focus}
+                </div>
+              </Link>
+            </div>
+          )}
+
           {institute && (
             <div>
               <div className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500 mb-2">

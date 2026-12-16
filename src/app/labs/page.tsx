@@ -21,7 +21,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="People"
         title="Labs"
-        description="Research groups led by principal investigators in the aging field. For v1 a curated set; in Phase 1 the full set will be auto-derived from OpenAlex co-authorship clusters."
+        description="Research groups led by principal investigators. Each lab's PI is also listed under Researchers — this view groups them by their research group instead of as individuals. In Phase 1 each lab will also list its postdocs, graduate students, and recent publications (auto-derived from OpenAlex co-authorship clusters)."
         count={`${LABS.length} labs listed`}
       />
 
