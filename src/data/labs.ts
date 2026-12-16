@@ -135,4 +135,8 @@ function deriveLabFromResearcher(r: Researcher): Lab {
   };
 }
 
-export const LABS: Lab[] = RESEARCHERS.map(deriveLabFromResearcher);
+// Only PIs get a lab entry — postdocs and grad students belong under
+// their PI's lab, not as separate labs.
+export const LABS: Lab[] = RESEARCHERS
+  .filter((r) => r.isPI)
+  .map(deriveLabFromResearcher);

@@ -6,16 +6,23 @@ import { RESEARCHERS, type Researcher } from "@/data/researchers";
 
 export function ResearchersSearch() {
   const [query, setQuery] = useState("");
+  const [showAll, setShowAll] = useState(false); // default: PIs only
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
+
+  const pool = useMemo(() => {
+    return showAll ? RESEARCHERS : RESEARCHERS.filter((r) => r.isPI);
+  }, [showAll]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return RESEARCHERS;
-    return RESEARCHERS.filter((r) => {
+    if (!q) return pool;
+    return pool.filter((r) => {
       const hay = `${r.name} ${r.country} ${r.focus} ${r.model} ${r.affiliation ?? ""}`.toLowerCase();
       return hay.includes(q);
     });
-  }, [query]);
+  }, [query, pool]);
+
+  const totalPIs = useMemo(() => RESEARCHERS.filter((r) => r.isPI).length, []);
 
   const byCountry = useMemo(() => {
     return filtered.reduce<Record<string, typeof RESEARCHERS>>((acc, r) => {
@@ -38,7 +45,7 @@ export function ResearchersSearch() {
   return (
     <>
       <div className="sticky top-14 md:top-16 z-10 mt-8 -mx-6 px-6 py-3 bg-white/85 dark:bg-black/85 backdrop-blur border-b border-zinc-200 dark:border-zinc-800">
-        <div className="flex items-center gap-3">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-3">
           <div className="relative flex-1">
             <input
               type="search"
@@ -59,8 +66,36 @@ export function ResearchersSearch() {
               </button>
             )}
           </div>
+
+          <div className="inline-flex items-center rounded-md border border-zinc-200 dark:border-zinc-800 p-0.5 text-xs">
+            <button
+              type="button"
+              onClick={() => setShowAll(false)}
+              className={`px-3 py-1 rounded transition-colors ${
+                !showAll
+                  ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-black"
+                  : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"
+              }`}
+              title={`${totalPIs.toLocaleString()} PIs`}
+            >
+              PIs
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowAll(true)}
+              className={`px-3 py-1 rounded transition-colors ${
+                showAll
+                  ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-black"
+                  : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"
+              }`}
+              title={`${RESEARCHERS.length.toLocaleString()} total researchers`}
+            >
+              All
+            </button>
+          </div>
+
           <span className="text-xs text-zinc-500 whitespace-nowrap tabular-nums">
-            {filtered.length} / {RESEARCHERS.length}
+            {filtered.length.toLocaleString()} / {pool.length.toLocaleString()}
           </span>
         </div>
       </div>
