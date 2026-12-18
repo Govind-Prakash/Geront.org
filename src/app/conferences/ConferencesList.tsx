@@ -1,10 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { UPCOMING_CONFERENCES, type Conference } from "@/data/conferences";
 
-function daysUntil(iso: string) {
-  const ms = new Date(iso).getTime() - Date.now();
+// All day-based calculations take `now` as a param so the component can
+// defer Date.now() to after hydration. Next.js 16 strict mode (cacheComponents)
+// rejects Date.now() calls during prerender because they'd freeze to build time.
+function daysUntil(iso: string, now: number) {
+  const ms = new Date(iso).getTime() - now;
   return Math.ceil(ms / (1000 * 60 * 60 * 24));
 }
 
@@ -25,8 +28,8 @@ function dateRange(start: string, end: string) {
   return `${fmtDateShort(start)} – ${fmtDateShort(end)}, ${eD.getFullYear()}`;
 }
 
-function timeGroup(iso: string): string {
-  const d = daysUntil(iso);
+function timeGroup(iso: string, now: number): string {
+  const d = daysUntil(iso, now);
   if (d < 0) return "past";
   if (d <= 30) return "This month";
   if (d <= 90) return "Next 3 months";
@@ -44,7 +47,10 @@ function hostOf(url?: string) {
 function buildIcs(c: Conference) {
   const fmt = (iso: string) => iso.replace(/-/g, "") + "T090000Z";
   const end = (iso: string) => iso.replace(/-/g, "") + "T170000Z";
-  const now = new Date().toISOString().replace(/[-:]|\.\d+/g, "").replace(/(\d{8}T\d{6}).*/, "$1Z");
+  // DTSTAMP is "when the ICS was created". Using the event start-date keeps
+  // this deterministic for SSG rendering (vs Date.now() which breaks Next 16
+  // cacheComponents strict mode).
+  const now = fmt(c.startDate);
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
@@ -74,6 +80,14 @@ export function ConferencesList() {
   const [query, setQuery] = useState("");
   const [showPast, setShowPast] = useState(false);
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
+  // Start with null so SSG render doesn't bake in a Date.now() value; set on
+  // mount and refresh every minute so "N days" chips stay fresh.
+  const [now, setNow] = useState<number | null>(null);
+  useEffect(() => {
+    setNow(Date.now());
+    const i = setInterval(() => setNow(Date.now()), 60_000);
+    return () => clearInterval(i);
+  }, []);
 
   const toggle = (slug: string) => {
     setExpanded((prev) => {
@@ -87,29 +101,29 @@ export function ConferencesList() {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return UPCOMING_CONFERENCES
-      .filter((c) => showPast || daysUntil(c.startDate) >= 0)
+      .filter((c) => showPast || now === null || daysUntil(c.startDate, now) >= 0)
       .filter((c) => {
         if (!q) return true;
         const hay = `${c.name} ${c.city} ${c.country} ${c.scope ?? ""} ${(c.topics ?? []).join(" ")}`.toLowerCase();
         return hay.includes(q);
       })
       .sort((a, b) => new Date(a.startDate).getTime() - new Date(b.startDate).getTime());
-  }, [query, showPast]);
+  }, [query, showPast, now]);
 
   const grouped = useMemo(() => {
     const map = new Map<string, Conference[]>();
     for (const c of filtered) {
-      const g = timeGroup(c.startDate);
+      const g = now === null ? String(new Date(c.startDate).getFullYear()) : timeGroup(c.startDate, now);
       if (!map.has(g)) map.set(g, []);
       map.get(g)!.push(c);
     }
     const order = ["This month", "Next 3 months", ...[...new Set([...map.keys()])].filter((k) => /^\d{4}$/.test(k)).sort(), "past"];
     return order.filter((k) => map.has(k)).map((k) => [k, map.get(k)!] as const);
-  }, [filtered]);
+  }, [filtered, now]);
 
   const upcomingCount = useMemo(
-    () => UPCOMING_CONFERENCES.filter((c) => daysUntil(c.startDate) >= 0).length,
-    []
+    () => now === null ? UPCOMING_CONFERENCES.length : UPCOMING_CONFERENCES.filter((c) => daysUntil(c.startDate, now) >= 0).length,
+    [now]
   );
   const pastCount = UPCOMING_CONFERENCES.length - upcomingCount;
 
@@ -191,6 +205,7 @@ export function ConferencesList() {
                     conference={c}
                     isExpanded={expanded.has(c.slug)}
                     onToggle={() => toggle(c.slug)}
+                    now={now}
                   />
                 ))}
               </ul>
@@ -206,15 +221,17 @@ function ConferenceRow({
   conference: c,
   isExpanded,
   onToggle,
+  now,
 }: {
   conference: Conference;
   isExpanded: boolean;
   onToggle: () => void;
+  now: number | null;
 }) {
-  const d = daysUntil(c.startDate);
-  const isUpcoming = d >= 0;
-  const isSoon = d >= 0 && d <= 30;
-  const cfpDays = c.cfpDeadline ? daysUntil(c.cfpDeadline) : null;
+  const d = now === null ? null : daysUntil(c.startDate, now);
+  const isUpcoming = d === null ? true : d >= 0;
+  const isSoon = d !== null && d >= 0 && d <= 30;
+  const cfpDays = c.cfpDeadline && now !== null ? daysUntil(c.cfpDeadline, now) : null;
   const cfpOpen = cfpDays !== null && cfpDays >= 0;
   const cfpUrgent = cfpOpen && cfpDays! <= 14;
   const hasEnrichment = Boolean(c.url || c.scope || c.regularity || c.cfpDeadline || c.topics?.length);
@@ -255,7 +272,7 @@ function ConferenceRow({
                     {c.format}
                   </span>
                 )}
-                {isUpcoming && (
+                {d !== null && isUpcoming && (
                   <span
                     className={`rounded px-2 py-0.5 text-[11px] font-medium tabular-nums ${
                       isSoon
