@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { WorldMap } from "@/components/WorldMap";
+import { UpcomingConferencesClient } from "./UpcomingConferencesClient";
 import { INSTITUTES } from "@/data/institutes";
 import { UPCOMING_CONFERENCES } from "@/data/conferences";
 import { RESEARCHERS } from "@/data/researchers";
@@ -55,26 +56,7 @@ const SECTIONS: Section[] = [
     preview: ["\"Evidence for rapamycin + metformin in mice?\"", "\"Phase-2 senolytic trials running now?\"", "\"Who has published on klotho + cognition?\"", "RAG with inline citations to source papers."] },
 ];
 
-function fmtDateShort(iso: string) {
-  const d = new Date(iso), e = new Date(iso);
-  return d.toLocaleDateString("en", { month: "short", day: "numeric", year: "numeric" });
-}
-
-function dateRange(start: string, end: string) {
-  const sD = new Date(start), eD = new Date(end);
-  const sameMonth = sD.getMonth() === eD.getMonth() && sD.getFullYear() === eD.getFullYear();
-  if (sameMonth) {
-    return `${sD.toLocaleDateString("en", { month: "short", day: "numeric" })}–${eD.getDate()}, ${eD.getFullYear()}`;
-  }
-  return `${sD.toLocaleDateString("en", { month: "short", day: "numeric" })} – ${eD.toLocaleDateString("en", { month: "short", day: "numeric", year: "numeric" })}`;
-}
-
 export default function Home() {
-  const upcoming = UPCOMING_CONFERENCES
-    .filter((c) => new Date(c.startDate).getTime() >= Date.now())
-    .sort((a, b) => new Date(a.startDate).getTime() - new Date(b.startDate).getTime())
-    .slice(0, 5);
-
   return (
     <div>
       <section className="pt-10 pb-6">
@@ -98,7 +80,7 @@ export default function Home() {
         </div>
       </section>
 
-      <UpcomingConferences items={upcoming} />
+      <UpcomingConferencesClient all={UPCOMING_CONFERENCES} />
 
       <section className="mx-auto max-w-6xl px-6 pb-24 mt-20">
         <h2 className="text-sm font-medium uppercase tracking-[0.15em] text-zinc-500 mb-6">
@@ -112,44 +94,6 @@ export default function Home() {
         </div>
       </section>
     </div>
-  );
-}
-
-function UpcomingConferences({ items }: { items: typeof UPCOMING_CONFERENCES }) {
-  return (
-    <section className="mx-auto max-w-6xl px-6 mt-16">
-      <div className="flex items-baseline justify-between mb-4">
-        <h2 className="text-sm font-medium uppercase tracking-[0.15em] text-zinc-500">
-          Upcoming conferences
-        </h2>
-        <Link
-          href="/conferences"
-          className="text-xs text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"
-        >
-          All conferences →
-        </Link>
-      </div>
-      <ul className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
-        {items.map((c) => (
-          <li key={c.slug} className="py-3">
-            <Link
-              href={c.url || "/conferences"}
-              target={c.url ? "_blank" : undefined}
-              rel={c.url ? "noreferrer" : undefined}
-              className="flex flex-wrap items-baseline gap-x-3 gap-y-1 hover:text-emerald-600 dark:hover:text-emerald-400"
-            >
-              <span className="text-xs tabular-nums text-zinc-500 w-36 shrink-0">
-                {dateRange(c.startDate, c.endDate)}
-              </span>
-              <span className="font-medium text-sm flex-1 min-w-0">{c.name}</span>
-              <span className="text-xs text-zinc-500">
-                {c.city}, {c.country}
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </section>
   );
 }
 
