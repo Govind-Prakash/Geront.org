@@ -2,22 +2,41 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import { RESEARCHERS, type Researcher } from "@/data/researchers";
 
 export function ResearchersSearch() {
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const nicheFilter = searchParams.get("niche");
+  const countryFilter = searchParams.get("country");
+  const modelFilter = searchParams.get("model");
+
   const [query, setQuery] = useState("");
   const [showAll, setShowAll] = useState(false); // default: PIs only
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
+  const clearParam = (key: string) => {
+    const next = new URLSearchParams(searchParams.toString());
+    next.delete(key);
+    const qs = next.toString();
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+  };
+
   const pool = useMemo(() => {
-    return showAll ? RESEARCHERS : RESEARCHERS.filter((r) => r.isPI);
-  }, [showAll]);
+    let base = showAll ? RESEARCHERS : RESEARCHERS.filter((r) => r.isPI);
+    if (nicheFilter) base = base.filter((r) => r.niches?.includes(nicheFilter));
+    if (countryFilter) base = base.filter((r) => r.country === countryFilter);
+    if (modelFilter) base = base.filter((r) => (r.model ?? "").toLowerCase().includes(modelFilter.toLowerCase()));
+    return base;
+  }, [showAll, nicheFilter, countryFilter, modelFilter]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return pool;
     return pool.filter((r) => {
-      const hay = `${r.name} ${r.country} ${r.focus} ${r.model} ${r.affiliation ?? ""}`.toLowerCase();
+      const hay = `${r.name} ${r.country} ${r.focus} ${r.model} ${r.affiliation ?? ""} ${(r.niches ?? []).join(" ")}`.toLowerCase();
       return hay.includes(q);
     });
   }, [query, pool]);
@@ -42,8 +61,30 @@ export function ResearchersSearch() {
     });
   };
 
+  const activeFilters: { key: string; label: string; value: string }[] = [];
+  if (nicheFilter) activeFilters.push({ key: "niche", label: "Niche", value: nicheFilter });
+  if (countryFilter) activeFilters.push({ key: "country", label: "Country", value: countryFilter });
+  if (modelFilter) activeFilters.push({ key: "model", label: "Model", value: modelFilter });
+
   return (
     <>
+      {activeFilters.length > 0 && (
+        <div className="mt-6 flex flex-wrap items-center gap-2 text-xs">
+          <span className="text-zinc-500 uppercase tracking-[0.15em]">Filtering by</span>
+          {activeFilters.map((f) => (
+            <button
+              key={f.key}
+              type="button"
+              onClick={() => clearParam(f.key)}
+              className="inline-flex items-center gap-1.5 rounded-md bg-zinc-100 dark:bg-zinc-800 px-2.5 py-1 text-zinc-800 dark:text-zinc-200 hover:bg-zinc-200 dark:hover:bg-zinc-700"
+            >
+              <span className="text-zinc-500">{f.label}:</span>
+              <span className="font-medium">{f.value}</span>
+              <span className="text-zinc-400" aria-hidden>×</span>
+            </button>
+          ))}
+        </div>
+      )}
       <div className="sticky top-14 md:top-16 z-10 mt-8 -mx-6 px-6 py-3 bg-white/85 dark:bg-black/85 backdrop-blur border-b border-zinc-200 dark:border-zinc-800">
         <div className="flex flex-col sm:flex-row sm:items-center gap-3">
           <div className="relative flex-1">

@@ -8,7 +8,7 @@ import { RESEARCHERS } from "@/data/researchers";
 import { INSTITUTES } from "@/data/institutes";
 import { LABS } from "@/data/labs";
 import { TOPICS } from "@/data/topics";
-import PUBLICATIONS from "@/data/publications.json";
+import { getPublications } from "@/lib/publications";
 import { PublicationsTabs, type Work } from "./PublicationsTabs";
 import {
   findInstituteForResearcher,
@@ -30,19 +30,12 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   };
 }
 
-type PublicationsFile = Record<
-  string,
-  { works?: Work[]; agingWorks?: Work[]; agingTotal?: number; error?: string } | undefined
->;
-
-const publications = PUBLICATIONS as PublicationsFile;
-
 export default async function Page({ params }: PageProps<"/researchers/[slug]">) {
   const { slug } = await params;
   const researcher = RESEARCHERS.find((r) => r.slug === slug);
   if (!researcher) notFound();
 
-  const pubEntry = publications[researcher.slug];
+  const pubEntry = getPublications(researcher.slug);
   const topCited = pubEntry?.works ?? [];
   const agingWorks = pubEntry?.agingWorks ?? [];
   const agingTotal = pubEntry?.agingTotal ?? agingWorks.length;

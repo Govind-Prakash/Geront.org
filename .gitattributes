@@ -1,2 +1,0 @@
-src/data/publications.json filter=lfs diff=lfs merge=lfs -text
-src/data/researchers-extended.json filter=lfs diff=lfs merge=lfs -text

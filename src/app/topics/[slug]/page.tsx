@@ -47,7 +47,9 @@ export default async function Page({ params }: PageProps<"/topics/[slug]">) {
   const clocks = matchClocksByTopic(CLOCKS, topic.slug, topic.name);
   const datasets = matchDatasetsByTopic(DATASETS, topic.slug, topic.name);
 
-  const researchersTop = topN(researchers, TOP_N);
+  const researcherSeeAll = topic.niche
+    ? `/researchers?niche=${encodeURIComponent(topic.niche)}`
+    : `/researchers?topic=${encodeURIComponent(topic.name)}`;
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
@@ -65,54 +67,60 @@ export default async function Page({ params }: PageProps<"/topics/[slug]">) {
           { label: "Datasets", value: datasets.length },
         ]}
       >
-        <div>
-          <div className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500 mb-2">
-            Key people (curated)
+        {topic.keyPeople.length > 0 && (
+          <div>
+            <div className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500 mb-2">
+              Key people (curated)
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {topic.keyPeople.map((p) => (
+                <span
+                  key={p}
+                  className="inline-flex items-center rounded-md bg-zinc-100 dark:bg-zinc-900 px-2.5 py-1 text-xs text-zinc-800 dark:text-zinc-200"
+                >
+                  {p}
+                </span>
+              ))}
+            </div>
           </div>
-          <div className="flex flex-wrap gap-2">
-            {topic.keyPeople.map((p) => (
-              <span
-                key={p}
-                className="inline-flex items-center rounded-md bg-zinc-100 dark:bg-zinc-900 px-2.5 py-1 text-xs text-zinc-800 dark:text-zinc-200"
-              >
-                {p}
-              </span>
-            ))}
-          </div>
-        </div>
+        )}
       </EntityHero>
 
-      <div className="mt-10 grid gap-10 md:grid-cols-2">
+      <div className="mt-12 space-y-12">
         <RelatedList
           title="Researchers"
           category="people"
-          items={researchersTop.map<RelatedItem>((r) => ({
+          variant="grid"
+          totalCount={researchers.length}
+          items={topN(researchers, TOP_N).map<RelatedItem>((r) => ({
             href: `/researchers/${r.slug}`,
             title: r.name,
-            meta: [r.affiliation, r.country, r.pubCount ? `${r.pubCount} pubs` : null]
-              .filter(Boolean)
-              .join(" · "),
+            meta: [r.institutionName || r.affiliation, r.country].filter(Boolean).join(" · "),
             badge: r.citedBy ? `${r.citedBy.toLocaleString()} cites` : undefined,
           }))}
-          seeAllHref={`/researchers?topic=${encodeURIComponent(topic.name)}`}
-          seeAllLabel={
-            researchers.length > TOP_N ? `See all ${researchers.length} →` : "Open directory →"
-          }
+          seeAllHref={researcherSeeAll}
+          seeAllLabel={`See all ${researchers.length.toLocaleString()} →`}
         />
 
         <RelatedList
           title="Labs"
           category="people"
-          items={labs.map<RelatedItem>((l) => ({
+          variant="grid"
+          totalCount={labs.length}
+          items={topN(labs, TOP_N).map<RelatedItem>((l) => ({
             title: l.name,
             meta: `${l.pi} · ${l.institute}`,
           }))}
+          seeAllHref="/labs"
+          seeAllLabel="All labs →"
         />
 
         <RelatedList
           title="Companies"
           category="people"
-          items={companies.map<RelatedItem>((c) => ({
+          variant="grid"
+          totalCount={companies.length}
+          items={topN(companies, TOP_N).map<RelatedItem>((c) => ({
             href: c.url,
             title: c.name,
             meta: `${c.city} · ${c.focus}`,
@@ -125,7 +133,9 @@ export default async function Page({ params }: PageProps<"/topics/[slug]">) {
         <RelatedList
           title="Clinical trials"
           category="data"
-          items={trials.map<RelatedItem>((t) => ({
+          variant="grid"
+          totalCount={trials.length}
+          items={topN(trials, TOP_N).map<RelatedItem>((t) => ({
             title: t.name,
             meta: t.intervention,
             badge: `Phase ${t.phase} · ${t.status}`,
@@ -137,7 +147,9 @@ export default async function Page({ params }: PageProps<"/topics/[slug]">) {
         <RelatedList
           title="Aging clocks"
           category="data"
-          items={clocks.map<RelatedItem>((c) => ({
+          variant="grid"
+          totalCount={clocks.length}
+          items={topN(clocks, TOP_N).map<RelatedItem>((c) => ({
             title: c.name,
             meta: `${c.authors} · ${c.year}`,
             badge: c.modality,
@@ -149,7 +161,9 @@ export default async function Page({ params }: PageProps<"/topics/[slug]">) {
         <RelatedList
           title="Datasets"
           category="data"
-          items={datasets.map<RelatedItem>((d) => ({
+          variant="grid"
+          totalCount={datasets.length}
+          items={topN(datasets, TOP_N).map<RelatedItem>((d) => ({
             href: d.url,
             title: d.name,
             meta: d.modality,

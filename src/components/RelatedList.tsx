@@ -22,6 +22,8 @@ export function RelatedList({
   seeAllHref,
   seeAllLabel,
   emptyNote,
+  totalCount,
+  variant = "list",
 }: {
   title: string;
   category: keyof typeof DOT_COLOR;
@@ -29,23 +31,25 @@ export function RelatedList({
   seeAllHref?: string;
   seeAllLabel?: string;
   emptyNote?: string;
+  totalCount?: number;
+  variant?: "list" | "grid";
 }) {
+  const displayCount = totalCount ?? items.length;
   return (
     <section>
       <div className="flex items-baseline justify-between mb-3">
-        <h2 className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500 flex items-center gap-2">
-          <span className={`inline-block h-1.5 w-1.5 rounded-full ${DOT_COLOR[category]}`} />
+        <h2 className="text-sm font-medium tracking-tight flex items-baseline gap-2">
           {title}
-          <span className="text-zinc-400 ml-1 normal-case tracking-normal">
-            ({items.length})
+          <span className="text-xs text-zinc-500 tabular-nums">
+            {displayCount.toLocaleString()}
           </span>
         </h2>
-        {items.length > 0 && seeAllHref && (
+        {items.length > 0 && seeAllHref && displayCount > items.length && (
           <Link
             href={seeAllHref}
             className="text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"
           >
-            {seeAllLabel ?? "See all →"}
+            {seeAllLabel ?? `See all ${displayCount.toLocaleString()} →`}
           </Link>
         )}
       </div>
@@ -54,6 +58,25 @@ export function RelatedList({
         <div className="rounded-lg border border-dashed border-zinc-300 dark:border-zinc-700 px-4 py-6 text-sm text-zinc-500">
           {emptyNote ?? "Nothing to show here yet."}
         </div>
+      ) : variant === "grid" ? (
+        <ul className="grid gap-px bg-zinc-200 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-800 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((item, i) => (
+            <li key={i}>
+              {item.href ? (
+                <Link
+                  href={item.href}
+                  className="block bg-white dark:bg-zinc-950 p-3 hover:bg-zinc-50 dark:hover:bg-zinc-900 h-full"
+                >
+                  <GridItemContent item={item} />
+                </Link>
+              ) : (
+                <div className="block bg-white dark:bg-zinc-950 p-3 h-full">
+                  <GridItemContent item={item} />
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
       ) : (
         <ul className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
           {items.map((item, i) => {
@@ -88,5 +111,21 @@ export function RelatedList({
         </ul>
       )}
     </section>
+  );
+}
+
+function GridItemContent({ item }: { item: RelatedItem }) {
+  return (
+    <>
+      <div className="flex items-baseline justify-between gap-2">
+        <div className="font-medium text-sm leading-tight min-w-0 truncate">{item.title}</div>
+        {item.badge && (
+          <div className="shrink-0 text-[10px] text-zinc-500">{item.badge}</div>
+        )}
+      </div>
+      {item.meta && (
+        <div className="text-xs text-zinc-500 mt-1 line-clamp-2 leading-relaxed">{item.meta}</div>
+      )}
+    </>
   );
 }
