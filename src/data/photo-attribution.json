@@ -13,9 +13,13 @@
     "status": "ok",
     "qid": "Q25693002",
     "filename": "Andrea Maier.png",
-    "licence": "CC BY 3.0",
+    "licence": "CC BY 4.0",
     "author": "Universiteit van Nederland",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/andrea-maier/",
+    "imageOriginal": "https://cdn.durable.co/blocks/1OnpXAdh1PNtaHjrA1nHn0YW1OPwU2QYkNujEi6aOzrhvFxfJBwwBS2uoy5b2mcD.jpg",
+    "imagePage": "https://longevityacademy.sg/about-us/our-team"
   },
   "pidder-jansen-durr": {
     "status": "no-photo",
@@ -36,8 +40,14 @@
     "status": "skipped-no-orcid"
   },
   "frank-madeo": {
-    "status": "no-photo",
-    "qid": "Q87617373"
+    "status": "ok",
+    "qid": "Q87617373",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/frank-madeo/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://static.uni-graz.at/fileadmin/_processed_/8/0/csm_uni-graz-biohealth-frank-madeo-4_ad775355b0.jpeg",
+    "imagePage": "https://molekularbiologie.uni-graz.at/en/our-research/alterung-und-zelltod/"
   },
   "guenter-lepperdinger": {
     "status": "no-photo",
@@ -186,13 +196,23 @@
     "status": "ok",
     "qid": "Q37375226",
     "filename": "Morten Scheibye-Knudsen by Christian Ursilva.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Christian Ursilva from København, Danmark",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/morten-scheibye-knudsen/",
+    "imageOriginal": "https://icmm.ku.dk/english/research-groups/scheibye-knudsen-group/Morten_Scheibye-Knudsen_web.jpg",
+    "imagePage": "https://icmm.ku.dk/english/research-groups/scheibye-knudsen-group/"
   },
   "vilhelm-bohr": {
-    "status": "no-photo",
-    "qid": "Q89667423"
+    "status": "ok",
+    "qid": "Q89667423",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/vilhelm-bohr/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://icmm.ku.dk/english/research-groups/bohr-group/vilhelmbohr.jpg",
+    "imagePage": "https://icmm.ku.dk/english/research-groups/bohr-group/"
   },
   "martin-lauritzen": {
     "status": "ok",
@@ -246,8 +266,14 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "guido-kroemer": {
-    "status": "no-photo",
-    "qid": "Q19508945"
+    "status": "ok",
+    "qid": "Q19508945",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/guido-kroemer/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.gustaveroussy.fr/sites/default/files/portrait-pr-kroemer-guido.jpg",
+    "imagePage": "https://www.gustaveroussy.fr/en/guido-kroemer"
   },
   "oliver-bischof": {
     "status": "no-photo",
@@ -274,24 +300,40 @@
     "qid": "Q58808291"
   },
   "adam-antebi": {
-    "status": "no-photo",
-    "qid": "Q92214488"
+    "status": "ok",
+    "qid": "Q92214488",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/adam-antebi/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.cecad.uni-koeln.de/fileadmin/_processed_/7/6/csm_antebi_adam_03504_2_860a65d12a.jpg",
+    "imagePage": "https://www.cecad.uni-koeln.de/research/principal-investigators/full-members/adam-antebi"
   },
   "linda-partridge": {
     "status": "ok",
     "qid": "Q6551889",
     "filename": "Linda Partridge 01.JPG",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Bengt Oberger",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/linda-partridge/",
+    "imageOriginal": "https://imagecdn.royalsociety.org/people/P28379.jpg",
+    "imagePage": "https://royalsociety.org/people/linda-partridge-12044/"
   },
   "martin-denzel": {
     "status": "no-photo",
     "qid": "Q59700442"
   },
   "dario-valenzano": {
-    "status": "no-photo",
-    "qid": "Q40085781"
+    "status": "ok",
+    "qid": "Q40085781",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/dario-valenzano/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.leibniz-fli.de//assets/uploads/general/_550x410_crop_center-center_none/4D4A0443_ausschnitt.jpg.pagespeed.ce.-uzimJfv1_.jpg",
+    "imagePage": "https://www.leibniz-fli.de/research/research-groups/research-groups-at-fli/valenzano-group"
   },
   "della-david": {
     "status": "no-photo",
@@ -305,24 +347,42 @@
     "status": "skipped-no-orcid"
   },
   "bjorn-schumacher": {
-    "status": "no-photo",
-    "qid": "Q37376145"
+    "status": "ok",
+    "qid": "Q37376145",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/bjorn-schumacher/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.cecad.uni-koeln.de/fileadmin/_processed_/2/9/csm_schumacher_b_684744809c.png",
+    "imagePage": "https://www.cecad.uni-koeln.de/research/principal-investigators/full-members/bjoern-schumacher"
   },
   "thorsten-hoppe": {
     "status": "no-photo",
     "qid": "Q38642281"
   },
   "jan-hoeijmakers": {
-    "status": "no-entry",
-    "orcid": "0000-0003-3526-7795"
+    "status": "ok",
+    "orcid": "0000-0003-3526-7795",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/jan-hoeijmakers/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.erasmusmc.nl/-/media/erasmusmc/images/4-biomedische-wetenschappen/bmw-mg-jan-hoeijmakers.jpg",
+    "imagePage": "https://www.erasmusmc.nl/en/research/researchers/hoeijmakers-jan"
   },
   "christoph-englert": {
     "status": "no-photo",
     "qid": "Q51818540"
   },
   "maria-ermolaeva": {
-    "status": "no-photo",
-    "qid": "Q101166913"
+    "status": "ok",
+    "qid": "Q101166913",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/maria-ermolaeva/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.leibniz-fli.de//assets/uploads/general/Personen/_750x530_crop_center-center_100_none/Maria-Ermolaeva.jpg.pagespeed.ce.K_n-rLHyPE.jpg",
+    "imagePage": "https://www.leibniz-fli.de/research/research-groups/research-groups-at-fli/ermolaeva-group"
   },
   "steve-hoffmann": {
     "status": "no-photo",
@@ -381,8 +441,14 @@
     "qid": "Q100748128"
   },
   "heinrich-jasper": {
-    "status": "no-photo",
-    "qid": "Q17505142"
+    "status": "ok",
+    "qid": "Q17505142",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/heinrich-jasper/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.gene.com/assets/content/scientist_profile/scientist-profile_heinrich-jasper_500x500.jpg",
+    "imagePage": "https://www.gene.com/scientists/our-scientists/heinrich-jasper"
   },
   "reinier-boon": {
     "status": "no-photo",
@@ -400,9 +466,13 @@
     "status": "ok",
     "qid": "Q20986533",
     "filename": "Nektarios Tavernarakis.jpg",
-    "licence": "CC BY-SA 3.0",
+    "licence": "CC BY 4.0",
     "author": "Kastritis",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/nektarios-tavernarakis/",
+    "imageOriginal": "https://tavernarakis.apogeecdn.eu/files/repository/20250205162517_p_Nektarios_Tavernarakis.jpg?width=350&enlarge=0",
+    "imagePage": "https://tavernarakislab.gr/en/members/head/"
   },
   "efstathios-gonos": {
     "status": "no-entry",
@@ -416,9 +486,13 @@
     "status": "ok",
     "qid": "Q16218945",
     "filename": "Alex Zhavoronkov at WEF 2024 Annual Meeting of the New Champions.png",
-    "licence": "CC BY 3.0",
+    "licence": "CC BY 4.0",
     "author": "World Economic Forum",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/alex-zhavoronkov/",
+    "imageOriginal": "https://insilico.com/images/tild6636-6566-4830-b662-353233633263__alex_at_the_entrance.jpg",
+    "imagePage": "https://insilico.com/mediakit"
   },
   "orsolya-kapuy": {
     "status": "no-photo",
@@ -498,8 +572,14 @@
     "qid": "Q37393331"
   },
   "marco-demaria": {
-    "status": "no-photo",
-    "qid": "Q41389841"
+    "status": "ok",
+    "qid": "Q41389841",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/marco-demaria/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://eriba.umcg.nl/wp-content/uploads/2016/01/MarcoSize_Smaller_highres-800x800.png",
+    "imagePage": "https://eriba.umcg.nl/people/marco-demaria/"
   },
   "victor-guryev": {
     "status": "no-photo",
@@ -526,8 +606,14 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "riekelt-houtkooper": {
-    "status": "no-photo",
-    "qid": "Q37370489"
+    "status": "ok",
+    "qid": "Q37370489",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/riekelt-houtkooper/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.amsterdamumc.org/upload_mm/2/8/f/cid92284_1781050931997_Houtkooper_Riekelt_hoogleraar_AMC_square.jpeg",
+    "imagePage": "https://www.amsterdamumc.org/en/research/researchers/riekelt-houtkooper-1"
   },
   "peter-de-keizer": {
     "status": "no-photo",
@@ -577,19 +663,37 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "peter-fedichev": {
-    "status": "no-photo",
-    "qid": "Q58366562"
+    "status": "ok",
+    "qid": "Q58366562",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/peter-fedichev/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://cdn.prod.website-files.com/656269fc239eb2514c12f92e/6a319b740ae9a54068ba4ed4_b0b5b811-c740-4831-835a-5498105cd2ac.jpg",
+    "imagePage": "https://www.gero.ai/team"
   },
   "jan-gruber": {
-    "status": "no-photo",
-    "qid": "Q90699140"
+    "status": "ok",
+    "qid": "Q90699140",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/jan-gruber/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://medicine.nus.edu.sg/bch/wp-content/uploads/sites/13/2020/01/team-5-1.jpg",
+    "imagePage": "https://medicine.nus.edu.sg/bch/faculty/jan-gruber/"
   },
   "shih-yin-tsai": {
     "status": "skipped-no-orcid"
   },
   "brian-kennedy": {
-    "status": "no-photo",
-    "qid": "Q57312179"
+    "status": "ok",
+    "qid": "Q57312179",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/brian-kennedy/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://medicine.nus.edu.sg/sites/briankennedylab/images/team_portrait/Brian_Kennedy.jpg",
+    "imagePage": "https://medicine.nus.edu.sg/sites/briankennedylab/"
   },
   "hong-gil-nam": {
     "status": "ok",
@@ -619,21 +723,35 @@
     "status": "ok",
     "qid": "Q1525754",
     "filename": "María Antonia Blasco Marhuenda recibiendo los Premios a la Investigación 2014-2015 de la Comunidad de Madrid (cropped).jpg",
-    "licence": "CC BY 2.0",
+    "licence": "CC BY 4.0",
     "author": "Cristina Cifuentes",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/maria-blasco/",
+    "imageOriginal": "https://www.cnio.es/wp-content/uploads/cnio-sync/personas/img/mblasco.jpg",
+    "imagePage": "https://www.cnio.es/en/personas/maria-a-blasco-2/"
   },
   "manuel-serrano": {
     "status": "ok",
     "qid": "Q5994349",
     "filename": "Manuel Serrano.png",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Nuclearcats4",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/manuel-serrano/",
+    "imageOriginal": "https://a-us.storyblok.com/f/1016638/512x614/b934712a27/manuel-serrano.png",
+    "imagePage": "https://www.altoslabs.com/team/manuel-serrano"
   },
   "pura-munoz-canoves": {
-    "status": "no-photo",
-    "qid": "Q23505252"
+    "status": "ok",
+    "qid": "Q23505252",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/pura-munoz-canoves/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://a-us.storyblok.com/f/1016638/417x500/b95de83910/pura-munoz-canoves.png",
+    "imagePage": "https://www.altoslabs.com/team/pura-munoz-canoves"
   },
   "manuel-collado": {
     "status": "skipped-no-orcid"
@@ -661,16 +779,26 @@
     "status": "skipped-no-orcid"
   },
   "johan-auwerx": {
-    "status": "no-photo",
-    "qid": "Q28468898"
+    "status": "ok",
+    "qid": "Q28468898",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/johan-auwerx/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://people.epfl.ch/johan.auwerx/photo",
+    "imagePage": "https://people.epfl.ch/johan.auwerx?lang=en"
   },
   "michael-ristow": {
     "status": "ok",
     "qid": "Q99346",
     "filename": "ETH-BIB-Ristow, Michael (1967-)-Portr 18968.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Giulia Marthaler",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/michael-ristow/",
+    "imageOriginal": "https://expendo.charite.de/fileadmin/_processed_/3/8/csm_ristow_65da564a8c.jpg",
+    "imagePage": "https://expendo.charite.de/metas/person/person/address_detail/prof_dr_michael_ristow/"
   },
   "laurent-keller": {
     "status": "no-photo",
@@ -728,8 +856,14 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "alejandro-ocampo": {
-    "status": "no-photo",
-    "qid": "Q60220757"
+    "status": "ok",
+    "qid": "Q60220757",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/alejandro-ocampo/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=czeAtK0AAAAJ",
+    "imagePage": "https://scholar.google.com/citations?user=czeAtK0AAAAJ&hl=en"
   },
   "brigitte-galliot": {
     "status": "no-photo",
@@ -756,20 +890,38 @@
     "qid": "Q60976790"
   },
   "joao-pedro-magalhaes": {
-    "status": "no-photo",
-    "qid": "Q20049095"
+    "status": "ok",
+    "qid": "Q20049095",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/joao-pedro-de-magalhaes/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://rejuvenomicslab.com/wp-content/uploads/2021/12/joao-pedro-de-magalhaes-premiado-catolica-porto-e1640690686643.jpeg.webp",
+    "imagePage": "https://rejuvenomicslab.com/"
   },
   "david-gems": {
-    "status": "no-photo",
-    "qid": "Q5234076"
+    "status": "ok",
+    "qid": "Q5234076",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/david-gems/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://profiles.ucl.ac.uk/2485-david-gems/thumbnail",
+    "imagePage": "https://profiles.ucl.ac.uk/2485-david-gems"
   },
   "rebecca-taylor": {
     "status": "no-photo",
     "qid": "Q83192586"
   },
   "nazif-alic": {
-    "status": "no-photo",
-    "qid": "Q30362466"
+    "status": "ok",
+    "qid": "Q30362466",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/nazif-alic/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://profiles.ucl.ac.uk/195-nazif-alic/thumbnail",
+    "imagePage": "https://profiles.ucl.ac.uk/195-nazif-alic"
   },
   "jurg-bahler": {
     "status": "no-photo",
@@ -784,8 +936,14 @@
     "qid": "Q90963076"
   },
   "david-weinkove": {
-    "status": "no-photo",
-    "qid": "Q39646966"
+    "status": "ok",
+    "qid": "Q39646966",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/david-weinkove/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://apps.dur.ac.uk/biography/image/1322",
+    "imagePage": "https://www.durham.ac.uk/staff/david-weinkove/"
   },
   "alexei-maklakov": {
     "status": "no-photo",
@@ -955,17 +1113,27 @@
     "status": "ok",
     "qid": "Q437333",
     "filename": "Cyntia Kenyon 01.JPG",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Bengt Oberger",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/cynthia-kenyon/",
+    "imageOriginal": "https://www.calicolabs.com/wp-content/uploads/2020/02/Cynthia_Kenyon_2025-scaled-e1755736182849-1334x2000.jpg",
+    "imagePage": "https://www.calicolabs.com/people/cynthia-kenyon/"
   },
   "william-mair": {
     "status": "no-photo",
     "qid": "Q47452466"
   },
   "andrew-dillin": {
-    "status": "no-photo",
-    "qid": "Q19938273"
+    "status": "ok",
+    "qid": "Q19938273",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/andrew-dillin/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://mcb.berkeley.edu/sites/default/files/images/faculty/dillina_250_369.jpg",
+    "imagePage": "https://mcb.berkeley.edu/faculty/cdb/dillina"
   },
   "keith-blackwell": {
     "status": "no-entry",
@@ -975,9 +1143,13 @@
     "status": "ok",
     "qid": "Q5239823",
     "filename": "David Sinclair.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Editor5627",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/david-sinclair/",
+    "imageOriginal": "https://genetics.hms.harvard.edu/sites/default/files/profile-photos/david_sinclair_web.jpg",
+    "imagePage": "https://genetics.hms.harvard.edu/faculty-staff/david-andrew-sinclair"
   },
   "tom-misteli": {
     "status": "ok",
@@ -1004,8 +1176,14 @@
     "qid": "Q57215245"
   },
   "anne-brunet": {
-    "status": "no-photo",
-    "qid": "Q17489571"
+    "status": "ok",
+    "qid": "Q17489571",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/anne-brunet/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://profiles.stanford.edu/proxy/api/cap/profiles/6012/resources/profilephoto/350x350.1509495936109.jpg",
+    "imagePage": "https://profiles.stanford.edu/anne-brunet"
   },
   "peter-douglas": {
     "status": "no-photo",
@@ -1030,9 +1208,13 @@
     "status": "ok",
     "qid": "Q6788872",
     "filename": "Kaeberlein headshot2026.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "MatthewGorelik1",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/matt-kaeberlein/",
+    "imageOriginal": "https://halo.dlmp.uw.edu/wp-content/uploads/2020/04/kaeberlein_headshot.jpg",
+    "imagePage": "https://halo.dlmp.uw.edu/people/matt-kaeberlein/"
   },
   "marcia-haigis": {
     "status": "no-photo",
@@ -1042,17 +1224,25 @@
     "status": "ok",
     "qid": "Q79331501",
     "filename": "Thomas A. Rando.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Jessica Washington",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/thomas-rando/",
+    "imageOriginal": "https://stemcell.ucla.edu/sites/default/files/styles/landscape_500/public/person/58ecb134292432f8ec02a3db43560022.jpg.jpeg?h=7326f46f&itok=znsiEVXh",
+    "imagePage": "https://stemcell.ucla.edu/member-directory/thomas-rando-md-phd"
   },
   "rochelle-buffenstein": {
     "status": "ok",
     "qid": "Q17488221",
     "filename": "Rochelle Buffenstein.png",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "VAmoroso13",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/rochelle-buffenstein/",
+    "imageOriginal": "https://bios.uic.edu/wp-content/uploads/sites/286/2023/11/Rochelle_Buffenstein-revised-157x180.png",
+    "imagePage": "https://bios.uic.edu/profiles/buffenstein-rochelle/"
   },
   "yousin-suh": {
     "status": "no-photo",
@@ -1062,43 +1252,79 @@
     "status": "skipped-no-orcid"
   },
   "malene-hansen": {
-    "status": "no-photo",
-    "qid": "Q57337638"
+    "status": "ok",
+    "qid": "Q57337638",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/malene-hansen/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.buckinstitute.org/wp-content/uploads/2021/02/Malene-lab-retouched-smaller-e1676414297113.jpg",
+    "imagePage": "https://www.buckinstitute.org/lab/hansen-lab/"
   },
   "nir-barzilai": {
-    "status": "no-photo",
-    "qid": "Q16727406"
+    "status": "ok",
+    "qid": "Q16727406",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/nir-barzilai/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://assets.montefioreeinstein.org/profiles/images/nir-barzilai.jpg",
+    "imagePage": "https://www.einsteinmed.edu/faculty/484/nir-barzilai/"
   },
   "ana-maria-cuervo": {
     "status": "ok",
     "qid": "Q19766132",
     "filename": "Ana Maria Cuervo.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Ana María Cuervo and Gustavocarra",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/ana-maria-cuervo/",
+    "imageOriginal": "https://assets.montefioreeinstein.org/profiles/images/Cuervo_Ana_Maria_2x.jpg",
+    "imagePage": "https://einsteinmed.edu/faculty/8784/ana-maria-cuervo"
   },
   "david-sabatini": {
-    "status": "skipped-no-orcid"
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/david-sabatini/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.uochb.cz/ipx/w:810,f:webp,q:90/upload/files/90/d3/90d31e86e5334e85f7f1b91fd88d3dface1116d7.jpg",
+    "imagePage": "https://www.uochb.cz/en/news/561/a-new-scientific-group-is-being-established-at-iocb-headed-by-dr-david-sabatini"
   },
   "steve-horvath": {
     "status": "ok",
     "qid": "Q30595792",
     "filename": "Steve Horvath, UCLA professor, presenting a talk June 2015.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Joe Bio",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/steve-horvath/",
+    "imageOriginal": "https://static.tildacdn.com/tild3662-6262-4031-a133-636235646332/Steve_Horvath.jpg",
+    "imagePage": "https://agingpharma.org/speakers/steve-horvath/"
   },
   "vera-gorbunova": {
     "status": "ok",
     "qid": "Q30089943",
     "filename": "VeraGorbunova.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Lisichka88",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/vera-gorbunova/",
+    "imageOriginal": "https://www.sas.rochester.edu/bio/labs/gorbunova/wp-content/uploads/2017/03/Photo-Mar-25-2-27-39-PM-1024x683.png",
+    "imagePage": "https://www.sas.rochester.edu/bio/labs/gorbunova/team/vera-gorbunova/"
   },
   "daniel-promislow": {
-    "status": "no-photo",
-    "qid": "Q23683437"
+    "status": "ok",
+    "qid": "Q23683437",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/daniel-promislow/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://hnrca.tufts.edu/sites/g/files/lrezom631/files/styles/large/public/2024-03/people-daniel-promislow-500x625.jpg?itok=onMljQtU",
+    "imagePage": "https://hnrca.tufts.edu/people/faculty/daniel-promislow"
   },
   "james-r-mitchell": {
     "status": "no-entry",
@@ -1108,24 +1334,42 @@
     "status": "skipped-no-orcid"
   },
   "rafael-de-cabo": {
-    "status": "no-photo",
-    "qid": "Q20675650"
+    "status": "ok",
+    "qid": "Q20675650",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/rafael-de-cabo/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://i.irp.nih.gov/pi/0011074915.jpg",
+    "imagePage": "https://irp.nih.gov/pi/rafael-de-cabo"
   },
   "marc-tatar": {
     "status": "no-photo",
     "qid": "Q61115357"
   },
   "james-kirkland": {
-    "status": "no-photo",
-    "qid": "Q90246574"
+    "status": "ok",
+    "qid": "Q90246574",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/james-kirkland/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://static.tildacdn.com/tild3331-6534-4931-b865-376535323738/James_Kirkland.jpg",
+    "imagePage": "https://agingpharma.org/speakers/james-kirkland/"
   },
   "eduardo-chini": {
     "status": "no-photo",
     "qid": "Q102075635"
   },
   "richard-a-miller": {
-    "status": "no-photo",
-    "qid": "Q92687565"
+    "status": "ok",
+    "qid": "Q92687565",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/richard-miller/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://medschool.umich.edu/sites/default/files/styles/square_1_1/public/2024-07/research-richard_miller.jpg.jpg?h=eac24a47&itok=PkFJmbuA",
+    "imagePage": "https://medschool.umich.edu/profile/1886/richard-miller"
   },
   "alejandro-sanchez-alvarado": {
     "status": "ok",
@@ -1143,29 +1387,57 @@
     "status": "ok",
     "qid": "Q3298995",
     "filename": "George Church in 2023 06.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Christopher Michel",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/george-church/",
+    "imageOriginal": "https://wyss-prod.imgix.net/app/uploads/2016/08/05095301/George_Church_headshot_1500x1000.jpg?auto=format%2Ccompress&crop=faces&fit=crop&h=370&w=650&s=03a3ab48e3cd5213b453184078d902ff",
+    "imagePage": "https://wyss.harvard.edu/team/core-faculty/george-church/"
   },
   "amy-wagers": {
-    "status": "no-photo",
-    "qid": "Q93183706"
+    "status": "ok",
+    "qid": "Q93183706",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/amy-wagers/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://hscrb.harvard.edu/wp-content/uploads/2019/04/WAGERS_Amy_feature_Harvard_1440x824-1.png",
+    "imagePage": "https://hscrb.harvard.edu/people/amy-wagers/"
   },
   "richard-morimoto": {
-    "status": "no-photo",
-    "qid": "Q11248878"
+    "status": "ok",
+    "qid": "Q11248878",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/richard-morimoto/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://molbiosci.northwestern.edu/images/people/faculty/morimoto-186x232.jpg",
+    "imagePage": "https://molbiosci.northwestern.edu/people/core-faculty/richard-morimoto.html"
   },
   "dena-dubal": {
     "status": "no-photo",
     "qid": "Q86899606"
   },
   "pankaj-kapahi": {
-    "status": "no-photo",
-    "qid": "Q67220597"
+    "status": "ok",
+    "qid": "Q67220597",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/pankaj-kapahi/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.buckinstitute.org/wp-content/uploads/2018/06/pankaj_kapahi_thumb.jpg",
+    "imagePage": "https://www.buckinstitute.org/research/faculty/"
   },
   "gordon-lithgow": {
-    "status": "no-photo",
-    "qid": "Q121878382"
+    "status": "ok",
+    "qid": "Q121878382",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/gordon-lithgow/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.buckinstitute.org/wp-content/uploads/2018/06/22_GORDON_LITHGOW_0065-Edit.jpg",
+    "imagePage": "https://www.buckinstitute.org/lab/lithgow-lab/"
   },
   "lizhen-chen": {
     "status": "no-photo",
@@ -1205,9 +1477,13 @@
     "status": "ok",
     "qid": "Q6299291",
     "filename": "Juan Carlos Izpisua Belmonte 2018.jpg",
-    "licence": "CC BY-SA 4.0",
+    "licence": "CC BY 4.0",
     "author": "Chris Keeney",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/juan-carlos-izpisua-belmonte/",
+    "imageOriginal": "https://a-us.storyblok.com/f/1016638/768x921/57bc9347a0/juan-carlos-izpisua-belmonte.png",
+    "imagePage": "https://www.altoslabs.com/team/juan-carlos-izpisua-belmonte"
   },
   "satchidananda-panda": {
     "status": "no-photo",
@@ -1217,13 +1493,23 @@
     "status": "ok",
     "qid": "Q3554167",
     "filename": "Valter Longo 2022.png",
-    "licence": "CC BY 3.0",
+    "licence": "CC BY 4.0",
     "author": "The Dr. Gundry Podcast",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/valter-longo/",
+    "imageOriginal": "https://gero.usc.edu/wp-content/uploads/2015/07/Longo-Kleinman-2019-272x297.jpg",
+    "imagePage": "https://gero.usc.edu/faculty/longo/"
   },
   "leonard-guarente": {
-    "status": "no-photo",
-    "qid": "Q6525606"
+    "status": "ok",
+    "qid": "Q6525606",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/leonard-guarente/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://biology.mit.edu/wp-content/uploads/2017/11/Guarente_Big.jpeg",
+    "imagePage": "https://biology.mit.edu/profile/leonard-p-guarente/"
   },
   "norbert-perrimon": {
     "status": "no-photo",
@@ -1265,8 +1551,14 @@
     "qid": "Q83235691"
   },
   "vadim-gladyshev": {
-    "status": "no-photo",
-    "qid": "Q44066308"
+    "status": "ok",
+    "qid": "Q44066308",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/vadim-gladyshev/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://agingpharma.org/images/ardd-vadim-gladyshev-tilda-migration.jpg",
+    "imagePage": "https://agingpharma.org/speakers/vadim-gladyshev/"
   },
   "andrew-brack": {
     "status": "no-entry",
@@ -1285,8 +1577,14 @@
     "qid": "Q90167292"
   },
   "dudley-lamming": {
-    "status": "no-photo",
-    "qid": "Q53998109"
+    "status": "ok",
+    "qid": "Q53998109",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/dudley-lamming/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.medicine.wisc.edu/sites/default/files/styles/large/public/images/4646.jpg?itok=njkteoJP",
+    "imagePage": "https://www.medicine.wisc.edu/directory/lamming_dudley"
   },
   "celina-juliano": {
     "status": "no-photo",
@@ -1297,12 +1595,24 @@
     "orcid": "0000-0002-1362-7705"
   },
   "rozalyn-anderson": {
-    "status": "no-photo",
-    "qid": "Q17505047"
+    "status": "ok",
+    "qid": "Q17505047",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/rozalyn-anderson/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.medicine.wisc.edu/sites/default/files/styles/large/public/images/905.jpg?itok=0h4OFRWp",
+    "imagePage": "https://www.medicine.wisc.edu/directory/anderson_rozalyn"
   },
   "john-sedivy": {
-    "status": "no-photo",
-    "qid": "Q21062965"
+    "status": "ok",
+    "qid": "Q21062965",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/john-sedivy/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://aging.brown.edu/sites/default/files/styles/portrait_classic_xsml/public/2021-03/jsedivy_photo_.jpg?h=7fd709e3&itok=eWGQCb7g",
+    "imagePage": "https://aging.brown.edu/people/john-sedivy-phd"
   },
   "alessandro-bartolomucci": {
     "status": "no-photo",
@@ -1312,8 +1622,14 @@
     "status": "skipped-no-orcid"
   },
   "ashley-webb": {
-    "status": "no-photo",
-    "qid": "Q60055344"
+    "status": "ok",
+    "qid": "Q60055344",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/ashley-webb/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.buckinstitute.org/wp-content/uploads/2023/07/Ashley-Webb.webp",
+    "imagePage": "https://www.buckinstitute.org/lab/webb-lab/"
   },
   "nicola-neretti": {
     "status": "no-photo",
@@ -1404,8 +1720,14 @@
     "qid": "Q5110032"
   },
   "tony-wyss-coray": {
-    "status": "no-photo",
-    "qid": "Q23782672"
+    "status": "ok",
+    "qid": "Q23782672",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/tony-wyss-coray/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://profiles.stanford.edu/proxy/api/cap/profiles/3929/resources/profilephoto/350x350.1509553296450.jpg",
+    "imagePage": "https://profiles.stanford.edu/tony-wyss-coray"
   },
   "daniel-trott": {
     "status": "no-photo",
@@ -1423,8 +1745,14 @@
     "qid": "Q89917685"
   },
   "steven-n-austad": {
-    "status": "no-photo",
-    "qid": "Q19865075"
+    "status": "ok",
+    "qid": "Q19865075",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/steven-austad/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.uab.edu/cas/biology/images/images/people/faculty/steven-austad-2022.jpg",
+    "imagePage": "https://www.uab.edu/cas/biology/people/faculty/steven-n-austad"
   },
   "andrzej-bartke": {
     "status": "no-photo",
@@ -1464,7 +1792,13 @@
     "status": "skipped-no-orcid"
   },
   "jerry-shay": {
-    "status": "skipped-no-orcid"
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/jerry-shay/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://profileplus.swmed.edu/facultydata/16566/images/shay-jerry-fis.jpg",
+    "imagePage": "https://profiles.utsouthwestern.edu/profile/16566/jerry-shay.html"
   },
   "catherine-a-wolkow": {
     "status": "skipped-no-orcid"
@@ -1500,7 +1834,13 @@
     "status": "skipped-no-orcid"
   },
   "joao-passos": {
-    "status": "skipped-no-orcid"
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/joao-passos/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=diWUeu4AAAAJ",
+    "imagePage": "https://scholar.google.com/citations?user=diWUeu4AAAAJ&hl=en"
   },
   "scott-mcisaac": {
     "status": "skipped-no-orcid"
@@ -1524,7 +1864,13 @@
     "status": "skipped-no-orcid"
   },
   "david-walker": {
-    "status": "skipped-no-orcid"
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/david-walker/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://wp.lifesci.ucla.edu/ibp/wp-content/uploads/sites/2/2019/12/David-Walker.jpg",
+    "imagePage": "https://www.ibp.ucla.edu/faculty/david-walker/"
   },
   "nan-hao": {
     "status": "skipped-no-orcid"
@@ -1558,5 +1904,401 @@
   },
   "govind-prakash": {
     "status": "skipped-no-orcid"
+  },
+  "julie-kay-andersen": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/julie-andersen/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.buckinstitute.org/wp-content/uploads/2018/06/Julie-Andersen-new2.jpg",
+    "imagePage": "https://www.buckinstitute.org/lab/andersen-lab/"
+  },
+  "gil-atzmon": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/gil-atzmon/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://cris.haifa.ac.il/files-asset/32325952/Gil_Atzmon.jpg?w=160&f=jpg",
+    "imagePage": "https://cris.haifa.ac.il/en/persons/gil-atzmon/"
+  },
+  "darren-j-baker": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/darren-baker/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=IY6dtJwAAAAJ",
+    "imagePage": "https://scholar.google.com/citations?user=IY6dtJwAAAAJ&hl=en"
+  },
+  "daniela-bakula": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/daniela-bakula/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://agingpharma.org/assets/tilda-migrated/5040070e93af-Daniela_Bakula.jpg",
+    "imagePage": "https://agingpharma.org/speakers/daniela-bakula"
+  },
+  "daniel-w-belsky": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/daniel-belsky/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.publichealth.columbia.edu/sites/default/files/styles/cola_media_200/public/cups-profile/headshot/7dba3270-1e69-11f1-8fdc-09d7849d3f03.png?itok=IPV3U-p1",
+    "imagePage": "https://www.publichealth.columbia.edu/profile/daniel-belsky-phd"
+  },
+  "ewelina-maria-biskup": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/evelyne-bischof/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://static.tildacdn.com/tild6230-6639-4162-b936-363661643836/Evelyne_Bischof.jpg",
+    "imagePage": "https://agingpharma.org/speakers/evelyne-bischof"
+  },
+  "gary-a-churchill": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/gary-churchill/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://media.jax.org/m/ae3fc9ff9a9b1b97/webimage-churchill_gary_mg_1159.png?w=400&h=400&fit=crop&fm=webp&q=80",
+    "imagePage": "https://www.jax.org/research-and-faculty/faculty/gary-churchill"
+  },
+  "pinchas-cohen": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/pinchas-cohen/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://gero.usc.edu/wp-content/uploads/2016/01/DeanCohen-edited-e1739583904337-272x297.jpg",
+    "imagePage": "https://gero.usc.edu/faculty/cohen/"
+  },
+  "irina-m-conboy": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/irina-conboy/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.generationlab.com/_next/image?url=%2Fabout%2Ffounders%2FIrina.webp&w=640&q=75",
+    "imagePage": "https://www.generationlab.com/about"
+  },
+  "michael-j-conboy": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/michael-conboy/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": null,
+    "imagePage": null
+  },
+  "eileen-m-crimmins": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/eileen-crimmins/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://gero.usc.edu/wp-content/uploads/2015/07/Eileen-Crimmins1.jpg",
+    "imagePage": "https://gero.usc.edu/faculty/crimmins/"
+  },
+  "aubrey-d-n-j-de-grey": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/aubrey-de-grey/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://images.squarespace-cdn.com/content/v1/6359ac1b0afbb03499b805be/3ceb7ef4-ae0c-4470-aa44-c108261fd799/aubrey_degrey.jpg",
+    "imagePage": "https://www.levf.org/team"
+  },
+  "vishwa-deep-dixit": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/vishwa-deep-dixit/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_jpg,h_630,q_auto,w_1200/v1/yms/prod/5a6f61d7-bb83-4a1d-b8ca-24ee44d80ba1",
+    "imagePage": "https://medicine.yale.edu/profile/vishwa-dixit/"
+  },
+  "luigi-ferrucci": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/luigi-ferrucci/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://i.irp.nih.gov/pi/0011391454.jpg",
+    "imagePage": "https://irp.nih.gov/pi/luigi-ferrucci"
+  },
+  "luigi-fontana": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/luigi-fontana/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://profiles.sydney.edu.au/luigi.fontana/thumbnail",
+    "imagePage": "https://profiles.sydney.edu.au/luigi.fontana"
+  },
+  "kristen-fortney": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/kristen-fortney/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://images.ctfassets.net/zg8ll14nr0es/3TW2r8WRe7dqt9UnFk0btT/9317954dc88d6b729908809cc2ba75b7/Kristen-removebg-preview_1.png",
+    "imagePage": "https://bioagelabs.com/team"
+  },
+  "claudio-franceschi": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/claudio-franceschi/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.u-bordeaux.fr/application/files/cache/thumbnails/2018-03-12-hc-franceschi-1920x1372-165a368814b41bcea9304d7a666aa279.jpg",
+    "imagePage": "https://www.u-bordeaux.fr/en/about-us/honoris-causa/claudio-franceschi-university-bologna"
+  },
+  "linda-p-fried": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/linda-p-fried/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.publichealth.columbia.edu/sites/default/files/styles/cola_media_400/public/cups-profile/headshot/8fe43f40-c98f-11ed-ac75-a11bc3df2fd1.jpg?itok=7ffiy09n",
+    "imagePage": "https://www.publichealth.columbia.edu/profile/linda-p-fried-md"
+  },
+  "fedor-galkin": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/fedor-galkin/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://deeplongevity.com/wp-content/uploads/2024/02/Fedor-Galkin.jpeg",
+    "imagePage": "https://deeplongevity.com/company/team-2/fedor-galkin/"
+  },
+  "jamie-nicole-justice": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/jamie-justice/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://assets-us-01.kc-usercontent.com:443/9bc15d1f-8a5c-007d-b507-e3496e85af86/5ffe58ab-e545-4f3d-87e7-cdb26aae25c3/Jamie%20Justice.webp",
+    "imagePage": "https://www.xprize.org/people/jamie-justice-ph-d"
+  },
+  "nathan-k-lebrasseur": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/nathan-lebrasseur/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=5qen5VQAAAAJ",
+    "imagePage": "https://scholar.google.com/citations?user=5qen5VQAAAAJ&hl=en"
+  },
+  "morgan-e-levine": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/morgan-levine/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://agingpharma.org/assets/ardd-2026/speakers/morgan-levine-gray-square-2026.png",
+    "imagePage": "https://agingpharma.org/speakers/morgan-levine"
+  },
+  "carlos-lopez-otin": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/carlos-lopez-otin/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://2025.womennow.es/media/34738704-50f9-4c33-b95b-bed221c584cf.png",
+    "imagePage": "https://2025.womennow.es/en/ponente/ponente/carlos-lopez-otin"
+  },
+  "joan-b-mannick": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/joan-mannick/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://a-us.storyblok.com/f/1016638/1500x1694/f7837b68c2/joan-mannick.png",
+    "imagePage": "https://www.altoslabs.com/featured/press-releases/altos-labs-appoints-joan-mannick-m-d-as-chief-medical-officer-and-head-of-product-development"
+  },
+  "simon-melov": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/simon-melov/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.buckinstitute.org/wp-content/uploads/2018/06/13_SIMON_MELOV_0040.jpg",
+    "imagePage": "https://www.buckinstitute.org/lab/melov-lab/"
+  },
+  "sofiya-milman": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/sofiya-milman/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://assets.montefioreeinstein.org/profiles/images/physphoto/Milman_Sofiya_MD_11119335.jpg",
+    "imagePage": "https://einsteinmed.edu/faculty/12865/sofiya-milman"
+  },
+  "laura-j-niedernhofer": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/laura-niedernhofer/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://med.umn.edu/sites/med.umn.edu/files/styles/bio_photo/public/web_profiles/2024-01/laura-niedernhofer-1x1.jpg?itok=vhA3PAxy",
+    "imagePage": "https://med.umn.edu/bio/laura-niedernhofer"
+  },
+  "s-jay-olshansky": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/s-jay-olshansky/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://publichealth.uic.edu/wp-content/uploads/sites/302/2019/02/Olshansky-S-Jay-600-688-157x180.jpg",
+    "imagePage": "https://publichealth.uic.edu/profiles/s-jay-olshansky/"
+  },
+  "thomas-t-perls": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/thomas-perls/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://profiles.bu.edu/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=40128",
+    "imagePage": "https://www.bumc.bu.edu/camed/profile/thomas-perls/"
+  },
+  "peter-s-rabinovitch": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/peter-rabinovitch/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://dlmp.uw.edu/content/faculty-img/88/rabinovitch_peter_headshot_color_neural_2019__profile.jpg",
+    "imagePage": "https://dlmp.uw.edu/faculty/rabinovitch"
+  },
+  "arlan-g-richardson": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/arlan-richardson/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://medicine.ouhsc.edu/Portals/1365/EasyDNNNews/18565/images/AR_Photo-300-350-c-T-97.jpg",
+    "imagePage": "https://medicine.ouhsc.edu/directory/details/arlan-richardson-phd-1"
+  },
+  "paul-d-robbins": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/paul-robbins/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://robbins.umn.edu/sites/robbins.umn.edu/files/styles/folwell_full/public/2026-01/morehouse-27313mb.jpg.avif?itok=eDr5lvX2",
+    "imagePage": "https://robbins.umn.edu/paul-robbins-phd"
+  },
+  "kenneth-j-rockwood": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/kenneth-rockwood/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://cdn.dal.ca/faculty/medicine/departments/department-sites/medicine/divisions/geriatric-medicine/our-people/faculty/kenneth-rockwood/_jcr_content/contentPar/profile/bgBanner.adaptive.214.high.jpg/1716994428403.jpg",
+    "imagePage": "https://medicine.dal.ca/departments/department-sites/medicine/divisions/geriatric-medicine/our-people/faculty/kenneth-rockwood.html"
+  },
+  "paola-sebastiani": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/paola-sebastiani/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://disc.tufts.edu/sites/g/files/lrezom931/files/styles/large/public/2023-11/people-Paola-Sebastiani.png?itok=uWz93fsr",
+    "imagePage": "https://disc.tufts.edu/paola-sebastiani"
+  },
+  "andrei-seluanov": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/andrei-seluanov/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.sas.rochester.edu/bio/people/faculty/seluanov_andrei/assets/images/seluanov2016.jpg",
+    "imagePage": "https://www.sas.rochester.edu/bio/people/faculty/seluanov_andrei/index.html"
+  },
+  "richard-c-m-siow": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/richard-siow/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.kcl.ac.uk/newimages/folsm/person-profile/scms/richard-siow.xb9be7f5f.png?f=webp",
+    "imagePage": "https://www.kcl.ac.uk/people/richard-siow"
+  },
+  "stephanie-a-studenski": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/stephanie-studenski/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://people.dom.pitt.edu/sites/default/files/styles/person_image/public/person-img/Studenski_S_Geri.jpg?h=d72ff27f&itok=1X-indD3",
+    "imagePage": "https://people.dom.pitt.edu/people/stephanie-studenski-md-mph"
+  },
+  "george-l-sutphin": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/george-sutphin/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://mcb.arizona.edu/sites/default/files/styles/az_medium/public/2024-08/Sutphin_glass2.jpg.webp?itok=0Lsrc4qF",
+    "imagePage": "https://mcb.arizona.edu/person/george-sutphin"
+  },
+  "tamar-tchkonia": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/tamara-tchkonia/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://media.ffycdn.net/eu/elsevier/d/4c854e2258c84b4a8d310a1ee06a56c5?w=1200&q=75",
+    "imagePage": "https://www.elsevier.com/events/conferences/people/tamar-tchkonia"
+  },
+  "eric-m-verdin": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/eric-verdin/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.buckinstitute.org/wp-content/uploads/2022/06/Eric-CEO-portrait-leadership-1.jpg",
+    "imagePage": "https://www.buckinstitute.org/about/leadership/"
+  },
+  "jan-vijg": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/jan-vijg/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://assets.montefioreeinstein.org/profiles/images/Vijg_Jan_2x.jpg",
+    "imagePage": "https://einsteinmed.edu/faculty/11318/jan-vijg"
+  },
+  "saul-villeda": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/saul-villeda/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=173474&cachekey=0f7a91b8-ac3e-40bb-a04a-ad4f94e5e6df",
+    "imagePage": "https://profiles.ucsf.edu/saul.villeda"
+  },
+  "cornelia-m-weyand": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/cornelia-weyand/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://www.vibconferences.be/sites/default/files/styles/speaker_detail/public/2024-08/Cornelia%20Weyand%20-%20VIB%20Conferences%20-%20Speaker%20picture.jpg?h=6c83441f&itok=R3DoQl9K",
+    "imagePage": "https://www.vibconferences.be/speaker/cornelia-weyand"
+  },
+  "ming-xu": {
+    "status": "ok",
+    "source": "geroind.com",
+    "sourceUrl": "https://geroind.com/people/ming-xu/",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageOriginal": "https://med.umn.edu/sites/med.umn.edu/files/styles/bio_photo/public/images/morehouse-good.jpg?itok=9XaGq-vl",
+    "imagePage": "https://med.umn.edu/bio/ming-xu"
   }
 }

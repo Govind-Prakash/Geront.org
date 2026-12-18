@@ -158,8 +158,12 @@ async function mergeCompanies() {
 
   const additions = [];
   for (const row of csv) {
-    const name = (row.Company || "").replace(/\s*\n\s*/g, " ").trim();
-    if (!name) continue;
+    const rawName = (row.Company || "").replace(/\s*\n\s*/g, " ").trim();
+    if (!rawName) continue;
+    // Strip "(was X)" / "(fka X)" from name, keep as formerName.
+    const wasMatch = rawName.match(/^(.+?)\s*\((?:was|fka|formerly)\s+([^)]+)\)\s*$/i);
+    const name = wasMatch ? wasMatch[1].trim() : rawName;
+    const formerName = wasMatch ? wasMatch[2].trim() : null;
     if (existingNames.has(normKey(name))) continue;
 
     const { city, country } = parseHQ(row.HQ || "");
@@ -172,6 +176,7 @@ async function mergeCompanies() {
     additions.push({
       slug,
       name,
+      formerName,
       city,
       country: country || "—",
       stage: mapStage(stage),
@@ -186,7 +191,7 @@ async function mergeCompanies() {
   // Append to companies.ts, keeping the array close
   const insertion = additions.map(
     (c) =>
-      `  { slug: "${c.slug}", name: ${JSON.stringify(c.name)}, city: ${JSON.stringify(c.city || "—")}, country: ${JSON.stringify(c.country)}, founded: 0, focus: ${JSON.stringify(c.focus)}, stage: ${JSON.stringify(c.stage)}, url: ${JSON.stringify(c.permalink)} },`
+      `  { slug: "${c.slug}", name: ${JSON.stringify(c.name)}${c.formerName ? `, formerName: ${JSON.stringify(c.formerName)}` : ""}, city: ${JSON.stringify(c.city || "—")}, country: ${JSON.stringify(c.country)}, founded: 0, focus: ${JSON.stringify(c.focus)}, stage: ${JSON.stringify(c.stage)}, url: ${JSON.stringify(c.permalink)} },`
   );
   const newSrc = tsSrc.replace(
     /];\s*$/,

@@ -9,6 +9,7 @@ import { INSTITUTES } from "@/data/institutes";
 import { LABS } from "@/data/labs";
 import { TOPICS } from "@/data/topics";
 import PUBLICATIONS from "@/data/publications.json";
+import { PublicationsTabs, type Work } from "./PublicationsTabs";
 import {
   findInstituteForResearcher,
   matchResearchersByAffiliation,
@@ -29,16 +30,10 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   };
 }
 
-type Work = {
-  openAlexId: string | null;
-  title: string;
-  year: number | null;
-  doi: string | null;
-  citedBy: number;
-  venue: string | null;
-};
-
-type PublicationsFile = Record<string, { works?: Work[]; error?: string } | undefined>;
+type PublicationsFile = Record<
+  string,
+  { works?: Work[]; agingWorks?: Work[]; agingTotal?: number; error?: string } | undefined
+>;
 
 const publications = PUBLICATIONS as PublicationsFile;
 
@@ -47,7 +42,10 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
   const researcher = RESEARCHERS.find((r) => r.slug === slug);
   if (!researcher) notFound();
 
-  const works = publications[researcher.slug]?.works ?? [];
+  const pubEntry = publications[researcher.slug];
+  const topCited = pubEntry?.works ?? [];
+  const agingWorks = pubEntry?.agingWorks ?? [];
+  const agingTotal = pubEntry?.agingTotal ?? agingWorks.length;
 
   // Find institute match
   const institute = findInstituteForResearcher(researcher, INSTITUTES);
@@ -64,8 +62,19 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
     return synonyms.some((s) => researcher.focus.toLowerCase().includes(s));
   });
 
-  // Co-researchers at same institute
-  const coResearchers = institute
+  // Co-researchers at same institution — use canonical OpenAlex institutionId
+  // for exact matching (eliminates "UCLA vs USC vs UC Davis" false positives
+  // the old fuzzy-affiliation matcher produced).
+  const coResearchers = researcher.institutionId
+    ? topN(
+        sortByPubs(
+          RESEARCHERS.filter(
+            (r) => r.institutionId === researcher.institutionId && r.slug !== researcher.slug
+          )
+        ),
+        5
+      )
+    : institute
     ? topN(
         sortByPubs(matchResearchersByAffiliation(institute, RESEARCHERS)).filter(
           (r) => r.slug !== researcher.slug
@@ -108,8 +117,10 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
         subtitle={[researcher.affiliation, researcher.country].filter(Boolean).join(" · ")}
         avatar={<Avatar name={researcher.name} photo={researcher.photo} size={88} />}
         stats={[
-          ...(typeof researcher.pubCount === "number"
-            ? [{ label: "Publications", value: researcher.pubCount.toLocaleString() }]
+          ...(typeof researcher.totalWorks === "number"
+            ? [{ label: "Publications", value: researcher.totalWorks.toLocaleString() }]
+            : typeof researcher.pubCount === "number"
+            ? [{ label: "Aging publications", value: researcher.pubCount.toLocaleString() }]
             : []),
           ...(typeof researcher.citedBy === "number"
             ? [{ label: "Citations", value: researcher.citedBy.toLocaleString() }]
@@ -158,60 +169,53 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_280px]">
         <div className="space-y-10">
-          <section>
+          {researcher.bio && (
+            <div>
+              <h2 className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500 mb-3 flex items-center gap-2">
+                <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                About
+              </h2>
+              <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300 whitespace-pre-line">
+                {researcher.bio}
+              </p>
+              {researcher.bioSource && (
+                <p className="mt-3 text-[11px] text-zinc-500">
+                  Bio:{" "}
+                  <a
+                    href={`https://${researcher.bioSource}/people/${researcher.slug}/`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline underline-offset-2 hover:text-emerald-600 dark:hover:text-emerald-400"
+                  >
+                    {researcher.bioSource}
+                  </a>
+                  {" "}·{" "}
+                  <a
+                    href="https://creativecommons.org/licenses/by/4.0/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline underline-offset-2 hover:text-emerald-600 dark:hover:text-emerald-400"
+                  >
+                    CC BY 4.0
+                  </a>
+                </p>
+              )}
+            </div>
+          )}
+          <div>
             <h2 className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500 mb-3 flex items-center gap-2">
               <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500" />
-              Top publications
-              <span className="text-zinc-400 ml-1 normal-case tracking-normal">
-                ({works.length})
-              </span>
+              Publications
             </h2>
-            {works.length === 0 ? (
-              <div className="rounded-lg border border-dashed border-zinc-300 dark:border-zinc-700 px-4 py-6 text-sm text-zinc-500">
-                {researcher.openAlexId
-                  ? "Publications not fetched yet — run scripts/fetch-publications.mjs to populate."
-                  : "No OpenAlex profile matched. Use the external links above for this researcher's publications."}
-              </div>
-            ) : (
-              <ul className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
-                {works.map((w, i) => {
-                  const href = w.doi
-                    ? `https://doi.org/${w.doi}`
-                    : w.openAlexId
-                    ? `https://openalex.org/${w.openAlexId}`
-                    : null;
-                  const titleNode = (
-                    <span className="font-medium text-sm leading-snug">{w.title}</span>
-                  );
-                  return (
-                    <li key={i} className="py-3">
-                      {href ? (
-                        <a
-                          href={href}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="block hover:text-emerald-600 dark:hover:text-emerald-400"
-                        >
-                          {titleNode}
-                        </a>
-                      ) : (
-                        titleNode
-                      )}
-                      <div className="mt-1 text-xs text-zinc-500">
-                        {[
-                          w.year,
-                          w.venue,
-                          w.citedBy ? `${w.citedBy.toLocaleString()} cites` : null,
-                        ]
-                          .filter(Boolean)
-                          .join(" · ")}
-                      </div>
-                    </li>
-                  );
-                })}
-              </ul>
-            )}
-          </section>
+            <PublicationsTabs
+              agingWorks={agingWorks as Work[]}
+              agingTotal={agingTotal}
+              topCited={topCited as Work[]}
+              openAlexId={researcher.openAlexId ?? null}
+              totalWorks={researcher.totalWorks ?? null}
+              researcherName={researcher.name}
+            />
+          </div>
         </div>
 
         <aside className="space-y-6">

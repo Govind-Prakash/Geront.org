@@ -39,7 +39,8 @@ const COLUMNS = [
       { href: "/trials", label: "Clinical Trials" },
       { href: "/clocks", label: "Aging Clocks" },
       { href: "/data", label: "Datasets" },
-      { href: "/funding", label: "Funding" },
+      { href: "/funding", label: "Grants & Funding" },
+      { href: "/investors", label: "Investors" },
     ],
   },
   {

@@ -156,12 +156,19 @@ export function matchByTopic<T extends { focus?: string } | { intervention?: str
   });
 }
 
-// Specialised: researchers → topic (checks focus field)
+// Specialised: researchers → topic
+// Prefers exact match against researcher.niches (derived from paper titles,
+// vocab from scripts/derive-niches.mjs). Falls back to token/synonym match
+// for topics without a niche mapping.
 export function matchResearchersByTopic(
   researchers: Researcher[],
   topicSlug: string,
-  topicName: string
+  topicName: string,
+  niche?: string
 ): Researcher[] {
+  if (niche) {
+    return researchers.filter((r) => r.niches?.includes(niche));
+  }
   return matchByTopic(researchers, topicSlug, topicName) as Researcher[];
 }
 

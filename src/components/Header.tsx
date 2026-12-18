@@ -19,7 +19,8 @@ const EXPLORE = [
   { href: "/trials", label: "Clinical Trials" },
   { href: "/clocks", label: "Aging Clocks" },
   { href: "/data", label: "Datasets" },
-  { href: "/funding", label: "Funding" },
+  { href: "/funding", label: "Grants & Funding" },
+  { href: "/investors", label: "Investors" },
   { href: "/topics", label: "Topics" },
   { href: "/digest", label: "Weekly Digest" },
 ];

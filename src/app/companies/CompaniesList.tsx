@@ -124,7 +124,7 @@ function CompanyRow({
 }) {
   const raised = formatRaised(c.raisedUsdM);
   const hasEnrichment = Boolean(
-    c.modality || c.employees || c.isPublic || raised || c.summary || c.sourceUrl
+    c.modality || c.employees || c.isPublic || raised || c.summary || c.sourceUrl || c.formerName
   );
   const urlIsAgingbio = /agingbio\.app\//.test(c.url);
   const externalHost = !urlIsAgingbio && c.url ? hostOf(c.url) : "";
@@ -150,16 +150,27 @@ function CompanyRow({
               </span>
             )}
             <div className="min-w-0">
-              <div className="font-medium flex items-center gap-2">
+              <div className="font-medium">
                 <Highlight text={c.name} query={query} />
                 {c.isPublic && (
-                  <span className="rounded px-1.5 py-0.5 text-[10px] font-medium bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-300">
-                    {c.ticker ? c.ticker : "Public"}
-                  </span>
+                  <>
+                    {" "}
+                    <span className="inline-block align-middle rounded px-1.5 py-0.5 text-[10px] font-medium bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-300 whitespace-nowrap">
+                      {c.ticker ? c.ticker : "Public"}
+                    </span>
+                  </>
                 )}
               </div>
               {externalHost && (
-                <div className="text-xs text-zinc-500 mt-0.5 truncate">{externalHost}</div>
+                <a
+                  href={c.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="text-xs text-zinc-500 mt-0.5 truncate block hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline underline-offset-2"
+                >
+                  {externalHost}
+                </a>
               )}
             </div>
           </div>
@@ -190,6 +201,7 @@ function CompanyRow({
               </p>
             )}
             <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-4 text-sm">
+              {c.formerName && <DetailRow label="Formerly" value={c.formerName} />}
               {c.modality && <DetailRow label="Modality" value={c.modality} />}
               {c.employees !== undefined && c.employees > 0 && (
                 <DetailRow
@@ -210,49 +222,8 @@ function CompanyRow({
                 />
               )}
             </div>
-            <div className="mt-4 pt-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center gap-4 text-xs">
-              <span className="uppercase tracking-[0.15em] text-zinc-500">Open on</span>
-              {c.url && !urlIsAgingbio && (
-                <a
-                  href={c.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  onClick={(e) => e.stopPropagation()}
-                  className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2 font-medium"
-                >
-                  Website
-                </a>
-              )}
-              {c.sourceUrl && (
-                <a
-                  href={c.sourceUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  onClick={(e) => e.stopPropagation()}
-                  className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
-                >
-                  Aging Biotech
-                </a>
-              )}
-              <a
-                href={`https://www.google.com/search?q=${encodeURIComponent(c.name + " biotech")}`}
-                target="_blank"
-                rel="noreferrer"
-                onClick={(e) => e.stopPropagation()}
-                className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
-              >
-                Google
-              </a>
-              <a
-                href={`https://www.linkedin.com/search/results/companies/?keywords=${encodeURIComponent(c.name)}`}
-                target="_blank"
-                rel="noreferrer"
-                onClick={(e) => e.stopPropagation()}
-                className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
-              >
-                LinkedIn
-              </a>
-              {c.ticker && (
+            {c.ticker && (
+              <div className="mt-4 pt-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center gap-4 text-xs">
                 <a
                   href={`https://finance.yahoo.com/quote/${c.ticker}`}
                   target="_blank"
@@ -260,10 +231,10 @@ function CompanyRow({
                   onClick={(e) => e.stopPropagation()}
                   className="hover:text-emerald-600 dark:hover:text-emerald-400 underline underline-offset-2"
                 >
-                  Yahoo Finance
+                  {c.ticker} on Yahoo Finance
                 </a>
-              )}
-            </div>
+              </div>
+            )}
           </td>
         </tr>
       )}

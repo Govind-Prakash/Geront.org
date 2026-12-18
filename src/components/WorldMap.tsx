@@ -216,9 +216,6 @@ export function WorldMap() {
         </button>
       </div>
 
-      <div className="absolute bottom-3 left-3 text-[10px] text-zinc-500 bg-white/70 dark:bg-zinc-900/70 backdrop-blur rounded px-2 py-1 pointer-events-none">
-        Drag to pan · pinch or Ctrl+scroll to zoom · {position.zoom.toFixed(1)}×
-      </div>
 
       {tooltip && (
         <div

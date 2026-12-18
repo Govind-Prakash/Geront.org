@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Large intermediate crawl / derivation artifacts — reproducible from scripts.
+# Not required in git; GitHub blocks files >100MB and these range 50-150MB each.
+scripts/aging-topic-works-global/
+scripts/aging-works/
+scripts/new-researcher-candidates.json
+scripts/aging-authors-raw.json
+scripts/aging-researchers-classified.json
+scripts/aging-works-by-topic/
+scripts/candidate-institutes-nih.json
+scripts/candidate-institutes-wikidata.json
+scripts/enrichment.json

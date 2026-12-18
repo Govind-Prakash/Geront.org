@@ -40,7 +40,7 @@ export default async function Page({ params }: PageProps<"/topics/[slug]">) {
   const topic = TOPICS.find((t) => t.slug === slug);
   if (!topic) notFound();
 
-  const researchers = sortByPubs(matchResearchersByTopic(RESEARCHERS, topic.slug, topic.name));
+  const researchers = sortByPubs(matchResearchersByTopic(RESEARCHERS, topic.slug, topic.name, topic.niche));
   const labs = matchLabsByTopic(LABS, topic.slug, topic.name);
   const companies = matchCompaniesByTopic(COMPANIES, topic.slug, topic.name);
   const trials = matchTrialsByTopic(TRIALS, topic.slug, topic.name);
