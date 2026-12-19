@@ -17,6 +17,7 @@ import { THERAPEUTICS } from "@/data/therapeutics";
 import { DIAGNOSTICS } from "@/data/diagnostics";
 import { JOURNALS } from "@/data/journals";
 import { OPPORTUNITIES } from "@/data/opportunities";
+import { buildSearchIndex } from "@/lib/search-index";
 
 type Section = {
   href: string;
@@ -87,7 +88,7 @@ export default function Home() {
   return (
     <div>
       <section>
-        <WorldMap />
+        <WorldMap searchIndex={buildSearchIndex()} />
 
         <div className="mx-auto max-w-6xl px-6 mt-4 mb-6">
           <div className="text-xs text-zinc-500 flex flex-wrap gap-x-4 gap-y-1 tabular-nums">

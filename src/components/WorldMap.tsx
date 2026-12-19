@@ -11,6 +11,7 @@ import { useEffect, useRef, useState } from "react";
 import { INSTITUTES } from "@/data/institutes";
 import { UPCOMING_CONFERENCES } from "@/data/conferences";
 import { MapSearchOverlay } from "@/components/MapSearchOverlay";
+import type { SearchItem } from "@/lib/search-index";
 
 type TooltipState =
   | { kind: "institute"; name: string; city: string; country: string; x: number; y: number }
@@ -22,7 +23,7 @@ const INITIAL_CENTER: [number, number] = [10, 25];
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 8;
 
-export function WorldMap() {
+export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
   const [tooltip, setTooltip] = useState<TooltipState>(null);
   const [position, setPosition] = useState<{ zoom: number; coordinates: [number, number] }>({
     zoom: INITIAL_ZOOM,
@@ -64,7 +65,7 @@ export function WorldMap() {
       ref={containerRef}
       className="map-ocean relative w-full overflow-hidden touch-pan-y select-none"
     >
-      <MapSearchOverlay />
+      {searchIndex && <MapSearchOverlay index={searchIndex} />}
 
       <ComposableMap
         projection="geoNaturalEarth1"
