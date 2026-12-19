@@ -61,12 +61,15 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
   }, []);
 
   return (
-    <div
-      ref={containerRef}
-      className="map-ocean relative w-full overflow-hidden touch-pan-y select-none"
-    >
+    // Outer wrapper is NOT overflow-hidden so the search-overlay dropdown
+    // can extend below the map on mobile without being clipped.
+    <div className="relative w-full">
       {searchIndex && <MapSearchOverlay index={searchIndex} />}
 
+      <div
+        ref={containerRef}
+        className="map-ocean relative w-full overflow-hidden touch-pan-y select-none min-h-[55vh] sm:min-h-0 flex items-center"
+      >
       <ComposableMap
         projection="geoNaturalEarth1"
         projectionConfig={{ scale: 220, center: [10, 25] }}
@@ -240,6 +243,7 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
           </div>
         </div>
       )}
+      </div>
     </div>
   );
 }
