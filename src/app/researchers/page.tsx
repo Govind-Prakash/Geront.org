@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { SectionHeader } from "@/components/SectionHeader";
 import { RESEARCHERS } from "@/data/researchers";
 import { ResearchersSearch } from "./ResearchersSearch";
@@ -17,7 +18,12 @@ export default function Page() {
         count={`${pis.toLocaleString()} PIs · ${RESEARCHERS.length.toLocaleString()} total · ${countries.length} countries`}
       />
 
-      <ResearchersSearch />
+      {/* useSearchParams() inside ResearchersSearch reads request-time URL
+         data, which Next.js 16 strict mode requires to be inside a Suspense
+         boundary so the prerender can emit a fallback. */}
+      <Suspense fallback={<div className="mt-10 h-10 animate-pulse rounded-md bg-zinc-100 dark:bg-zinc-900" />}>
+        <ResearchersSearch />
+      </Suspense>
     </div>
   );
 }
