@@ -37,17 +37,21 @@ export type SearchItem = {
   meta?: string;
 };
 
-const RESEARCHER_CAP = 2000;
+const NON_PI_CAP = 500;
 
 export function buildSearchIndex(): SearchItem[] {
   const items: SearchItem[] = [];
 
-  // Researchers — top N by citedBy for lean payload; users searching
-  // for long-tail researchers find them on /researchers directly.
-  const topResearchers = [...RESEARCHERS]
+  // Researchers: include ALL PIs (every lab head should be searchable
+  // regardless of stale/missing citation data — e.g., Björn Schumacher
+  // has a wrong citedBy=15 that would exclude him from a top-cited cap).
+  // Add top N non-PIs by citations for coverage of famous co-authors.
+  const pis = RESEARCHERS.filter((r) => r.isPI);
+  const nonPis = RESEARCHERS.filter((r) => !r.isPI)
     .sort((a, b) => (b.citedBy || 0) - (a.citedBy || 0))
-    .slice(0, RESEARCHER_CAP);
-  for (const r of topResearchers) {
+    .slice(0, NON_PI_CAP);
+  const chosen = [...pis, ...nonPis];
+  for (const r of chosen) {
     items.push({
       category: "Researchers",
       name: r.name,
