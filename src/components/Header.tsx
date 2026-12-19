@@ -21,8 +21,9 @@ const EXPLORE_GROUPS: { heading: string; items: { href: string; label: string }[
     ],
   },
   {
-    heading: "Events",
+    heading: "Open Calls",
     items: [
+      { href: "/opportunities", label: "Funding Opportunities" },
       { href: "/seminars", label: "Seminars" },
       { href: "/jobs", label: "Jobs" },
     ],

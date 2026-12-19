@@ -27,9 +27,10 @@ const COLUMNS = [
     ],
   },
   {
-    heading: "Events",
+    heading: "Open Calls",
     links: [
       { href: "/conferences", label: "Conferences" },
+      { href: "/opportunities", label: "Funding Opportunities" },
       { href: "/seminars", label: "Seminars" },
       { href: "/jobs", label: "Jobs" },
     ],

@@ -16,6 +16,7 @@ import { SEMINARS } from "@/data/seminars";
 import { THERAPEUTICS } from "@/data/therapeutics";
 import { DIAGNOSTICS } from "@/data/diagnostics";
 import { JOURNALS } from "@/data/journals";
+import { OPPORTUNITIES } from "@/data/opportunities";
 
 type Section = {
   href: string;
@@ -39,6 +40,8 @@ const SECTIONS: Section[] = [
     preview: ["ARDD 2027 · Copenhagen", "GSA Annual · New Orleans", "Cold Spring Harbor Aging", "Gordon Research Conference · Switzerland", "EMBO Ageing · Heidelberg", "Keystone Aging · Vancouver", "Longevity Summit · Dublin"] },
   { href: "/seminars", title: "Seminars", status: "live", count: SEMINARS.length, countLabel: "series",
     preview: ["Buck weekly series", "Harvard Glenn Center seminars", "Max Planck Aging colloquium", "USC Longevity talks", "Francis Crick Ageing seminar", "ARDD monthly lectures"] },
+  { href: "/opportunities", title: "Funding Opportunities", status: "live", count: OPPORTUNITIES.length, countLabel: "open calls",
+    preview: ["NIA Start-Up Challenge", "AFAR / Glenn Junior Faculty", "Pilot research grants", "Postdoc fellowships (aging biology)", "Training programs (NIA T32)", "Prizes & accelerators"] },
   { href: "/jobs", title: "Jobs", status: "building",
     preview: ["Postdoc at Buck", "PhD at FLI Jena", "Senior Scientist at Altos", "Research Fellow at Max Planck", "Computational biologist at NewLimit"] },
   { href: "/clocks", title: "Aging Clocks", status: "live", count: CLOCKS.length, countLabel: "clocks",
