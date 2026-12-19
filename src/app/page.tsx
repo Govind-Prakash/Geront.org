@@ -69,25 +69,35 @@ const SECTIONS: Section[] = [
 ];
 
 export default function Home() {
+  const stats: [string, number][] = [
+    ["researchers", RESEARCHERS.length],
+    ["labs", LABS.length],
+    ["institutes", INSTITUTES.length],
+    ["companies", COMPANIES.length],
+    ["investors", INVESTORS.length],
+    ["therapeutics", THERAPEUTICS.length],
+    ["clinical trials", TRIALS.length],
+    ["clocks", CLOCKS.length],
+    ["journals", JOURNALS.length],
+    ["topics", TOPICS.length],
+    ["conferences", UPCOMING_CONFERENCES.length],
+    ["opportunities", OPPORTUNITIES.length],
+  ];
+
   return (
     <div>
-      <section className="pt-10 pb-6">
-        <div className="mx-auto max-w-6xl px-6 text-center">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">
-            The aging research intelligence layer
-          </p>
-          <h1 className="mt-3 font-display text-5xl sm:text-6xl leading-[1.05] tracking-tight">
-            The map of aging research.
-          </h1>
-        </div>
+      <section>
+        <WorldMap />
 
-        <div className="mt-8">
-          <WorldMap />
-        </div>
-
-        <div className="mx-auto max-w-5xl px-6 mt-4">
-          <div className="text-xs text-zinc-500 tabular-nums">
-            {INSTITUTES.length.toLocaleString()} research institutes · {UPCOMING_CONFERENCES.length} upcoming conferences
+        <div className="mx-auto max-w-6xl px-6 mt-4 mb-6">
+          <div className="text-xs text-zinc-500 flex flex-wrap gap-x-4 gap-y-1 tabular-nums">
+            {stats.map(([label, n], i) => (
+              <span key={label} className={i === 0 ? "" : ""}>
+                <span className="text-zinc-700 dark:text-zinc-300 font-medium">{n.toLocaleString()}</span>{" "}
+                {label}
+                {i < stats.length - 1 ? " ·" : ""}
+              </span>
+            ))}
           </div>
         </div>
       </section>

@@ -122,18 +122,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <div className="hidden md:block">
-            <ThemeToggle />
-          </div>
-          <Link
-            href="/ask"
-            className="hidden md:inline-flex items-center rounded-md bg-zinc-900 px-3 py-1.5 text-sm font-medium text-white hover:bg-zinc-700 dark:bg-zinc-100 dark:text-black dark:hover:bg-zinc-300"
-          >
-            Ask Geront
-          </Link>
-          <div className="md:hidden">
-            <ThemeToggle />
-          </div>
+          <ThemeToggle />
           <button
             type="button"
             aria-label="Toggle menu"

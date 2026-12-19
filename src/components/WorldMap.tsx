@@ -10,6 +10,7 @@ import {
 import { useEffect, useRef, useState } from "react";
 import { INSTITUTES } from "@/data/institutes";
 import { UPCOMING_CONFERENCES } from "@/data/conferences";
+import { MapSearchOverlay } from "@/components/MapSearchOverlay";
 
 type TooltipState =
   | { kind: "institute"; name: string; city: string; country: string; x: number; y: number }
@@ -63,6 +64,8 @@ export function WorldMap() {
       ref={containerRef}
       className="map-ocean relative w-full overflow-hidden touch-pan-y select-none"
     >
+      <MapSearchOverlay />
+
       <ComposableMap
         projection="geoNaturalEarth1"
         projectionConfig={{ scale: 220, center: [10, 25] }}
@@ -70,23 +73,6 @@ export function WorldMap() {
         height={520}
         style={{ width: "100%", height: "auto" }}
       >
-        <defs>
-          <filter id="instGlow" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur stdDeviation="1.4" result="blur" />
-            <feMerge>
-              <feMergeNode in="blur" />
-              <feMergeNode in="SourceGraphic" />
-            </feMerge>
-          </filter>
-          <filter id="confGlow" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur stdDeviation="2" result="blur" />
-            <feMerge>
-              <feMergeNode in="blur" />
-              <feMergeNode in="SourceGraphic" />
-            </feMerge>
-          </filter>
-        </defs>
-
         <ZoomableGroup
           zoom={position.zoom}
           center={position.coordinates}
@@ -113,8 +99,8 @@ export function WorldMap() {
                 <Geography
                   key={geo.rsmKey}
                   geography={geo}
-                  className="geo-shape fill-zinc-200 stroke-transparent dark:fill-zinc-800"
-                  strokeWidth={0}
+                  className="geo-shape fill-zinc-300 stroke-white dark:fill-zinc-800 dark:stroke-zinc-950"
+                  strokeWidth={0.4}
                 />
               ))
             }
@@ -125,7 +111,6 @@ export function WorldMap() {
               <circle
                 r={dotRadius}
                 className="fill-emerald-500 dark:fill-emerald-400 cursor-pointer"
-                filter="url(#instGlow)"
                 onMouseEnter={(e) => {
                   const rect = containerRef.current?.getBoundingClientRect();
                   setTooltip({
@@ -152,12 +137,9 @@ export function WorldMap() {
 
           {UPCOMING_CONFERENCES.filter((c) => c.lat !== 0 || c.lng !== 0).map((c) => (
             <Marker key={c.slug} coordinates={[c.lng, c.lat]}>
-              <circle r={pulseRadius} className="pulse-ring-outer fill-amber-500/25 pointer-events-none" />
-              <circle r={pulseRadius} className="pulse-ring-inner fill-amber-500/40 pointer-events-none" />
               <circle
                 r={confRadius}
                 className="fill-amber-500 dark:fill-amber-400 cursor-pointer"
-                filter="url(#confGlow)"
                 onMouseEnter={(e) => {
                   const rect = containerRef.current?.getBoundingClientRect();
                   setTooltip({
@@ -184,6 +166,17 @@ export function WorldMap() {
           ))}
         </ZoomableGroup>
       </ComposableMap>
+
+      <div className="absolute bottom-3 right-3 z-10 flex items-center gap-4 rounded-md bg-white/85 dark:bg-zinc-900/85 backdrop-blur border border-zinc-200 dark:border-zinc-800 px-2.5 py-1.5 text-[11px] text-zinc-600 dark:text-zinc-400">
+        <span className="inline-flex items-center gap-1.5">
+          <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
+          Institutes
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="inline-block h-1.5 w-1.5 rounded-full bg-amber-500 dark:bg-amber-400" />
+          Conferences
+        </span>
+      </div>
 
       <div className="absolute top-3 right-3 flex flex-col gap-1.5 z-10">
         <button

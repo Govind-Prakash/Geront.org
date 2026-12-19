@@ -12,8 +12,9 @@ export function ResearchersSearch() {
   const nicheFilter = searchParams.get("niche");
   const countryFilter = searchParams.get("country");
   const modelFilter = searchParams.get("model");
+  const qFromUrl = searchParams.get("q") ?? "";
 
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(qFromUrl);
   const [showAll, setShowAll] = useState(false); // default: PIs only
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
