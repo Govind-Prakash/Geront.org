@@ -3,16 +3,27 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { LABS } from "@/data/labs";
 import { INSTITUTES } from "@/data/institutes";
 import { RESEARCHERS } from "@/data/researchers";
-import { findInstituteForLab, findResearcherByName } from "@/lib/matching";
 
 export const metadata = { title: "Labs" };
 
 export default function Page() {
+  // Build O(1) lookup maps once (beats 14k × O(n) fuzzy match that timed out on Vercel).
+  const researcherBySlug = new Map(RESEARCHERS.map((r) => [r.slug, r]));
+  const instituteById = new Map(
+    INSTITUTES.flatMap((i) =>
+      // Institutes don't carry OpenAlex ID yet, so key by institute slug too.
+      // For now, lookup by name token proximity is unreliable; fall back to displaying the name.
+      [[i.slug, i] as const]
+    )
+  );
+  // Secondary: match institutionName to institute slug via case-insensitive equality on name.
+  const instituteByName = new Map(INSTITUTES.map((i) => [i.name.toLowerCase(), i]));
+
   const rows = LABS.map((l) => {
-    const institute = findInstituteForLab(l, INSTITUTES);
-    // PI may be "Steve Horvath" or "Vera Gorbunova / Andrei Seluanov" — try first segment
-    const primaryPi = l.pi.split("/")[0].trim();
-    const researcher = findResearcherByName(primaryPi, RESEARCHERS);
+    const researcher = l.piSlug ? researcherBySlug.get(l.piSlug) : undefined;
+    const institute =
+      instituteByName.get((researcher?.institutionName ?? l.institute).toLowerCase()) ||
+      instituteById.get((l.institute || "").toLowerCase());
     return { lab: l, institute, researcher };
   });
 
@@ -22,7 +33,7 @@ export default function Page() {
         eyebrow="People"
         title="Labs"
         description="Research groups across the aging field, each led by a principal investigator. Browse by institute, country, or focus to find labs working on a specific area."
-        count={`${LABS.length} labs`}
+        count={`${LABS.length.toLocaleString()} labs`}
       />
 
       <div className="mt-10 overflow-x-auto">

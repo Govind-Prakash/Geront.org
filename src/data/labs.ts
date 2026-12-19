@@ -17,6 +17,10 @@ export type Lab = {
   country: string;
   focus: string;
   models: string[];
+  // Direct references to the source data so pages can do O(1) lookups
+  // instead of fuzzy matching 14k labs against 18k researchers.
+  piSlug?: string;
+  institutionId?: string;
 };
 
 // Overrides for labs with established / specific names.
@@ -132,6 +136,8 @@ function deriveLabFromResearcher(r: Researcher): Lab {
     country: override.country ?? r.country,
     focus: override.focus ?? r.focus,
     models: override.models ?? splitModels(r.model),
+    piSlug: r.slug,
+    institutionId: r.institutionId,
   };
 }
 
