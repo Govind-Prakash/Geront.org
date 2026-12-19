@@ -23,6 +23,7 @@ const COLUMNS = [
       { href: "/labs", label: "Labs" },
       { href: "/institutes", label: "Institutes" },
       { href: "/companies", label: "Companies" },
+      { href: "/investors", label: "Investors" },
     ],
   },
   {
@@ -34,19 +35,26 @@ const COLUMNS = [
     ],
   },
   {
-    heading: "Data",
+    heading: "Interventions",
     links: [
+      { href: "/therapeutics", label: "Therapeutics" },
+      { href: "/diagnostics", label: "Diagnostics" },
       { href: "/trials", label: "Clinical Trials" },
       { href: "/clocks", label: "Aging Clocks" },
+    ],
+  },
+  {
+    heading: "Reference",
+    links: [
+      { href: "/journals", label: "Journals" },
+      { href: "/topics", label: "Topics" },
       { href: "/data", label: "Datasets" },
       { href: "/funding", label: "Grants & Funding" },
-      { href: "/investors", label: "Investors" },
     ],
   },
   {
     heading: "Discover",
     links: [
-      { href: "/topics", label: "Topics" },
       { href: "/digest", label: "Weekly Digest" },
       { href: "/ask", label: "Ask Geront" },
       { href: "/about", label: "About" },
@@ -59,7 +67,7 @@ export function Footer() {
   return (
     <footer className="mt-24 border-t border-zinc-200 dark:border-zinc-800">
       <div className="mx-auto max-w-7xl px-6 py-12">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8">
           {COLUMNS.map((col) => (
             <div key={col.heading}>
               <h4 className="text-xs font-medium uppercase tracking-wider text-zinc-500 mb-3">

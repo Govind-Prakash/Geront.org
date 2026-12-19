@@ -11,18 +11,46 @@ const PRIMARY = [
   { href: "/conferences", label: "Conferences" },
 ];
 
-const EXPLORE = [
-  { href: "/labs", label: "Labs" },
-  { href: "/companies", label: "Companies" },
-  { href: "/seminars", label: "Seminars" },
-  { href: "/jobs", label: "Jobs" },
-  { href: "/trials", label: "Clinical Trials" },
-  { href: "/clocks", label: "Aging Clocks" },
-  { href: "/data", label: "Datasets" },
-  { href: "/funding", label: "Grants & Funding" },
-  { href: "/investors", label: "Investors" },
-  { href: "/topics", label: "Topics" },
-  { href: "/digest", label: "Weekly Digest" },
+const EXPLORE_GROUPS: { heading: string; items: { href: string; label: string }[] }[] = [
+  {
+    heading: "People",
+    items: [
+      { href: "/labs", label: "Labs" },
+      { href: "/companies", label: "Companies" },
+      { href: "/investors", label: "Investors" },
+    ],
+  },
+  {
+    heading: "Events",
+    items: [
+      { href: "/seminars", label: "Seminars" },
+      { href: "/jobs", label: "Jobs" },
+    ],
+  },
+  {
+    heading: "Interventions",
+    items: [
+      { href: "/therapeutics", label: "Therapeutics" },
+      { href: "/diagnostics", label: "Diagnostics" },
+      { href: "/trials", label: "Clinical Trials" },
+      { href: "/clocks", label: "Aging Clocks" },
+    ],
+  },
+  {
+    heading: "Reference",
+    items: [
+      { href: "/journals", label: "Journals" },
+      { href: "/topics", label: "Topics" },
+      { href: "/data", label: "Datasets" },
+      { href: "/funding", label: "Grants & Funding" },
+    ],
+  },
+  {
+    heading: "Discover",
+    items: [
+      { href: "/digest", label: "Weekly Digest" },
+    ],
+  },
 ];
 
 export function Header() {
@@ -68,16 +96,23 @@ export function Header() {
               <span className="text-xs">▾</span>
             </button>
             {exploreOpen && (
-              <div className="absolute right-0 top-full pt-2 w-56">
-                <div className="rounded-lg border border-zinc-200 bg-white p-2 shadow-lg dark:border-zinc-800 dark:bg-zinc-950">
-                  {EXPLORE.map((item) => (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      className="block rounded-md px-3 py-1.5 text-sm text-zinc-700 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-900"
-                    >
-                      {item.label}
-                    </Link>
+              <div className="absolute right-0 top-full pt-2 w-60">
+                <div className="rounded-lg border border-zinc-200 bg-white p-2 shadow-lg dark:border-zinc-800 dark:bg-zinc-950 max-h-[80vh] overflow-y-auto">
+                  {EXPLORE_GROUPS.map((group, i) => (
+                    <div key={group.heading} className={i > 0 ? "mt-2 pt-2 border-t border-zinc-100 dark:border-zinc-900" : ""}>
+                      <div className="px-3 pt-1 pb-0.5 text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-400">
+                        {group.heading}
+                      </div>
+                      {group.items.map((item) => (
+                        <Link
+                          key={item.href}
+                          href={item.href}
+                          className="block rounded-md px-3 py-1.5 text-sm text-zinc-700 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-900"
+                        >
+                          {item.label}
+                        </Link>
+                      ))}
+                    </div>
                   ))}
                 </div>
               </div>
@@ -112,7 +147,7 @@ export function Header() {
       {mobileOpen && (
         <nav className="md:hidden border-t border-zinc-200 dark:border-zinc-800">
           <ul className="px-6 py-3 space-y-1 text-sm">
-            {[...PRIMARY, ...EXPLORE, { href: "/ask", label: "Ask Geront" }].map((item) => (
+            {PRIMARY.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
@@ -123,6 +158,35 @@ export function Header() {
                 </Link>
               </li>
             ))}
+            {EXPLORE_GROUPS.map((group) => (
+              <li key={group.heading} className="pt-3">
+                <div className="px-0 pb-1 text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-400">
+                  {group.heading}
+                </div>
+                <ul>
+                  {group.items.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className="block py-1.5 text-zinc-700 dark:text-zinc-300"
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+            <li className="pt-3">
+              <Link
+                href="/ask"
+                onClick={() => setMobileOpen(false)}
+                className="block py-1.5 text-zinc-700 dark:text-zinc-300"
+              >
+                Ask Geront
+              </Link>
+            </li>
           </ul>
         </nav>
       )}

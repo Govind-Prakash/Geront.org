@@ -13,6 +13,9 @@ import { LABS } from "@/data/labs";
 import { FUNDING } from "@/data/funding";
 import { INVESTORS } from "@/data/investors";
 import { SEMINARS } from "@/data/seminars";
+import { THERAPEUTICS } from "@/data/therapeutics";
+import { DIAGNOSTICS } from "@/data/diagnostics";
+import { JOURNALS } from "@/data/journals";
 
 type Section = {
   href: string;
@@ -40,8 +43,14 @@ const SECTIONS: Section[] = [
     preview: ["Postdoc at Buck", "PhD at FLI Jena", "Senior Scientist at Altos", "Research Fellow at Max Planck", "Computational biologist at NewLimit"] },
   { href: "/clocks", title: "Aging Clocks", status: "live", count: CLOCKS.length, countLabel: "clocks",
     preview: ["Horvath 2013 (353 CpG, pan-tissue)", "Hannum 2013 (blood)", "GrimAge · GrimAge2 (mortality)", "PhenoAge · DunedinPACE", "OMICmAge · iAge", "Proteomic / metabolomic clocks"] },
+  { href: "/therapeutics", title: "Therapeutics", status: "live", count: THERAPEUTICS.length, countLabel: "candidates",
+    preview: ["Rapamycin (ITP + mTOR)", "Acarbose (ITP)", "NDGA (ITP, male-only)", "17α-estradiol (ITP)", "Senolytics (D+Q, fisetin)", "Metformin · α-ketoglutarate"] },
+  { href: "/diagnostics", title: "Diagnostics", status: "live", count: DIAGNOSTICS.length, countLabel: "tests",
+    preview: ["Epigenetic clocks (DNAm)", "Glycan age", "Proteomic panels", "Grip strength / gait speed", "Standard eye exam", "Consumer biomarker panels"] },
   { href: "/trials", title: "Clinical Trials", status: "live", count: TRIALS.length, countLabel: "trials",
     preview: ["TAME (metformin)", "PEARL (rapamycin)", "MILES (metformin)", "UBX-1325 (senolytic, AMD)", "Fisetin · NMN · α-ketoglutarate", "GLP-1 for healthspan endpoints"] },
+  { href: "/journals", title: "Journals", status: "live", count: JOURNALS.length, countLabel: "journals",
+    preview: ["Nature Aging", "Aging Cell", "GeroScience", "Mechanisms of Ageing and Development", "Journals of Gerontology A/B", "Lancet Healthy Longevity"] },
   { href: "/data", title: "Datasets", status: "live", count: DATASETS.length, countLabel: "datasets",
     preview: ["GTEx (aging slices)", "UK Biobank (500K aging cohort)", "Tabula Muris Senis", "Dog Aging Project", "InCHIANTI · Rotterdam · BLSA", "ITP mouse lifespan data"] },
   { href: "/funding", title: "Grants & Funding", status: "live", count: FUNDING.length, countLabel: "programs",
