@@ -69,7 +69,7 @@ export function OpportunitiesList() {
           <select
             value={cat}
             onChange={(e) => setCat(e.target.value as any)}
-            className="rounded-md border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 px-3 py-2 text-xs"
+            className="rounded-md border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 pl-3 pr-9 py-2 text-xs"
           >
             <option value="all">All categories ({OPPORTUNITIES.length})</option>
             {categories.map((c) => counts.get(c) ? (

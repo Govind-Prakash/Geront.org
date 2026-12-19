@@ -117,7 +117,7 @@ export function InvestorsList() {
           <select
             value={kindFilter}
             onChange={(e) => setKindFilter(e.target.value as any)}
-            className="rounded-md border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 px-3 py-2 text-xs"
+            className="rounded-md border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 pl-3 pr-9 py-2 text-xs"
             aria-label="Filter by kind"
           >
             <option value="all">All kinds ({INVESTORS.length})</option>
