@@ -120,7 +120,7 @@ export function WorldMap() {
             }
           </Geographies>
 
-          {INSTITUTES.map((i) => (
+          {INSTITUTES.filter((i) => i.lat !== 0 || i.lng !== 0).map((i) => (
             <Marker key={i.slug} coordinates={[i.lng, i.lat]}>
               <circle
                 r={dotRadius}
@@ -150,7 +150,7 @@ export function WorldMap() {
             </Marker>
           ))}
 
-          {UPCOMING_CONFERENCES.map((c) => (
+          {UPCOMING_CONFERENCES.filter((c) => c.lat !== 0 || c.lng !== 0).map((c) => (
             <Marker key={c.slug} coordinates={[c.lng, c.lat]}>
               <circle r={pulseRadius} className="pulse-ring-outer fill-amber-500/25 pointer-events-none" />
               <circle r={pulseRadius} className="pulse-ring-inner fill-amber-500/40 pointer-events-none" />
