@@ -68,7 +68,7 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
 
       <div
         ref={containerRef}
-        className="map-ocean relative w-full overflow-hidden touch-pan-y select-none min-h-[55vh] sm:min-h-0 flex items-center"
+        className="map-ocean relative w-full overflow-hidden touch-pan-y select-none pt-14 pb-10 sm:pt-0 sm:pb-0"
       >
       <ComposableMap
         projection="geoNaturalEarth1"
@@ -182,7 +182,7 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
         </span>
       </div>
 
-      <div className="absolute top-3 right-3 flex flex-col gap-1.5 z-10">
+      <div className="absolute bottom-3 left-3 flex flex-row gap-1.5 z-10 sm:top-3 sm:right-3 sm:bottom-auto sm:left-auto sm:flex-col">
         <button
           type="button"
           onClick={zoomIn}
