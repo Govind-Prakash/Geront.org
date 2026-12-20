@@ -43,8 +43,6 @@ const SECTIONS: Section[] = [
     preview: ["Buck weekly series", "Harvard Glenn Center seminars", "Max Planck Aging colloquium", "USC Longevity talks", "Francis Crick Ageing seminar", "ARDD monthly lectures"] },
   { href: "/opportunities", title: "Funding Opportunities", status: "live", count: OPPORTUNITIES.length, countLabel: "open calls",
     preview: ["NIA Start-Up Challenge", "AFAR / Glenn Junior Faculty", "Pilot research grants", "Postdoc fellowships (aging biology)", "Training programs (NIA T32)", "Prizes & accelerators"] },
-  { href: "/jobs", title: "Jobs", status: "building",
-    preview: ["Postdoc at Buck", "PhD at FLI Jena", "Senior Scientist at Altos", "Research Fellow at Max Planck", "Computational biologist at NewLimit"] },
   { href: "/clocks", title: "Aging Clocks", status: "live", count: CLOCKS.length, countLabel: "clocks",
     preview: ["Horvath 2013 (353 CpG, pan-tissue)", "Hannum 2013 (blood)", "GrimAge · GrimAge2 (mortality)", "PhenoAge · DunedinPACE", "OMICmAge · iAge", "Proteomic / metabolomic clocks"] },
   { href: "/therapeutics", title: "Therapeutics", status: "live", count: THERAPEUTICS.length, countLabel: "candidates",
@@ -63,10 +61,6 @@ const SECTIONS: Section[] = [
     preview: ["Khosla Ventures", "Healthspan Capital", "Kizoo Tech Ventures", "LongevityTech Fund", "Formic Ventures", "VitaDAO", "Karl Pfleger (angel)"] },
   { href: "/topics", title: "Topics", status: "live", count: TOPICS.length, countLabel: "topics",
     preview: ["Senolytics", "Epigenetic clocks", "Cellular reprogramming", "mTOR / rapamycin", "NAD+ metabolism", "Autophagy", "SASP", "Telomere biology"] },
-  { href: "/digest", title: "Weekly Digest", status: "building",
-    preview: ["LLM-summarized new aging papers.", "Automated from PubMed + bioRxiv.", "Classified into topics + ranked by novelty.", "Shipped to your inbox each Sunday."] },
-  { href: "/ask", title: "Ask Geront", status: "building",
-    preview: ["\"Evidence for rapamycin + metformin in mice?\"", "\"Phase-2 senolytic trials running now?\"", "\"Who has published on klotho + cognition?\"", "RAG with inline citations to source papers."] },
 ];
 
 export default function Home() {
