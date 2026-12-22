@@ -25,9 +25,19 @@ body {
   color: var(--foreground);
 }
 
+/* Instrument Serif is weight 400 only; tighten tracking modestly so big
+   display sizes feel tailored. We DON'T also set tracking-tight on the
+   element — that would stack to ~-0.04em and look squeezed. Single source. */
 .font-display {
   font-family: var(--font-instrument-serif), ui-serif, Georgia, serif;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+/* Data tables: tabular-nums globally so digits line up without us
+   remembering to add it on every <td>. */
+table {
+  font-variant-numeric: tabular-nums;
 }
 
 @keyframes geront-pulse {

@@ -21,7 +21,7 @@ export function EntityHero({
   return (
     <header className="border-b border-zinc-200 dark:border-zinc-800 pb-8">
       <div className="flex items-baseline justify-between gap-6">
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">
+        <p className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500">
           {eyebrow}
         </p>
         <Link
@@ -35,7 +35,7 @@ export function EntityHero({
       <div className="mt-3 flex items-start gap-5">
         {avatar && <div className="shrink-0">{avatar}</div>}
         <div className="min-w-0 flex-1">
-          <h1 className="font-display text-5xl tracking-tight leading-[1.05]">
+          <h1 className="font-display text-3xl sm:text-4xl">
             {title}
           </h1>
 

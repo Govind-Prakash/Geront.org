@@ -196,7 +196,7 @@ function CompanyRow({
         <tr className="bg-zinc-50/60 dark:bg-zinc-900/40">
           <td colSpan={5} className="px-6 py-4">
             {c.summary && (
-              <p className="text-sm text-zinc-700 dark:text-zinc-300 mb-4 leading-relaxed">
+              <p className="text-[15px] text-zinc-700 dark:text-zinc-300 mb-4 leading-relaxed">
                 {c.summary}
               </p>
             )}

@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <article className="mx-auto max-w-3xl px-6 py-16">
       <div className="flex items-baseline justify-between">
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">
+        <p className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500">
           About · The story behind Geront
         </p>
         <Link
@@ -22,7 +22,7 @@ export default function Page() {
         </Link>
       </div>
 
-      <h1 className="mt-3 font-display text-5xl tracking-tight leading-[1.05]">
+      <h1 className="mt-3 font-display text-5xl sm:text-6xl md:text-7xl leading-[0.95]">
         Why I started Geront.
       </h1>
 
