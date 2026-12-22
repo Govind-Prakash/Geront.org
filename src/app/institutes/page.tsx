@@ -36,7 +36,7 @@ export default function Page() {
                     href={`/institutes/${i.slug}`}
                     className="py-3 flex items-baseline justify-between gap-4 hover:bg-zinc-50 dark:hover:bg-zinc-900/60 -mx-3 px-3 rounded transition-colors"
                   >
-                    <div className="min-w-0 font-medium">{i.name}</div>
+                    <div className="min-w-0 text-sm font-medium">{i.name}</div>
                     <div className="shrink-0 text-sm text-zinc-500">
                       {i.city}
                     </div>
