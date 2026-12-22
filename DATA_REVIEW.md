@@ -84,3 +84,27 @@ Source: Wikidata SPARQL. ORCID-match only (no name-only fuzzy matches).
 - Our record: `olivier-toussaint` (no ORCID stored)
 - Checked: Wikipedia (no dedicated page for the aging researcher — only a disambiguation hit against a French musician), Wikidata (Q30093175 exists with label "Olivier Toussaint, researcher" but has **no claims** for birth/death/employer/ORCID), de Magalhães' Wikipedia page confirms Toussaint was his PhD supervisor at University of Namur.
 - **Cannot verify death from any source I fetched this session.** Needs a human to find the Namur URBC obituary or equivalent before any change to the dataset.
+
+## Deceased — verification notes for the 11 applied cases
+
+All 11 (Campisi + batch of 10) use Wikipedia as `deathSource`. Each was
+verified in this session by fetching the Wikipedia URL and finding the
+death date in the article body. Specific caveats:
+
+- **`vladimir-kh-khavinson`**: Wikidata said `2024-01-05`; Wikipedia says
+  **`6 January 2024`**. Applied Wikipedia's date (`2024-01-06`) since
+  Wikipedia's infobox explicitly shows the day and Wikidata is populated
+  from Wikipedia.
+- **`solomon-h-snyder`**: Wikipedia states died **2026-12-20** (= date
+  this file was generated). Secondary source cited in Wikipedia
+  (sollevinson.com funeral home obituary) was not reachable from this
+  environment (default-agent blocked). Applied with Wikipedia as source;
+  recommend a human spot-check against the funeral home URL or a
+  mainstream obituary before publishing.
+- Three entries (`beth-levine`, `woodring-erik-wright`, `alfred-lewis-goldberg`)
+  had their Wikipedia obit-citation URL 404 on wikitext fetch. The
+  Wikipedia PAGE loads fine and contains the date. Not a concern for
+  verification; just noting.
+
+All other 7 batch entries matched the date in Wikipedia body text with no
+caveats.
