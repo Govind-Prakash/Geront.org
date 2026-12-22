@@ -6,7 +6,7 @@ export default function Page() {
   return (
     <Placeholder
       title="Jobs"
-      summary="Open positions across aging research — postdoc and PhD openings in academic labs plus roles at longevity biotech companies."
+      summary="Open positions across aging research: postdoc and PhD openings in academic labs plus roles at longevity biotech companies."
     />
   );
 }

@@ -9,7 +9,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Data"
         title="Funding Programs"
-        description="Grant programs funding aging and age-related disease research — from the NIH to private longevity foundations."
+        description="Grant programs funding aging and age-related disease research, from the NIH to private longevity foundations."
         count={`${FUNDING.length} programs listed`}
       />
 

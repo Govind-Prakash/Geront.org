@@ -10,7 +10,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Interventions"
         title="Aging Therapeutics"
-        description="Candidate interventions in aging — small molecules, peptides, biologics, and gene therapies. Includes NIA ITP-tested compounds with reported lifespan effects."
+        description="Candidate interventions in aging: small molecules, peptides, biologics, and gene therapies. Includes NIA ITP-tested compounds with reported lifespan effects."
         count={`${THERAPEUTICS.length} candidates`}
       />
       <TherapeuticsList />

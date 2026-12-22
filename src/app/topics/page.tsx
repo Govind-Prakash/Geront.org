@@ -18,7 +18,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Discover"
         title="Research Topics"
-        description="Major areas of aging research. Each topic links to the researchers, labs, companies, trials, clocks, and datasets working on it — ranked by citations."
+        description="Major areas of aging research. Each topic links to the researchers, labs, companies, trials, clocks, and datasets working on it, ranked by citations."
         count={`${TOPICS.length} topics`}
       />
 

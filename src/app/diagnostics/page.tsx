@@ -10,7 +10,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Interventions"
         title="Aging Biomarkers & Diagnostics"
-        description="Tests that measure biological age, hallmarks of aging, or age-related damage — epigenetic clocks, proteomic panels, imaging biomarkers, and consumer tests."
+        description="Tests that measure biological age, hallmarks of aging, or age-related damage: epigenetic clocks, proteomic panels, imaging biomarkers, and consumer tests."
         count={`${DIAGNOSTICS.length} tests`}
       />
       <DiagnosticsList />
