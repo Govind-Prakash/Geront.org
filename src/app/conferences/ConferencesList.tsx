@@ -100,12 +100,13 @@ export function ConferencesList() {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
     return UPCOMING_CONFERENCES
       .filter((c) => showPast || now === null || daysUntil(c.startDate, now) >= 0)
       .filter((c) => {
         if (!q) return true;
         const hay = `${c.name} ${c.city} ${c.country} ${c.scope ?? ""} ${(c.topics ?? []).join(" ")}`.toLowerCase();
-        return hay.includes(q);
+        return tokens.every((t) => hay.includes(t));
       })
       .sort((a, b) => new Date(a.startDate).getTime() - new Date(b.startDate).getTime());
   }, [query, showPast, now]);
