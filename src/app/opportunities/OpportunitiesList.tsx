@@ -77,13 +77,14 @@ export function OpportunitiesList() {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
     const list = OPPORTUNITIES.filter((o) => {
       if (cat !== "all" && o.category !== cat) return false;
       const s = computeStatus(o, now);
       if (!showClosed && s === "closed") return false;
       if (!q) return true;
       const hay = `${o.name} ${o.organizer ?? ""} ${o.kind ?? ""} ${o.description ?? ""} ${o.deadline ?? ""}`.toLowerCase();
-      return hay.includes(q);
+      return tokens.every((t) => hay.includes(t));
     });
     // Sort: open with nearest deadline first, then rolling, then unknown,
     // then closed (if shown).

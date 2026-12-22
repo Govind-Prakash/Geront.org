@@ -32,9 +32,10 @@ export function CompaniesList() {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return COMPANIES;
+    const tokens = q.split(/\s+/).filter(Boolean);
     return COMPANIES.filter((c) => {
       const hay = `${c.name} ${c.city} ${c.country} ${c.focus} ${c.stage} ${c.modality ?? ""} ${c.summary ?? ""}`.toLowerCase();
-      return hay.includes(q);
+      return tokens.every((t) => hay.includes(t));
     });
   }, [query]);
 
