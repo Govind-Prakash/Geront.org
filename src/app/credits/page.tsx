@@ -42,7 +42,7 @@ export default function Page() {
           ← Home
         </Link>
       </div>
-      <h1 className="mt-3 text-4xl sm:text-5xl font-semibold tracking-tight">
+      <h1 className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight">
         Photo credits
       </h1>
       <p className="mt-4 text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">
