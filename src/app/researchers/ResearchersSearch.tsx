@@ -36,9 +36,13 @@ export function ResearchersSearch() {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return pool;
+    // Token-match: every whitespace-separated query token must appear in
+    // the haystack. "uri alon" matches "Uri Saggie Alon"; "sinclair david"
+    // matches "David A. Sinclair". Order-independent.
+    const tokens = q.split(/\s+/).filter(Boolean);
     return pool.filter((r) => {
       const hay = `${r.name} ${r.country} ${r.focus} ${r.model} ${r.affiliation ?? ""} ${(r.niches ?? []).join(" ")}`.toLowerCase();
-      return hay.includes(q);
+      return tokens.every((t) => hay.includes(t));
     });
   }, [query, pool]);
 

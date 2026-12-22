@@ -21,9 +21,10 @@ export function LabsList({ labs, piSlugByLab, instituteSlugByName }: Props) {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return labs;
+    const tokens = q.split(/\s+/).filter(Boolean);
     return labs.filter((l) => {
       const hay = `${l.name} ${l.pi} ${l.institute} ${l.country} ${l.focus} ${l.models.join(" ")}`.toLowerCase();
-      return hay.includes(q);
+      return tokens.every((t) => hay.includes(t));
     });
   }, [query, labs]);
 
