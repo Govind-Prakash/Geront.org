@@ -189,7 +189,7 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
                 <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500" />
                 About
               </h2>
-              <p className="text-[15px] leading-relaxed text-zinc-700 dark:text-zinc-300 whitespace-pre-line">
+              <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300 whitespace-pre-line">
                 {researcher.bio}
               </p>
               {researcher.bioSource && (

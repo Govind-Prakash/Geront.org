@@ -35,7 +35,7 @@ export function EntityHero({
       <div className="mt-3 flex items-start gap-5">
         {avatar && <div className="shrink-0">{avatar}</div>}
         <div className="min-w-0 flex-1">
-          <h1 className="font-display text-3xl sm:text-4xl">
+          <h1 className="font-display text-5xl tracking-tight leading-[1.05]">
             {title}
           </h1>
 
@@ -60,7 +60,7 @@ export function EntityHero({
               <dt className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500">
                 {s.label}
               </dt>
-              <dd className="mt-0.5 text-2xl font-semibold tabular-nums tracking-tight">
+              <dd className="mt-0.5 font-display text-2xl tabular-nums">
                 {s.value}
               </dd>
             </div>

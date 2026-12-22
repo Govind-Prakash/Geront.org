@@ -15,7 +15,7 @@ export function ResearchersSearch() {
   const qFromUrl = searchParams.get("q") ?? "";
 
   const [query, setQuery] = useState(qFromUrl);
-  const [showAll, setShowAll] = useState(false); // default: PIs only
+  const [showAll, setShowAll] = useState(true); // default: all researchers
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
   const clearParam = (key: string) => {
