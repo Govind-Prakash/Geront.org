@@ -26,7 +26,7 @@ export function SectionHeader({
           ← Home
         </Link>
       </div>
-      <h1 className="mt-2 text-4xl sm:text-5xl font-semibold tracking-tight">{title}</h1>
+      <h1 className="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">{title}</h1>
       <div className="mt-3 flex items-baseline justify-between gap-6">
         <p className="hidden sm:block max-w-2xl text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">
           {description}
