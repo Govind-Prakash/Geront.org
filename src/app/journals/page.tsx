@@ -10,7 +10,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Reference"
         title="Aging Journals"
-        description="Peer-reviewed journals publishing aging research — from specialty biogerontology outlets to broader life-science journals that regularly feature longevity work."
+        description="Peer-reviewed journals publishing aging research, from specialty biogerontology outlets to broader life-science journals that regularly feature longevity work."
         count={`${JOURNALS.length} journals`}
       />
       <JournalsList />

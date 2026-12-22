@@ -17,7 +17,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Data"
         title="Clinical Trials"
-        description="Clinical trials testing interventions on aging biology — senolytics, mTOR inhibitors, NAD+ precursors, metformin, GLP-1 agonists, and more."
+        description="Clinical trials testing interventions on aging biology: senolytics, mTOR inhibitors, NAD+ precursors, metformin, GLP-1 agonists, and more."
         count={`${TRIALS.length} trials listed`}
       />
 

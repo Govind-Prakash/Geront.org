@@ -16,7 +16,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="Data"
         title="Aging Datasets"
-        description="Public datasets with aging-relevant data — spanning bulk and single-cell omics, longitudinal cohorts, mouse interventions, and comparative species atlases."
+        description="Public datasets with aging-relevant data, spanning bulk and single-cell omics, longitudinal cohorts, mouse interventions, and comparative species atlases."
         count={`${DATASETS.length} datasets`}
       />
 

@@ -14,7 +14,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="People"
         title="Biogerontologists"
-        description="Researchers publishing in dedicated aging journals. Default view shows principal investigators — toggle to “All” to include postdocs, graduate students, and collaborators. Search by name, country, focus, affiliation, or model organism."
+        description="Researchers publishing in dedicated aging journals. Default view shows principal investigators. Toggle to “All” to include postdocs, graduate students, and collaborators. Search by name, country, focus, affiliation, or model organism."
         count={`${pis.toLocaleString()} PIs · ${RESEARCHERS.length.toLocaleString()} total · ${countries.length} countries`}
       />
 

@@ -10,7 +10,7 @@ export default function Page() {
       <SectionHeader
         eyebrow="People"
         title="Longevity Companies"
-        description="Longevity biotech companies working on aging and age-related disease — from early discovery to clinical-stage programs."
+        description="Longevity biotech companies working on aging and age-related disease, from early discovery to clinical-stage programs."
         count={`${COMPANIES.length} companies`}
       />
       <CompaniesList />
