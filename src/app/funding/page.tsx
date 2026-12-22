@@ -26,12 +26,12 @@ export default function Page() {
                     href={f.url}
                     target="_blank"
                     rel="noreferrer"
-                    className="font-display text-2xl hover:underline"
+                    className="text-xl font-semibold tracking-tight hover:underline"
                   >
                     {f.name}
                   </a>
                 ) : (
-                  <h3 className="font-display text-2xl">{f.name}</h3>
+                  <h3 className="text-xl font-semibold tracking-tight">{f.name}</h3>
                 )}
                 <div className="mt-1 text-sm text-zinc-500">
                   {f.funder} · {f.region}

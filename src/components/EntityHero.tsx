@@ -60,7 +60,7 @@ export function EntityHero({
               <dt className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500">
                 {s.label}
               </dt>
-              <dd className="mt-0.5 font-display text-2xl tabular-nums">
+              <dd className="mt-0.5 text-2xl font-semibold tabular-nums tracking-tight">
                 {s.value}
               </dd>
             </div>
