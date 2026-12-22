@@ -7,15 +7,16 @@ import {
   Marker,
   ZoomableGroup,
 } from "react-simple-maps";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { INSTITUTES } from "@/data/institutes";
 import { UPCOMING_CONFERENCES } from "@/data/conferences";
 import { MapSearchOverlay } from "@/components/MapSearchOverlay";
 import type { SearchItem } from "@/lib/search-index";
+import mapAggregates from "@/data/map-aggregates.json";
 
 type TooltipState =
-  | { kind: "institute"; name: string; city: string; country: string; x: number; y: number }
-  | { kind: "conference"; name: string; city: string; country: string; startDate: string; x: number; y: number }
+  | { kind: "institute"; name: string; city: string; country: string; count?: number; x: number; y: number }
+  | { kind: "conference"; name: string; city: string; country: string; startDate: string; endDate: string; isLive?: boolean; x: number; y: number }
   | null;
 
 const INITIAL_ZOOM = 1;
@@ -23,46 +24,135 @@ const INITIAL_CENTER: [number, number] = [10, 25];
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 8;
 
+// Natural Earth uses English display names that differ from ours for a few
+// top countries. Only map the differences — all others fall through.
+const COUNTRY_ALIAS: Record<string, string> = {
+  USA: "United States of America",
+  UK: "United Kingdom",
+  Russia: "Russia",
+  "South Korea": "South Korea",
+  UAE: "United Arab Emirates",
+  "Hong Kong": "Hong Kong S.A.R.",
+  Czechia: "Czech Rep.",
+};
+
+const PER_INSTITUTE = mapAggregates.perInstitute as Record<string, number>;
+const BY_COUNTRY_RAW = mapAggregates.byCountry as Record<string, number>;
+
+// Build the choropleth lookup: naturalEarthCountryName → researcher count.
+const COUNTRY_COUNTS: Record<string, number> = {};
+for (const [k, v] of Object.entries(BY_COUNTRY_RAW)) {
+  const neName = COUNTRY_ALIAS[k] ?? k;
+  COUNTRY_COUNTS[neName] = v;
+}
+// Max for log-scale normalization
+const MAX_COUNTRY = Math.max(1, ...Object.values(COUNTRY_COUNTS));
+const LOG_MAX = Math.log10(MAX_COUNTRY + 1);
+
+// Light-mode choropleth: pale → saturated zinc (not emerald — the emerald
+// is reserved for dots so dots pop against any background shade).
+// Returns a Tailwind-free fill string suitable for the SVG fill attr.
+function countryFill(name: string, dark: boolean): string {
+  const n = COUNTRY_COUNTS[name] || 0;
+  if (n === 0) return dark ? "#27272a" : "#e4e4e7"; // zinc-800 / zinc-200
+  const t = Math.log10(n + 1) / LOG_MAX; // 0..1
+  if (dark) {
+    // zinc-800 (#27272a) → zinc-600 (#52525b) based on t
+    const light = Math.round(39 + (82 - 39) * t);
+    return `rgb(${light},${light},${light + 3})`;
+  }
+  // zinc-200 (#e4e4e7) → zinc-400 (#a1a1aa) based on t
+  const light = Math.round(228 - (228 - 161) * t);
+  return `rgb(${light},${light},${light + 3})`;
+}
+
+// Institute dot radius: sqrt-scaled by researcher count. Minimum size so
+// unmatched institutes (count=0) still show as small but visible dots.
+const BASE_INSTITUTE_R = 3;
+const MAX_INSTITUTE_R = 16;
+function instituteRadius(slug: string, zoom: number) {
+  const n = PER_INSTITUTE[slug] || 0;
+  // sqrt scale: n=1 → ~1, n=100 → 10, n=500 → ~22
+  const r = Math.min(MAX_INSTITUTE_R, BASE_INSTITUTE_R + Math.sqrt(n));
+  return r / zoom;
+}
+
+function confRadius(zoom: number) {
+  return 4.5 / zoom;
+}
+
+// Live if today is in [startDate, endDate] inclusive. Computed client-side.
+function isLiveToday(startISO: string, endISO: string, now: number): boolean {
+  const start = new Date(startISO + "T00:00:00Z").getTime();
+  const end = new Date(endISO + "T23:59:59Z").getTime();
+  return now >= start && now <= end;
+}
+
 export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
   const [tooltip, setTooltip] = useState<TooltipState>(null);
   const [position, setPosition] = useState<{ zoom: number; coordinates: [number, number] }>({
     zoom: INITIAL_ZOOM,
     coordinates: INITIAL_CENTER,
   });
+  const [isDark, setIsDark] = useState(false);
   const containerRef = useRef<HTMLDivElement | null>(null);
 
-  const dotRadius = 4 / position.zoom;
-  const confRadius = 4.5 / position.zoom;
-  const pulseRadius = 6 / position.zoom;
+  // Detect dark mode (we use the class-based strategy). Fires on mount + whenever
+  // the <html> class list changes.
+  useEffect(() => {
+    const check = () => setIsDark(document.documentElement.classList.contains("dark"));
+    check();
+    const obs = new MutationObserver(check);
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    return () => obs.disconnect();
+  }, []);
+
+  // Defer Date.now() to after hydration (Next 16 cacheComponents rule).
+  const [now, setNow] = useState<number | null>(null);
+  useEffect(() => {
+    setNow(Date.now());
+    const i = setInterval(() => setNow(Date.now()), 60 * 60 * 1000);
+    return () => clearInterval(i);
+  }, []);
+
+  // Sort institutes so biggest renders ON TOP (overlapping dots show the
+  // biggest; smaller ones peek around the edges). Tiny perf cost (220
+  // entries).
+  const sortedInstitutes = useMemo(
+    () =>
+      INSTITUTES
+        .filter((i) => i.lat !== 0 || i.lng !== 0)
+        .slice()
+        .sort((a, b) => (PER_INSTITUTE[a.slug] || 0) - (PER_INSTITUTE[b.slug] || 0)),
+    []
+  );
+
+  const sortedConferences = useMemo(
+    () => UPCOMING_CONFERENCES.filter((c) => c.lat !== 0 || c.lng !== 0),
+    []
+  );
+
+  // Count live conferences for the legend
+  const liveCount = useMemo(() => {
+    if (now === null) return 0;
+    return sortedConferences.filter((c) => isLiveToday(c.startDate, c.endDate, now)).length;
+  }, [sortedConferences, now]);
 
   const zoomIn = () => setPosition((p) => ({ ...p, zoom: Math.min(MAX_ZOOM, p.zoom * 1.5) }));
   const zoomOut = () => setPosition((p) => ({ ...p, zoom: Math.max(MIN_ZOOM, p.zoom / 1.5) }));
   const reset = () => setPosition({ zoom: INITIAL_ZOOM, coordinates: INITIAL_CENTER });
 
-  // Cooperative gestures (industry standard for embedded maps since ~2020):
-  // - Plain scroll over the map → page scrolls (we don't intercept)
-  // - Trackpad pinch over the map → map zooms (we intercept + prevent page zoom)
-  // - Ctrl + scroll → map zooms (Google Maps convention for mouse users)
-  //
-  // Pinch and Ctrl+scroll both arrive as wheel events with ctrlKey=true.
-  // We preventDefault only on those so the browser doesn't page-zoom, and let
-  // d3-zoom handle them via filterZoomEvent. Normal scrolls bubble to the
-  // page normally — no scroll trap.
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const handleWheel = (e: WheelEvent) => {
-      if (e.ctrlKey) {
-        e.preventDefault();
-      }
+      if (e.ctrlKey) e.preventDefault();
     };
     el.addEventListener("wheel", handleWheel, { passive: false });
     return () => el.removeEventListener("wheel", handleWheel);
   }, []);
 
   return (
-    // Outer wrapper is NOT overflow-hidden so the search-overlay dropdown
-    // can extend below the map on mobile without being clipped.
     <div className="relative w-full">
       {searchIndex && <MapSearchOverlay index={searchIndex} />}
 
@@ -83,13 +173,7 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
           minZoom={MIN_ZOOM}
           maxZoom={MAX_ZOOM}
           filterZoomEvent={(event) => {
-            // Cooperative gestures: only accept wheel events that are
-            // pinch (ctrlKey=true) or explicit Ctrl+scroll. Plain scroll
-            // bubbles up to the page so the user can scroll past the map.
-            if (event.type === "wheel") {
-              return (event as WheelEvent).ctrlKey;
-            }
-            // Mouse drag / touch gestures stay allowed.
+            if (event.type === "wheel") return (event as WheelEvent).ctrlKey;
             return !(event as MouseEvent).button;
           }}
           onMoveEnd={({ zoom, coordinates }) => {
@@ -99,87 +183,134 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
         >
           <Geographies geography="/world-110m.json">
             {({ geographies }) =>
-              geographies.map((geo) => (
-                <Geography
-                  key={geo.rsmKey}
-                  geography={geo}
-                  className="geo-shape fill-zinc-300 stroke-white dark:fill-zinc-800 dark:stroke-zinc-950"
-                  strokeWidth={0.4}
-                />
-              ))
+              geographies.map((geo) => {
+                const name = geo.properties?.name as string | undefined;
+                const fill = name ? countryFill(name, isDark) : (isDark ? "#27272a" : "#e4e4e7");
+                return (
+                  <Geography
+                    key={geo.rsmKey}
+                    geography={geo}
+                    className="geo-shape"
+                    fill={fill}
+                    stroke={isDark ? "#0a0a0a" : "#ffffff"}
+                    strokeWidth={0.4}
+                  />
+                );
+              })
             }
           </Geographies>
 
-          {INSTITUTES.filter((i) => i.lat !== 0 || i.lng !== 0).map((i) => (
-            <Marker key={i.slug} coordinates={[i.lng, i.lat]}>
-              <circle
-                r={dotRadius}
-                className="fill-emerald-500 dark:fill-emerald-400 cursor-pointer"
-                onMouseEnter={(e) => {
-                  const rect = containerRef.current?.getBoundingClientRect();
-                  setTooltip({
-                    kind: "institute",
-                    name: i.name,
-                    city: i.city,
-                    country: i.country,
-                    x: e.clientX - (rect?.left ?? 0),
-                    y: e.clientY - (rect?.top ?? 0),
-                  });
-                }}
-                onMouseMove={(e) => {
-                  const rect = containerRef.current?.getBoundingClientRect();
-                  setTooltip((prev) =>
-                    prev && prev.kind === "institute"
-                      ? { ...prev, x: e.clientX - (rect?.left ?? 0), y: e.clientY - (rect?.top ?? 0) }
-                      : prev
-                  );
-                }}
-                onMouseLeave={() => setTooltip(null)}
-              />
-            </Marker>
-          ))}
+          {sortedInstitutes.map((i) => {
+            const r = instituteRadius(i.slug, position.zoom);
+            const count = PER_INSTITUTE[i.slug] || 0;
+            return (
+              <Marker key={i.slug} coordinates={[i.lng, i.lat]}>
+                <circle
+                  r={r}
+                  className="fill-emerald-500 dark:fill-emerald-400 cursor-pointer"
+                  stroke={isDark ? "#0a0a0a" : "#ffffff"}
+                  strokeWidth={0.6 / position.zoom}
+                  onMouseEnter={(e) => {
+                    const rect = containerRef.current?.getBoundingClientRect();
+                    setTooltip({
+                      kind: "institute",
+                      name: i.name,
+                      city: i.city,
+                      country: i.country,
+                      count,
+                      x: e.clientX - (rect?.left ?? 0),
+                      y: e.clientY - (rect?.top ?? 0),
+                    });
+                  }}
+                  onMouseMove={(e) => {
+                    const rect = containerRef.current?.getBoundingClientRect();
+                    setTooltip((prev) =>
+                      prev && prev.kind === "institute"
+                        ? { ...prev, x: e.clientX - (rect?.left ?? 0), y: e.clientY - (rect?.top ?? 0) }
+                        : prev
+                    );
+                  }}
+                  onMouseLeave={() => setTooltip(null)}
+                />
+              </Marker>
+            );
+          })}
 
-          {UPCOMING_CONFERENCES.filter((c) => c.lat !== 0 || c.lng !== 0).map((c) => (
-            <Marker key={c.slug} coordinates={[c.lng, c.lat]}>
-              <circle
-                r={confRadius}
-                className="fill-amber-500 dark:fill-amber-400 cursor-pointer"
-                onMouseEnter={(e) => {
-                  const rect = containerRef.current?.getBoundingClientRect();
-                  setTooltip({
-                    kind: "conference",
-                    name: c.name,
-                    city: c.city,
-                    country: c.country,
-                    startDate: c.startDate,
-                    x: e.clientX - (rect?.left ?? 0),
-                    y: e.clientY - (rect?.top ?? 0),
-                  });
-                }}
-                onMouseMove={(e) => {
-                  const rect = containerRef.current?.getBoundingClientRect();
-                  setTooltip((prev) =>
-                    prev && prev.kind === "conference"
-                      ? { ...prev, x: e.clientX - (rect?.left ?? 0), y: e.clientY - (rect?.top ?? 0) }
-                      : prev
-                  );
-                }}
-                onMouseLeave={() => setTooltip(null)}
-              />
-            </Marker>
-          ))}
+          {sortedConferences.map((c) => {
+            const isLive = now !== null && isLiveToday(c.startDate, c.endDate, now);
+            const r = confRadius(position.zoom);
+            return (
+              <Marker key={c.slug} coordinates={[c.lng, c.lat]}>
+                {/* Pulsing ring ONLY when conference is live today. Rare — usually 0 */}
+                {isLive && (
+                  <>
+                    <circle
+                      r={r * 2.4}
+                      className="pulse-ring-outer fill-amber-500/35 pointer-events-none"
+                    />
+                    <circle
+                      r={r * 2.4}
+                      className="pulse-ring-inner fill-amber-500/45 pointer-events-none"
+                    />
+                  </>
+                )}
+                <circle
+                  r={r}
+                  className="fill-amber-500 dark:fill-amber-400 cursor-pointer"
+                  stroke={isDark ? "#0a0a0a" : "#ffffff"}
+                  strokeWidth={0.6 / position.zoom}
+                  onMouseEnter={(e) => {
+                    const rect = containerRef.current?.getBoundingClientRect();
+                    setTooltip({
+                      kind: "conference",
+                      name: c.name,
+                      city: c.city,
+                      country: c.country,
+                      startDate: c.startDate,
+                      endDate: c.endDate,
+                      isLive,
+                      x: e.clientX - (rect?.left ?? 0),
+                      y: e.clientY - (rect?.top ?? 0),
+                    });
+                  }}
+                  onMouseMove={(e) => {
+                    const rect = containerRef.current?.getBoundingClientRect();
+                    setTooltip((prev) =>
+                      prev && prev.kind === "conference"
+                        ? { ...prev, x: e.clientX - (rect?.left ?? 0), y: e.clientY - (rect?.top ?? 0) }
+                        : prev
+                    );
+                  }}
+                  onMouseLeave={() => setTooltip(null)}
+                />
+              </Marker>
+            );
+          })}
         </ZoomableGroup>
       </ComposableMap>
 
-      <div className="absolute bottom-3 right-3 z-10 flex items-center gap-4 rounded-md bg-white/85 dark:bg-zinc-900/85 backdrop-blur border border-zinc-200 dark:border-zinc-800 px-2.5 py-1.5 text-[11px] text-zinc-600 dark:text-zinc-400">
+      <div className="absolute bottom-3 right-3 z-10 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-md bg-white/85 dark:bg-zinc-900/85 backdrop-blur border border-zinc-200 dark:border-zinc-800 px-2.5 py-1.5 text-[11px] text-zinc-600 dark:text-zinc-400 max-w-[88vw]">
         <span className="inline-flex items-center gap-1.5">
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
           Institutes
         </span>
         <span className="inline-flex items-center gap-1.5">
+          <span className="inline-block h-2.5 w-2.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
+          size = researchers
+        </span>
+        <span className="inline-flex items-center gap-1.5">
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-amber-500 dark:bg-amber-400" />
           Conferences
         </span>
+        {liveCount > 0 && (
+          <span className="inline-flex items-center gap-1.5">
+            <span className="relative inline-block h-3 w-3">
+              <span className="pulse-ring-outer absolute inset-0 rounded-full bg-amber-500/35" />
+              <span className="absolute inset-[3px] rounded-full bg-amber-500 dark:bg-amber-400" />
+            </span>
+            Happening now
+          </span>
+        )}
       </div>
 
       <div className="absolute bottom-3 left-3 flex flex-row gap-1.5 z-10 sm:top-3 sm:right-3 sm:bottom-auto sm:left-auto sm:flex-col">
@@ -220,15 +351,20 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
           className="pointer-events-none absolute z-20 -translate-x-1/2 -translate-y-full"
           style={{ left: `${tooltip.x}px`, top: `${tooltip.y - 10}px` }}
         >
-          <div className="rounded-lg border border-zinc-200 bg-white shadow-lg dark:border-zinc-700 dark:bg-zinc-900 px-3 py-2 min-w-[180px] max-w-[260px]">
+          <div className="rounded-lg border border-zinc-200 bg-white shadow-lg dark:border-zinc-700 dark:bg-zinc-900 px-3 py-2 min-w-[180px] max-w-[280px]">
             <div className="flex items-center gap-2">
               {tooltip.kind === "institute" ? (
                 <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              ) : tooltip.isLive ? (
+                <span className="relative inline-block h-2.5 w-2.5">
+                  <span className="pulse-ring-outer absolute inset-0 rounded-full bg-amber-500/40" />
+                  <span className="absolute inset-[3px] rounded-full bg-amber-500" />
+                </span>
               ) : (
                 <span className="inline-block h-1.5 w-1.5 rounded-full bg-amber-500" />
               )}
               <span className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500">
-                {tooltip.kind === "institute" ? "Institute" : "Conference"}
+                {tooltip.kind === "institute" ? "Institute" : tooltip.isLive ? "Happening now" : "Conference"}
               </span>
             </div>
             <div className="mt-1 font-medium text-sm leading-snug text-zinc-900 dark:text-zinc-100">
@@ -239,6 +375,9 @@ export function WorldMap({ searchIndex }: { searchIndex?: SearchItem[] } = {}) {
               {tooltip.kind === "conference" && (
                 <span> · {new Date(tooltip.startDate).toLocaleDateString("en", { month: "short", day: "numeric", year: "numeric" })}</span>
               )}
+              {tooltip.kind === "institute" && tooltip.count ? (
+                <span> · {tooltip.count.toLocaleString()} researcher{tooltip.count === 1 ? "" : "s"}</span>
+              ) : null}
             </div>
           </div>
         </div>
