@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, Rss } from "lucide-react";
+import { Rss } from "lucide-react";
 
 function GithubIcon({ className }: { className?: string }) {
   return (
@@ -32,7 +32,6 @@ const COLUMNS = [
       { href: "/conferences", label: "Conferences" },
       { href: "/opportunities", label: "Funding Opportunities" },
       { href: "/seminars", label: "Seminars" },
-      { href: "/jobs", label: "Jobs" },
     ],
   },
   {
@@ -54,10 +53,8 @@ const COLUMNS = [
     ],
   },
   {
-    heading: "Discover",
+    heading: "About",
     links: [
-      { href: "/digest", label: "Weekly Digest" },
-      { href: "/ask", label: "Ask Geront" },
       { href: "/about", label: "About" },
       { href: "/credits", label: "Photo credits" },
     ],
@@ -113,13 +110,6 @@ export function Footer() {
             >
               <GithubIcon className="h-4 w-4" />
             </a>
-            <Link
-              href="/digest"
-              className="text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"
-              aria-label="Weekly digest"
-            >
-              <Mail className="h-4 w-4" />
-            </Link>
             <Link
               href="/seminars"
               className="text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"

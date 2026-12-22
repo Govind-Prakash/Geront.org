@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s · Geront",
   },
   description:
-    "A map of every researcher, lab, institute, paper, grant, trial, and conference in the aging field — with an LLM that answers questions by citing the field's own literature.",
+    "A directory of aging research: researchers, labs, institutes, companies, funders, clinical trials, and conferences. Open data, sourced.",
   manifest: "/manifest.webmanifest",
   metadataBase: new URL("https://geront.org"),
 };

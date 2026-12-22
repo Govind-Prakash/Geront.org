@@ -1,7 +1,24 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { OPPORTUNITIES, type Opportunity } from "@/data/opportunities";
+
+type ComputedStatus = "open" | "closed" | "rolling" | "unknown";
+
+function computeStatus(o: Opportunity, now: number | null): ComputedStatus {
+  if (o.deadlineKind === "rolling") return "rolling";
+  if (o.deadlineKind === "closed") return "closed";
+  if (o.deadlineKind === "date" && o.deadlineDate) {
+    if (now === null) return "unknown"; // SSR: don't guess until hydration
+    return new Date(o.deadlineDate).getTime() >= now ? "open" : "closed";
+  }
+  return "unknown";
+}
+
+function daysUntil(iso: string, now: number) {
+  const ms = new Date(iso).getTime() - now;
+  return Math.ceil(ms / (1000 * 60 * 60 * 24));
+}
 
 const CATEGORY_COLOR: Record<Opportunity["category"], string> = {
   Grant: "bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300",
@@ -21,7 +38,15 @@ function hostOf(url?: string) {
 export function OpportunitiesList() {
   const [query, setQuery] = useState("");
   const [cat, setCat] = useState<Opportunity["category"] | "all">("all");
+  const [showClosed, setShowClosed] = useState(false);
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
+  // Defer Date.now() to after hydration (Next.js 16 cacheComponents rules).
+  const [now, setNow] = useState<number | null>(null);
+  useEffect(() => {
+    setNow(Date.now());
+    const i = setInterval(() => setNow(Date.now()), 60 * 60 * 1000);
+    return () => clearInterval(i);
+  }, []);
 
   const toggle = (slug: string) =>
     setExpanded((prev) => {
@@ -37,15 +62,44 @@ export function OpportunitiesList() {
     return m;
   }, []);
 
+  // Count open/closed at the UI (reflects current date, not build date).
+  const openClosedCounts = useMemo(() => {
+    let open = 0, closed = 0, rolling = 0, unknown = 0;
+    for (const o of OPPORTUNITIES) {
+      const s = computeStatus(o, now);
+      if (s === "open") open++;
+      else if (s === "closed") closed++;
+      else if (s === "rolling") rolling++;
+      else unknown++;
+    }
+    return { open, closed, rolling, unknown };
+  }, [now]);
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return OPPORTUNITIES.filter((o) => {
+    const list = OPPORTUNITIES.filter((o) => {
       if (cat !== "all" && o.category !== cat) return false;
+      const s = computeStatus(o, now);
+      if (!showClosed && s === "closed") return false;
       if (!q) return true;
       const hay = `${o.name} ${o.organizer ?? ""} ${o.kind ?? ""} ${o.description ?? ""} ${o.deadline ?? ""}`.toLowerCase();
       return hay.includes(q);
     });
-  }, [query, cat]);
+    // Sort: open with nearest deadline first, then rolling, then unknown,
+    // then closed (if shown).
+    list.sort((a, b) => {
+      const sa = computeStatus(a, now);
+      const sb = computeStatus(b, now);
+      const order = { open: 0, rolling: 1, unknown: 2, closed: 3 } as const;
+      if (sa !== sb) return order[sa] - order[sb];
+      // Within "open", sort by soonest deadline first
+      if (sa === "open" && a.deadlineDate && b.deadlineDate) {
+        return new Date(a.deadlineDate).getTime() - new Date(b.deadlineDate).getTime();
+      }
+      return a.name.localeCompare(b.name);
+    });
+    return list;
+  }, [query, cat, showClosed, now]);
 
   const categories: Opportunity["category"][] = ["Grant", "Fellowship", "Award", "Prize", "Accelerator", "Training", "Other"];
 
@@ -76,6 +130,14 @@ export function OpportunitiesList() {
               <option key={c} value={c}>{c} ({counts.get(c)})</option>
             ) : null)}
           </select>
+          <label className="inline-flex items-center gap-1.5 text-xs text-zinc-600 dark:text-zinc-400 whitespace-nowrap">
+            <input
+              type="checkbox"
+              checked={showClosed}
+              onChange={(e) => setShowClosed(e.target.checked)}
+            />
+            Show closed{now !== null ? ` (${openClosedCounts.closed})` : ""}
+          </label>
           <span className="text-xs text-zinc-500 whitespace-nowrap tabular-nums">
             {filtered.length.toLocaleString()} shown
           </span>
@@ -87,7 +149,7 @@ export function OpportunitiesList() {
       ) : (
         <ul className="mt-6 divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
           {filtered.map((o) => (
-            <OpportunityRow key={o.slug} o={o} isExpanded={expanded.has(o.slug)} onToggle={() => toggle(o.slug)} />
+            <OpportunityRow key={o.slug} o={o} isExpanded={expanded.has(o.slug)} onToggle={() => toggle(o.slug)} now={now} />
           ))}
         </ul>
       )}
@@ -95,9 +157,21 @@ export function OpportunitiesList() {
   );
 }
 
-function OpportunityRow({ o, isExpanded, onToggle }: { o: Opportunity; isExpanded: boolean; onToggle: () => void }) {
+function OpportunityRow({
+  o,
+  isExpanded,
+  onToggle,
+  now,
+}: {
+  o: Opportunity;
+  isExpanded: boolean;
+  onToggle: () => void;
+  now: number | null;
+}) {
   const hasEnrichment = Boolean(o.description || o.notes || o.sourceUrl || o.organizer);
   const host = hostOf(o.url);
+  const status = computeStatus(o, now);
+  const dLeft = status === "open" && o.deadlineDate && now !== null ? daysUntil(o.deadlineDate, now) : null;
   return (
     <li>
       <div
@@ -125,9 +199,25 @@ function OpportunityRow({ o, isExpanded, onToggle }: { o: Opportunity; isExpande
                   o.name
                 )}
               </h3>
-              <span className={`shrink-0 rounded px-2 py-0.5 text-[11px] font-medium ${CATEGORY_COLOR[o.category]}`}>
-                {o.category}
-              </span>
+              <div className="shrink-0 flex items-center gap-2">
+                {status === "open" && dLeft !== null && (
+                  <span className={`rounded px-2 py-0.5 text-[11px] font-medium tabular-nums ${dLeft <= 14 ? "bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300" : dLeft <= 60 ? "bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300" : "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300"}`}>
+                    {dLeft === 0 ? "closes today" : dLeft === 1 ? "closes tomorrow" : `closes in ${dLeft} days`}
+                  </span>
+                )}
+                {status === "rolling" && (
+                  <span className="rounded px-2 py-0.5 text-[11px] font-medium bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-300">rolling</span>
+                )}
+                {status === "closed" && (
+                  <span className="rounded px-2 py-0.5 text-[11px] font-medium bg-zinc-200 text-zinc-500 dark:bg-zinc-800 dark:text-zinc-500">closed</span>
+                )}
+                {status === "unknown" && (
+                  <span className="rounded px-2 py-0.5 text-[11px] font-medium bg-zinc-100 text-zinc-500 dark:bg-zinc-900 dark:text-zinc-500">unknown deadline</span>
+                )}
+                <span className={`rounded px-2 py-0.5 text-[11px] font-medium ${CATEGORY_COLOR[o.category]}`}>
+                  {o.category}
+                </span>
+              </div>
             </div>
             <div className="mt-1 text-xs text-zinc-500 flex flex-wrap items-center gap-x-3 gap-y-1">
               {o.organizer && <span>{o.organizer}</span>}
@@ -140,7 +230,7 @@ function OpportunityRow({ o, isExpanded, onToggle }: { o: Opportunity; isExpande
               {o.deadline && (
                 <>
                   {(o.organizer || host) && <span>·</span>}
-                  <span className="text-zinc-700 dark:text-zinc-300">Deadline: {o.deadline}</span>
+                  <span className="text-zinc-700 dark:text-zinc-300" title={o.deadline}>Deadline: {o.deadline}</span>
                 </>
               )}
             </div>

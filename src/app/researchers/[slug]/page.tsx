@@ -104,8 +104,29 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
+      {researcher.deceased && (
+        <div className="mb-6 rounded-md border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-4 py-3 text-sm">
+          <span className="font-medium text-zinc-900 dark:text-zinc-100">In memoriam</span>
+          <span className="text-zinc-600 dark:text-zinc-400">
+            {researcher.deathDate ? ` — passed away ${new Date(researcher.deathDate).toLocaleDateString("en", { month: "long", day: "numeric", year: "numeric" })}` : ""}
+            {researcher.deathSource ? (
+              <>
+                {" · "}
+                <a
+                  href={researcher.deathSource}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline underline-offset-2 hover:text-zinc-900 dark:hover:text-zinc-100"
+                >
+                  source
+                </a>
+              </>
+            ) : null}
+          </span>
+        </div>
+      )}
       <EntityHero
-        eyebrow="Researcher · People"
+        eyebrow={researcher.deceased ? "Researcher · People · In memoriam" : "Researcher · People"}
         title={researcher.name}
         subtitle={[researcher.affiliation, researcher.country].filter(Boolean).join(" · ")}
         avatar={<Avatar name={researcher.name} photo={researcher.photo} size={88} />}

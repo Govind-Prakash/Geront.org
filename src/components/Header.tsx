@@ -25,7 +25,6 @@ const EXPLORE_GROUPS: { heading: string; items: { href: string; label: string }[
     items: [
       { href: "/opportunities", label: "Funding Opportunities" },
       { href: "/seminars", label: "Seminars" },
-      { href: "/jobs", label: "Jobs" },
     ],
   },
   {
@@ -44,12 +43,6 @@ const EXPLORE_GROUPS: { heading: string; items: { href: string; label: string }[
       { href: "/topics", label: "Topics" },
       { href: "/data", label: "Datasets" },
       { href: "/funding", label: "Grants & Funding" },
-    ],
-  },
-  {
-    heading: "Discover",
-    items: [
-      { href: "/digest", label: "Weekly Digest" },
     ],
   },
 ];
@@ -168,15 +161,6 @@ export function Header() {
                 </ul>
               </li>
             ))}
-            <li className="pt-3">
-              <Link
-                href="/ask"
-                onClick={() => setMobileOpen(false)}
-                className="block py-1.5 text-zinc-700 dark:text-zinc-300"
-              >
-                Ask Geront
-              </Link>
-            </li>
           </ul>
         </nav>
       )}

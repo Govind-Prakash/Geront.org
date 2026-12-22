@@ -20,6 +20,12 @@ export type Researcher = {
   piScore?: number;
   piPromotedBy?: "geroind" | "threshold" | "topic-discovery";
   tier?: "featured" | "extended";
+  // Only set when verified against an authoritative source (obituary from
+  // institution, journal "in memoriam", AACR/society notice). Source URL
+  // must be present and date must appear in the linked page's text.
+  deceased?: boolean;
+  deathDate?: string; // ISO date (YYYY-MM-DD)
+  deathSource?: string; // URL where we verified the death date
   institutionId?: string;
   institutionName?: string;
   focusTopicId?: string;
