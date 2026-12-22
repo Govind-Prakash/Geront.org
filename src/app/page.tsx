@@ -82,15 +82,6 @@ export default function Home() {
   return (
     <div>
       <section>
-        <div className="mx-auto max-w-6xl px-6 pt-10 pb-6 sm:pt-14 sm:pb-8">
-          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl leading-[0.95]">
-            The map of aging research.
-          </h1>
-          <p className="mt-4 max-w-2xl text-base sm:text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            People, labs, trials, and ideas across the field. Open data, every source linked.
-          </p>
-        </div>
-
         <WorldMap searchIndex={buildSearchIndex()} />
 
         <div className="mx-auto max-w-6xl px-6 mt-4 mb-6">

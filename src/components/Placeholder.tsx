@@ -12,7 +12,7 @@ export function Placeholder({
   return (
     <section className="mx-auto max-w-3xl px-6 py-24">
       <p className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500">{eyebrow}</p>
-      <h1 className="mt-3 font-display text-4xl sm:text-5xl">{title}</h1>
+      <h1 className="mt-3 text-4xl sm:text-5xl font-semibold tracking-tight">{title}</h1>
       <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed">
         {summary}
       </p>
