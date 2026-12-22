@@ -32,7 +32,7 @@ export default function Page() {
   return (
     <article className="mx-auto max-w-3xl px-6 py-16">
       <div className="flex items-baseline justify-between gap-6">
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">
+        <p className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500">
           Credits · Photo attribution
         </p>
         <Link
@@ -42,7 +42,7 @@ export default function Page() {
           ← Home
         </Link>
       </div>
-      <h1 className="mt-3 font-display text-5xl tracking-tight leading-[1.05]">
+      <h1 className="mt-3 font-display text-4xl sm:text-5xl">
         Photo credits
       </h1>
       <p className="mt-4 text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">

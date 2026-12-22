@@ -82,12 +82,21 @@ export default function Home() {
   return (
     <div>
       <section>
+        <div className="mx-auto max-w-6xl px-6 pt-10 pb-6 sm:pt-14 sm:pb-8">
+          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl leading-[0.95]">
+            The map of aging research.
+          </h1>
+          <p className="mt-4 max-w-2xl text-base sm:text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed">
+            People, labs, trials, and ideas across the field. Open data, every source linked.
+          </p>
+        </div>
+
         <WorldMap searchIndex={buildSearchIndex()} />
 
         <div className="mx-auto max-w-6xl px-6 mt-4 mb-6">
           <div className="text-xs text-zinc-500 flex flex-wrap gap-x-4 gap-y-1 tabular-nums">
             {stats.map(([label, n], i) => (
-              <span key={label} className={i === 0 ? "" : ""}>
+              <span key={label}>
                 <span className="text-zinc-700 dark:text-zinc-300 font-medium">{n.toLocaleString()}</span>{" "}
                 {label}
                 {i < stats.length - 1 ? " ·" : ""}
@@ -137,7 +146,7 @@ function SectionCard({ section }: { section: Section }) {
         )}
       </div>
 
-      <ul className="mt-3 space-y-1 text-sm text-zinc-600 dark:text-zinc-400">
+      <ul className="mt-3 space-y-1 text-[15px] text-zinc-600 dark:text-zinc-400">
         {preview.slice(0, 6).map((p, i) => (
           <li key={i} className="truncate">
             {p}
