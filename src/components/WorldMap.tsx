@@ -67,15 +67,15 @@ function countryFill(name: string, dark: boolean): string {
 }
 
 // Institute dot radius: log-scaled by researcher count. No cap (log keeps
-// the top from running away). Overall range ~3.5× so big dots show
-// magnitude without occluding small neighbors.
+// the top from running away). Range ~4× — big enough to signal magnitude,
+// small enough to avoid occluding neighbors.
 // Concrete radii:
-//   n=0  → 2.5   n=1   → 3.2   n=10 → 4.8
-//   n=100 → 7.0  n=500 → 8.4   n=1000 → 9.1
+//   n=0  → 2.5   n=1   → 3.3   n=10 → 5.2
+//   n=100 → 7.7  n=500 → 9.5   n=1000 → 10.3
 const BASE_INSTITUTE_R = 2.5;
 function instituteRadius(slug: string, zoom: number) {
   const n = PER_INSTITUTE[slug] || 0;
-  const r = BASE_INSTITUTE_R + Math.log10(n + 1) * 2.2;
+  const r = BASE_INSTITUTE_R + Math.log10(n + 1) * 2.6;
   return r / zoom;
 }
 
