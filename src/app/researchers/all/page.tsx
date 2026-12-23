@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
 import { SearchAll } from "./SearchAll";
 import { RESEARCHERS } from "@/data/researchers";
@@ -27,6 +28,15 @@ export default function Page() {
         description="The full OpenAlex aging corpus — every author who has published in dedicated aging journals. Lower signal than the Featured list: includes postdocs, grad students, and single-paper contributors. Use this when you can't find a specific name on the main page."
         count={`${total.toLocaleString()} researchers`}
       />
+      <div className="mt-4 text-xs text-zinc-500">
+        How was this list built?{" "}
+        <Link
+          href="/methodology"
+          className="underline underline-offset-2 hover:text-emerald-600 dark:hover:text-emerald-400"
+        >
+          See the methodology →
+        </Link>
+      </div>
       <SearchAll />
     </div>
   );
