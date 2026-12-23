@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { OPPORTUNITIES, type Opportunity } from "@/data/opportunities";
+import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 
 type ComputedStatus = "open" | "closed" | "rolling" | "unknown";
 
@@ -76,15 +77,16 @@ export function OpportunitiesList() {
   }, [now]);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const tokens = tokenize(query);
     const list = OPPORTUNITIES.filter((o) => {
       if (cat !== "all" && o.category !== cat) return false;
       const s = computeStatus(o, now);
       if (!showClosed && s === "closed") return false;
-      if (!q) return true;
-      const hay = `${o.name} ${o.organizer ?? ""} ${o.kind ?? ""} ${o.description ?? ""} ${o.deadline ?? ""}`.toLowerCase();
-      return tokens.every((t) => hay.includes(t));
+      if (!tokens.length) return true;
+      const hay = normalizeSearch(
+        `${o.name} ${o.organizer ?? ""} ${o.kind ?? ""} ${o.description ?? ""} ${o.deadline ?? ""}`
+      );
+      return matchesTokens(hay, tokens);
     });
     // Sort: open with nearest deadline first, then rolling, then unknown,
     // then closed (if shown).

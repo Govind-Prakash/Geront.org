@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Lab } from "@/data/labs";
+import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 
 type Props = {
   labs: Lab[];
@@ -19,12 +20,13 @@ export function LabsList({ labs, piSlugByLab, instituteSlugByName }: Props) {
   const [visible, setVisible] = useState(PAGE_SIZE);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return labs;
-    const tokens = q.split(/\s+/).filter(Boolean);
+    const tokens = tokenize(query);
+    if (!tokens.length) return labs;
     return labs.filter((l) => {
-      const hay = `${l.name} ${l.pi} ${l.institute} ${l.country} ${l.focus} ${l.models.join(" ")}`.toLowerCase();
-      return tokens.every((t) => hay.includes(t));
+      const hay = normalizeSearch(
+        `${l.name} ${l.pi} ${l.institute} ${l.country} ${l.focus} ${l.models.join(" ")}`
+      );
+      return matchesTokens(hay, tokens);
     });
   }, [query, labs]);
 

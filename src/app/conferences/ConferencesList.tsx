@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { UPCOMING_CONFERENCES, type Conference } from "@/data/conferences";
+import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 
 // All day-based calculations take `now` as a param so the component can
 // defer Date.now() to after hydration. Next.js 16 strict mode (cacheComponents)
@@ -99,14 +100,15 @@ export function ConferencesList() {
   };
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const tokens = tokenize(query);
     return UPCOMING_CONFERENCES
       .filter((c) => showPast || now === null || daysUntil(c.startDate, now) >= 0)
       .filter((c) => {
-        if (!q) return true;
-        const hay = `${c.name} ${c.city} ${c.country} ${c.scope ?? ""} ${(c.topics ?? []).join(" ")}`.toLowerCase();
-        return tokens.every((t) => hay.includes(t));
+        if (!tokens.length) return true;
+        const hay = normalizeSearch(
+          `${c.name} ${c.city} ${c.country} ${c.scope ?? ""} ${(c.topics ?? []).join(" ")}`
+        );
+        return matchesTokens(hay, tokens);
       })
       .sort((a, b) => new Date(a.startDate).getTime() - new Date(b.startDate).getTime());
   }, [query, showPast, now]);
