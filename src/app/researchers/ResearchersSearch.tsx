@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import { RESEARCHERS, type Researcher } from "@/data/researchers";
+import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 
 export function ResearchersSearch() {
   const router = useRouter();
@@ -34,15 +35,13 @@ export function ResearchersSearch() {
   }, [showAll, nicheFilter, countryFilter, modelFilter]);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return pool;
-    // Token-match: every whitespace-separated query token must appear in
-    // the haystack. "uri alon" matches "Uri Saggie Alon"; "sinclair david"
-    // matches "David A. Sinclair". Order-independent.
-    const tokens = q.split(/\s+/).filter(Boolean);
+    const tokens = tokenize(query);
+    if (!tokens.length) return pool;
     return pool.filter((r) => {
-      const hay = `${r.name} ${r.country} ${r.focus} ${r.model} ${r.affiliation ?? ""} ${(r.niches ?? []).join(" ")}`.toLowerCase();
-      return tokens.every((t) => hay.includes(t));
+      const hay = normalizeSearch(
+        `${r.name} ${r.country} ${r.focus} ${r.model} ${r.affiliation ?? ""} ${(r.niches ?? []).join(" ")}`
+      );
+      return matchesTokens(hay, tokens);
     });
   }, [query, pool]);
 

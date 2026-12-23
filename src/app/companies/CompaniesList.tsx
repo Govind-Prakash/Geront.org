@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { COMPANIES, type Company } from "@/data/companies";
+import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 
 const STAGE_COLOR: Record<string, string> = {
   Discovery: "bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300",
@@ -30,12 +31,13 @@ export function CompaniesList() {
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return COMPANIES;
-    const tokens = q.split(/\s+/).filter(Boolean);
+    const tokens = tokenize(query);
+    if (!tokens.length) return COMPANIES;
     return COMPANIES.filter((c) => {
-      const hay = `${c.name} ${c.city} ${c.country} ${c.focus} ${c.stage} ${c.modality ?? ""} ${c.summary ?? ""}`.toLowerCase();
-      return tokens.every((t) => hay.includes(t));
+      const hay = normalizeSearch(
+        `${c.name} ${c.city} ${c.country} ${c.focus} ${c.stage} ${c.modality ?? ""} ${c.summary ?? ""}`
+      );
+      return matchesTokens(hay, tokens);
     });
   }, [query]);
 

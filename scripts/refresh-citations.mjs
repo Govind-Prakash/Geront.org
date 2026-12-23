@@ -3,12 +3,16 @@
 // researchers-extended.json.
 //
 // Uses OpenAlex /authors?filter=openalex:A1|A2|... with 50 IDs per
-// request. ~5 req/sec = well under the 10/sec limit. 195k researchers
-// → roughly 13 min.
+// request. ~5 req/sec = well under the 10/sec limit.
 //
 // Stamps a `lastCitationVerified` ISO date so stale values can be
 // detected later. Logs deltas and flags decreases (likely wrong-author
 // matches or OpenAlex data corrections).
+//
+// Resilience:
+//   - 30s per-request timeout (AbortController)
+//   - Checkpoint save every 100 batches → safe to interrupt
+//   - Resume: re-run skips anything already stamped TODAY
 //
 // Usage:
 //   node scripts/refresh-citations.mjs
@@ -22,6 +26,8 @@ const ROOT = path.resolve(__dirname, "..");
 const MAILTO = "hello@geront.org";
 const BATCH_SIZE = 50;
 const DELAY_MS = 200;
+const FETCH_TIMEOUT_MS = 30_000;
+const SAVE_EVERY_BATCHES = 100;
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const FILES = [
@@ -43,8 +49,11 @@ async function main() {
 async function refreshFile(filePath, label) {
   console.log(`\n[${label}] reading ${filePath}...`);
   const arr = JSON.parse(await fs.readFile(filePath, "utf8"));
-  const toFetch = arr.filter((r) => r.openAlexId);
-  console.log(`[${label}] ${toFetch.length.toLocaleString()} with openAlexId · ${(arr.length - toFetch.length).toLocaleString()} without`);
+  // Resume: skip researchers already verified today
+  const needsRefresh = (r) => r.openAlexId && r.lastCitationVerified !== TODAY;
+  const toFetch = arr.filter(needsRefresh);
+  const alreadyDone = arr.filter((r) => r.openAlexId && r.lastCitationVerified === TODAY).length;
+  console.log(`[${label}] ${toFetch.length.toLocaleString()} to fetch · ${alreadyDone.toLocaleString()} already verified today · ${(arr.length - toFetch.length - alreadyDone).toLocaleString()} without openAlexId`);
 
   const batches = [];
   for (let i = 0; i < toFetch.length; i += BATCH_SIZE) {
@@ -63,8 +72,11 @@ async function refreshFile(filePath, label) {
 
     let data;
     for (let retry = 0; retry < 3; retry++) {
+      const ctrl = new AbortController();
+      const to = setTimeout(() => ctrl.abort(), FETCH_TIMEOUT_MS);
       try {
-        const res = await fetch(url);
+        const res = await fetch(url, { signal: ctrl.signal });
+        clearTimeout(to);
         if (!res.ok) {
           if (res.status === 429 || res.status >= 500) {
             await new Promise((r) => setTimeout(r, 2000 * (retry + 1)));
@@ -76,6 +88,7 @@ async function refreshFile(filePath, label) {
         data = await res.json();
         break;
       } catch (e) {
+        clearTimeout(to);
         console.warn(`[${label}] batch ${bi} error: ${e.message}, retry ${retry + 1}`);
         await new Promise((r) => setTimeout(r, 2000 * (retry + 1)));
       }
@@ -114,6 +127,14 @@ async function refreshFile(filePath, label) {
 
     if ((bi + 1) % 50 === 0 || bi === batches.length - 1) {
       console.log(`[${label}] ${bi + 1}/${batches.length} · upd ${updated} · unch ${unchanged} · dec ${decreased} · miss ${missed}`);
+    }
+    // Periodic save so a hang / interrupt doesn't lose hours of work.
+    // Resume on next run via lastCitationVerified===today skip.
+    if ((bi + 1) % SAVE_EVERY_BATCHES === 0) {
+      const tmp = filePath + ".tmp";
+      await fs.writeFile(tmp, JSON.stringify(arr));
+      await fs.rename(tmp, filePath);
+      console.log(`[${label}] checkpoint saved at batch ${bi + 1}`);
     }
     if (DELAY_MS) await new Promise((r) => setTimeout(r, DELAY_MS));
   }
