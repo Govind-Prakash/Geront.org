@@ -28,7 +28,13 @@ const BATCH_SIZE = 50;
 const DELAY_MS = 200;
 const FETCH_TIMEOUT_MS = 30_000;
 const SAVE_EVERY_BATCHES = 100;
+// Skip records refreshed within this window. Lets a crashed run resume
+// without re-doing everything; and daily cron jobs don't thrash the API.
+const SKIP_IF_VERIFIED_WITHIN_DAYS = 3;
 const TODAY = new Date().toISOString().slice(0, 10);
+const SKIP_CUTOFF = new Date(Date.now() - SKIP_IF_VERIFIED_WITHIN_DAYS * 86400_000)
+  .toISOString()
+  .slice(0, 10);
 
 const FILES = [
   { path: path.join(ROOT, "src/data/researchers-data.json"), label: "featured" },
@@ -50,10 +56,11 @@ async function refreshFile(filePath, label) {
   console.log(`\n[${label}] reading ${filePath}...`);
   const arr = JSON.parse(await fs.readFile(filePath, "utf8"));
   // Resume: skip researchers already verified today
-  const needsRefresh = (r) => r.openAlexId && r.lastCitationVerified !== TODAY;
+  const isFresh = (r) => r.lastCitationVerified && r.lastCitationVerified >= SKIP_CUTOFF;
+  const needsRefresh = (r) => r.openAlexId && !isFresh(r);
   const toFetch = arr.filter(needsRefresh);
-  const alreadyDone = arr.filter((r) => r.openAlexId && r.lastCitationVerified === TODAY).length;
-  console.log(`[${label}] ${toFetch.length.toLocaleString()} to fetch · ${alreadyDone.toLocaleString()} already verified today · ${(arr.length - toFetch.length - alreadyDone).toLocaleString()} without openAlexId`);
+  const alreadyDone = arr.filter((r) => r.openAlexId && isFresh(r)).length;
+  console.log(`[${label}] ${toFetch.length.toLocaleString()} to fetch · ${alreadyDone.toLocaleString()} fresh (verified since ${SKIP_CUTOFF}) · ${(arr.length - toFetch.length - alreadyDone).toLocaleString()} without openAlexId`);
 
   const batches = [];
   for (let i = 0; i < toFetch.length; i += BATCH_SIZE) {
