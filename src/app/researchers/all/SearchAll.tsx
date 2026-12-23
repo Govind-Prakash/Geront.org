@@ -97,46 +97,32 @@ export function SearchAll() {
 
 function ResultRow({ r }: { r: Researcher }) {
   const isFeatured = r.tier === "featured";
-  const meta = (
-    <span className="shrink-0 text-xs text-zinc-500 tabular-nums whitespace-nowrap">
-      {r.country}
-      {typeof r.citedBy === "number" && r.citedBy > 0
-        ? ` · ${r.citedBy.toLocaleString()} cites`
-        : ""}
-    </span>
-  );
-  const body = (
-    <div className="min-w-0 flex-1">
-      <span className={`text-sm ${isFeatured ? "font-medium" : ""}`}>
-        {r.name}
-      </span>
-      {r.affiliation && (
-        <span className="ml-2 text-xs text-zinc-500">{r.affiliation}</span>
-      )}
-      {!isFeatured && (
-        <span className="ml-2 text-[10px] uppercase tracking-[0.15em] text-zinc-400">
-          extended
-        </span>
-      )}
-    </div>
-  );
-  if (isFeatured) {
-    return (
-      <li>
-        <Link
-          href={`/researchers/${r.slug}`}
-          className="flex items-baseline justify-between gap-4 py-3 px-3 -mx-3 rounded hover:bg-zinc-50 dark:hover:bg-zinc-900/60"
-        >
-          {body}
-          {meta}
-        </Link>
-      </li>
-    );
-  }
   return (
-    <li className="flex items-baseline justify-between gap-4 py-3">
-      {body}
-      {meta}
+    <li>
+      <Link
+        href={`/researchers/${r.slug}`}
+        className="flex items-baseline justify-between gap-4 py-3 px-3 -mx-3 rounded hover:bg-zinc-50 dark:hover:bg-zinc-900/60"
+      >
+        <div className="min-w-0 flex-1">
+          <span className={`text-sm ${isFeatured ? "font-medium" : ""}`}>
+            {r.name}
+          </span>
+          {r.affiliation && (
+            <span className="ml-2 text-xs text-zinc-500">{r.affiliation}</span>
+          )}
+          {!isFeatured && (
+            <span className="ml-2 text-[10px] uppercase tracking-[0.15em] text-zinc-400">
+              extended
+            </span>
+          )}
+        </div>
+        <span className="shrink-0 text-xs text-zinc-500 tabular-nums whitespace-nowrap">
+          {r.country}
+          {typeof r.citedBy === "number" && r.citedBy > 0
+            ? ` · ${r.citedBy.toLocaleString()} cites`
+            : ""}
+        </span>
+      </Link>
     </li>
   );
 }

@@ -1,10 +1,11 @@
+import { createRequire } from "node:module";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { EntityHero } from "@/components/EntityHero";
 import { RelatedList, type RelatedItem } from "@/components/RelatedList";
 import { ExternalLinks } from "@/components/ExternalLinks";
 import { Avatar } from "@/components/Avatar";
-import { RESEARCHERS } from "@/data/researchers";
+import { RESEARCHERS, type Researcher } from "@/data/researchers";
 import { INSTITUTES } from "@/data/institutes";
 import { LABS } from "@/data/labs";
 import { TOPICS } from "@/data/topics";
@@ -17,23 +18,71 @@ import {
   topN,
 } from "@/lib/matching";
 
+// Extended tier is loaded LAZILY on first miss in featured. At build
+// time we statically generate 18k featured pages — those don't need
+// the 79MB extended file. Only runtime requests for extended slugs
+// pay the one-off ~300ms parse + map construction, cached for the
+// lifetime of the serverless container.
+const extendedRequire = createRequire(import.meta.url);
+let _extendedBySlug: Map<string, Researcher> | null = null;
+function getExtendedBySlug(): Map<string, Researcher> {
+  if (_extendedBySlug) return _extendedBySlug;
+  const arr = extendedRequire(
+    "../../../data/researchers-extended.json"
+  ) as Researcher[];
+  _extendedBySlug = new Map(arr.map((r) => [r.slug, r]));
+  return _extendedBySlug;
+}
+
+// Pre-render only featured researchers at build time (~18k pages).
+// Under Next.js 16 cacheComponents, unknown slugs are allowed by
+// default and rendered dynamically — we don't need the old
+// `dynamicParams = true` export (and it's rejected under cacheComponents).
 export function generateStaticParams() {
   return RESEARCHERS.map((r) => ({ slug: r.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const r = RESEARCHERS.find((x) => x.slug === params.slug);
-  if (!r) return { title: "Researcher" };
-  return {
+function lookupResearcher(slug: string): { r: Researcher; extended: boolean } | null {
+  const featured = RESEARCHERS.find((x) => x.slug === slug);
+  if (featured) return { r: featured, extended: false };
+  const ext = getExtendedBySlug().get(slug);
+  if (ext) return { r: ext, extended: true };
+  return null;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const hit = lookupResearcher(slug);
+  if (!hit) return { title: "Researcher" };
+  const { r, extended } = hit;
+  const meta: {
+    title: string;
+    description: string;
+    robots?: { index: boolean; follow: boolean };
+  } = {
     title: r.name,
     description: `${r.name} — ${r.focus}. ${r.affiliation ?? r.country}. Aging research profile on Geront.`,
   };
+  if (extended) meta.robots = { index: false, follow: false };
+  return meta;
 }
 
 export default async function Page({ params }: PageProps<"/researchers/[slug]">) {
   const { slug } = await params;
-  const researcher = RESEARCHERS.find((r) => r.slug === slug);
-  if (!researcher) notFound();
+  const hit = lookupResearcher(slug);
+  if (!hit) notFound();
+  const { r: researcher, extended: isExtended } = hit;
+
+  // Extended-tier records: minimal profile, no bio/publications/aside —
+  // we only have name + country + citations + affiliation + openAlexId.
+  // Branch early so we don't do expensive lookups we won't use.
+  if (isExtended) {
+    return renderExtendedProfile(researcher);
+  }
 
   const pubEntry = getPublications(researcher.slug);
   const topCited = pubEntry?.works ?? [];
@@ -290,6 +339,96 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
       <div className="mt-16 pt-6 border-t border-zinc-200 dark:border-zinc-800 text-sm text-zinc-500">
         <Link href="/researchers" className="hover:text-zinc-900 dark:hover:text-zinc-100">
           ← All researchers
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+// Extended-tier profiles: minimal, honest about what we have. No bio,
+// no publications list, no co-researchers — we never curated this record.
+// External links (especially OpenAlex) are the useful payload.
+function renderExtendedProfile(researcher: Researcher) {
+  const externalLinks = [
+    {
+      label: "Google Scholar",
+      href: `https://scholar.google.com/scholar?q=${encodeURIComponent(researcher.name)}`,
+    },
+    ...(researcher.orcid
+      ? [{ label: "ORCID", href: `https://orcid.org/${researcher.orcid}` }]
+      : []),
+    ...(researcher.openAlexId
+      ? [{ label: "OpenAlex", href: `https://openalex.org/${researcher.openAlexId}` }]
+      : []),
+    {
+      label: "PubMed",
+      href: `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(researcher.name)}`,
+    },
+  ];
+
+  return (
+    <div className="mx-auto max-w-6xl px-6 py-12">
+      <EntityHero
+        eyebrow="Researcher · Extended tier"
+        title={researcher.name}
+        subtitle={[researcher.affiliation, researcher.country].filter(Boolean).join(" · ")}
+        avatar={<Avatar name={researcher.name} size={88} />}
+        stats={[
+          ...(typeof researcher.pubCount === "number"
+            ? [{ label: "Aging publications", value: researcher.pubCount.toLocaleString() }]
+            : []),
+          ...(typeof researcher.citedBy === "number"
+            ? [{ label: "Citations", value: researcher.citedBy.toLocaleString() }]
+            : []),
+          ...(researcher.focusTopicLabel
+            ? [{
+                label: "Primary topic",
+                value: <span className="text-base font-normal">{researcher.focusTopicLabel}</span>,
+              }]
+            : []),
+        ]}
+      >
+        <div className="flex flex-col gap-4">
+          {researcher.orcid && (
+            <div>
+              <div className="text-[10px] font-medium uppercase tracking-[0.15em] text-zinc-500 mb-1">
+                ORCID
+              </div>
+              <a
+                href={`https://orcid.org/${researcher.orcid}`}
+                target="_blank"
+                rel="noreferrer"
+                className="font-mono text-sm text-zinc-800 dark:text-zinc-200 underline underline-offset-2 hover:text-emerald-600 dark:hover:text-emerald-400"
+              >
+                {researcher.orcid}
+              </a>
+            </div>
+          )}
+          <ExternalLinks links={externalLinks} />
+        </div>
+      </EntityHero>
+
+      <div className="mt-10 max-w-2xl rounded-md border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-4 py-4 text-sm text-zinc-600 dark:text-zinc-400">
+        <p className="font-medium text-zinc-900 dark:text-zinc-100 mb-1">
+          Extended-tier profile
+        </p>
+        <p>
+          This researcher was auto-discovered via OpenAlex&rsquo;s aging-topic
+          crawl but hasn&rsquo;t been manually curated. The fields above come
+          directly from OpenAlex; we haven&rsquo;t added a bio, verified an
+          institutional affiliation, or compiled a publications list.{" "}
+          <Link
+            href="/methodology#tiers"
+            className="underline underline-offset-2 hover:text-zinc-900 dark:hover:text-zinc-100"
+          >
+            How tiers work →
+          </Link>
+        </p>
+      </div>
+
+      <div className="mt-16 pt-6 border-t border-zinc-200 dark:border-zinc-800 text-sm text-zinc-500">
+        <Link href="/researchers/all" className="hover:text-zinc-900 dark:hover:text-zinc-100">
+          ← Full researcher corpus
         </Link>
       </div>
     </div>
