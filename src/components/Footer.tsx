@@ -56,6 +56,7 @@ const COLUMNS = [
     heading: "About",
     links: [
       { href: "/about", label: "About" },
+      { href: "/methodology", label: "Methodology" },
       { href: "/credits", label: "Photo credits" },
     ],
   },
