@@ -1,0 +1,412 @@
+{
+  "generatedAt": "2026-12-23T13:27:24.608Z",
+  "researchersTotal": 18289,
+  "withOpenAlexId": 18228,
+  "updated": 13602,
+  "unchanged": 4626,
+  "noPaperMatched": 0,
+  "wasUndefined": 181,
+  "gainedByMerge": 132,
+  "gainedSample": [
+    {
+      "slug": "oliver-pusch",
+      "name": "Oliver Pusch",
+      "before": null,
+      "after": 8,
+      "journalPapers": 1,
+      "topicPapers": 8
+    },
+    {
+      "slug": "marcelo-mori",
+      "name": "Marcelo Mori",
+      "before": null,
+      "after": 26,
+      "journalPapers": 3,
+      "topicPapers": 25
+    },
+    {
+      "slug": "fernanda-marques-da-cunha",
+      "name": "Fernanda Marques da Cunha",
+      "before": null,
+      "after": 11,
+      "journalPapers": 2,
+      "topicPapers": 11
+    },
+    {
+      "slug": "stefan-taubert",
+      "name": "Stefan Taubert",
+      "before": null,
+      "after": 22,
+      "journalPapers": 1,
+      "topicPapers": 22
+    },
+    {
+      "slug": "karl-riabowol",
+      "name": "Karl Riabowol",
+      "before": null,
+      "after": 7,
+      "journalPapers": 3,
+      "topicPapers": 7
+    },
+    {
+      "slug": "matthew-pamenter",
+      "name": "Matthew Pamenter",
+      "before": null,
+      "after": 11,
+      "journalPapers": 3,
+      "topicPapers": 11
+    },
+    {
+      "slug": "claudio-hetz",
+      "name": "Claudio Hetz",
+      "before": null,
+      "after": 47,
+      "journalPapers": 3,
+      "topicPapers": 47
+    },
+    {
+      "slug": "andrea-calixto",
+      "name": "Andrea Calixto",
+      "before": null,
+      "after": 13,
+      "journalPapers": 0,
+      "topicPapers": 13
+    },
+    {
+      "slug": "christian-gonzalez-billault",
+      "name": "Christian González-Billault",
+      "before": null,
+      "after": 21,
+      "journalPapers": 3,
+      "topicPapers": 20
+    },
+    {
+      "slug": "andrea-slachevsky",
+      "name": "Andrea Slachevsky",
+      "before": null,
+      "after": 35,
+      "journalPapers": 3,
+      "topicPapers": 33
+    },
+    {
+      "slug": "felipe-court",
+      "name": "Felipe Court",
+      "before": null,
+      "after": 18,
+      "journalPapers": 2,
+      "topicPapers": 18
+    },
+    {
+      "slug": "ying-liu",
+      "name": "Ying Liu",
+      "before": null,
+      "after": 14,
+      "journalPapers": 4,
+      "topicPapers": 10
+    },
+    {
+      "slug": "philipp-khaitovich",
+      "name": "Philipp Khaitovich",
+      "before": null,
+      "after": 9,
+      "journalPapers": 1,
+      "topicPapers": 9
+    },
+    {
+      "slug": "martin-reichard",
+      "name": "Martin Reichard",
+      "before": null,
+      "after": 20,
+      "journalPapers": 2,
+      "topicPapers": 20
+    },
+    {
+      "slug": "simon-holst-bekker-jensen",
+      "name": "Simon Holst Bekker-Jensen",
+      "before": null,
+      "after": 10,
+      "journalPapers": 2,
+      "topicPapers": 9
+    },
+    {
+      "slug": "ian-david-hickson",
+      "name": "Ian David Hickson",
+      "before": null,
+      "after": 18,
+      "journalPapers": 0,
+      "topicPapers": 18
+    },
+    {
+      "slug": "pekka-katajisto",
+      "name": "Pekka Katajisto",
+      "before": null,
+      "after": 15,
+      "journalPapers": 2,
+      "topicPapers": 15
+    },
+    {
+      "slug": "hugo-aguilaniu",
+      "name": "Hugo Aguilaniu",
+      "before": null,
+      "after": 11,
+      "journalPapers": 3,
+      "topicPapers": 11
+    },
+    {
+      "slug": "oliver-bischof",
+      "name": "Oliver Bischof",
+      "before": null,
+      "after": 23,
+      "journalPapers": 1,
+      "topicPapers": 23
+    },
+    {
+      "slug": "capucine-trollet",
+      "name": "Capucine Trollet",
+      "before": null,
+      "after": 5,
+      "journalPapers": 1,
+      "topicPapers": 4
+    },
+    {
+      "slug": "vincent-mouly",
+      "name": "Vincent Mouly",
+      "before": null,
+      "after": 15,
+      "journalPapers": 1,
+      "topicPapers": 14
+    },
+    {
+      "slug": "gillian-butler-browne",
+      "name": "Gillian Butler-Browne",
+      "before": null,
+      "after": 22,
+      "journalPapers": 4,
+      "topicPapers": 20
+    },
+    {
+      "slug": "gilles-charvin",
+      "name": "Gilles Charvin",
+      "before": null,
+      "after": 23,
+      "journalPapers": 0,
+      "topicPapers": 23
+    },
+    {
+      "slug": "dario-valenzano",
+      "name": "Dario Valenzano",
+      "before": null,
+      "after": 43,
+      "journalPapers": 4,
+      "topicPapers": 43
+    },
+    {
+      "slug": "della-david",
+      "name": "Della David",
+      "before": null,
+      "after": 13,
+      "journalPapers": 1,
+      "topicPapers": 13
+    },
+    {
+      "slug": "shahaf-peleg",
+      "name": "Shahaf Peleg",
+      "before": null,
+      "after": 20,
+      "journalPapers": 3,
+      "topicPapers": 20
+    },
+    {
+      "slug": "thorsten-hoppe",
+      "name": "Thorsten Hoppe",
+      "before": null,
+      "after": 49,
+      "journalPapers": 4,
+      "topicPapers": 49
+    },
+    {
+      "slug": "christoph-englert",
+      "name": "Christoph Englert",
+      "before": null,
+      "after": 14,
+      "journalPapers": 3,
+      "topicPapers": 13
+    },
+    {
+      "slug": "maria-ermolaeva",
+      "name": "Maria Ermolaeva",
+      "before": null,
+      "after": 11,
+      "journalPapers": 3,
+      "topicPapers": 11
+    },
+    {
+      "slug": "steve-hoffmann",
+      "name": "Steve Hoffmann",
+      "before": null,
+      "after": 11,
+      "journalPapers": 1,
+      "topicPapers": 11
+    },
+    {
+      "slug": "francesco-neri",
+      "name": "Francesco Neri",
+      "before": null,
+      "after": 19,
+      "journalPapers": 3,
+      "topicPapers": 18
+    },
+    {
+      "slug": "julia-von-maltzahn",
+      "name": "Julia von Maltzahn",
+      "before": null,
+      "after": 8,
+      "journalPapers": 2,
+      "topicPapers": 7
+    },
+    {
+      "slug": "james-bruce-stewart",
+      "name": "James Bruce Stewart",
+      "before": null,
+      "after": 13,
+      "journalPapers": 0,
+      "topicPapers": 13
+    },
+    {
+      "slug": "james-adjaye",
+      "name": "James Adjaye",
+      "before": null,
+      "after": 10,
+      "journalPapers": 1,
+      "topicPapers": 10
+    },
+    {
+      "slug": "manja-marz",
+      "name": "Manja Marz",
+      "before": null,
+      "after": 5,
+      "journalPapers": 2,
+      "topicPapers": 5
+    },
+    {
+      "slug": "ralf-baumeister",
+      "name": "Ralf Baumeister",
+      "before": null,
+      "after": 14,
+      "journalPapers": 0,
+      "topicPapers": 14
+    },
+    {
+      "slug": "holger-bierhoff",
+      "name": "Holger Bierhoff",
+      "before": null,
+      "after": 5,
+      "journalPapers": 1,
+      "topicPapers": 5
+    },
+    {
+      "slug": "heinrich-jasper",
+      "name": "Heinrich Jasper",
+      "before": null,
+      "after": 49,
+      "journalPapers": 4,
+      "topicPapers": 48
+    },
+    {
+      "slug": "reinier-boon",
+      "name": "Reinier Boon",
+      "before": null,
+      "after": 16,
+      "journalPapers": 0,
+      "topicPapers": 16
+    },
+    {
+      "slug": "celia-martinez-jimenez",
+      "name": "Celia P. Martinez-Jimenez",
+      "before": null,
+      "after": 5,
+      "journalPapers": 0,
+      "topicPapers": 5
+    },
+    {
+      "slug": "leo-kurian",
+      "name": "Leo Kurian",
+      "before": null,
+      "after": 6,
+      "journalPapers": 0,
+      "topicPapers": 6
+    },
+    {
+      "slug": "george-garinis",
+      "name": "George A. Garinis",
+      "before": null,
+      "after": 19,
+      "journalPapers": 2,
+      "topicPapers": 17
+    },
+    {
+      "slug": "orsolya-kapuy",
+      "name": "Orsolya Kapuy",
+      "before": null,
+      "after": 17,
+      "journalPapers": 0,
+      "topicPapers": 17
+    },
+    {
+      "slug": "csaba-soti",
+      "name": "Csaba Sőti",
+      "before": null,
+      "after": 12,
+      "journalPapers": 1,
+      "topicPapers": 12
+    },
+    {
+      "slug": "arnab-mukhopadhyay",
+      "name": "Arnab Mukhopadhyay",
+      "before": null,
+      "after": 20,
+      "journalPapers": 3,
+      "topicPapers": 20
+    },
+    {
+      "slug": "daman-saluja",
+      "name": "Daman Saluja",
+      "before": null,
+      "after": 9,
+      "journalPapers": 2,
+      "topicPapers": 9
+    },
+    {
+      "slug": "ehud-cohen",
+      "name": "Ehud Cohen",
+      "before": null,
+      "after": 16,
+      "journalPapers": 3,
+      "topicPapers": 16
+    },
+    {
+      "slug": "michael-klutstein",
+      "name": "Michael Klutstein",
+      "before": null,
+      "after": 5,
+      "journalPapers": 3,
+      "topicPapers": 3
+    },
+    {
+      "slug": "raffaella-di-micco",
+      "name": "Raffaella Di Micco",
+      "before": null,
+      "after": 14,
+      "journalPapers": 2,
+      "topicPapers": 14
+    },
+    {
+      "slug": "eisuke-nishida",
+      "name": "Eisuke Nishida",
+      "before": null,
+      "after": 20,
+      "journalPapers": 3,
+      "topicPapers": 20
+    }
+  ]
+}

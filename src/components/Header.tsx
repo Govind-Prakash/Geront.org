@@ -7,6 +7,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 
 const PRIMARY = [
   { href: "/researchers", label: "Researchers" },
+  { href: "/rank", label: "Rank" },
   { href: "/institutes", label: "Institutes" },
   { href: "/conferences", label: "Conferences" },
 ];

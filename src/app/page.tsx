@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import Link from "next/link";
 import { WorldMap } from "@/components/WorldMap";
 import { UpcomingConferencesClient } from "./UpcomingConferencesClient";
@@ -18,6 +20,17 @@ import { DIAGNOSTICS } from "@/data/diagnostics";
 import { JOURNALS } from "@/data/journals";
 import { OPPORTUNITIES } from "@/data/opportunities";
 import { buildSearchIndex } from "@/lib/search-index";
+
+// Read extended count at build time — direct JSON import crashes the TS
+// checker trying to infer a 177k-record literal type.
+const EXTENDED_RESEARCHER_COUNT = (
+  JSON.parse(
+    fs.readFileSync(
+      path.join(process.cwd(), "src/data/researchers-extended.json"),
+      "utf8"
+    )
+  ) as unknown[]
+).length;
 
 type Section = {
   href: string;
@@ -65,8 +78,9 @@ const SECTIONS: Section[] = [
 
 export default function Home() {
   const stats: [string, number][] = [
-    ["researchers", RESEARCHERS.length],
-    ["labs", LABS.length],
+    ["total aging researchers", RESEARCHERS.length + EXTENDED_RESEARCHER_COUNT],
+    ["featured researchers", RESEARCHERS.length],
+    ["featured researcher labs", LABS.length],
     ["institutes", INSTITUTES.length],
     ["companies", COMPANIES.length],
     ["investors", INVESTORS.length],
