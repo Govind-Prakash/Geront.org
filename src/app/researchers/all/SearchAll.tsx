@@ -57,8 +57,13 @@ export function SearchAll() {
         className="w-full rounded-md border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 px-4 py-2.5 text-sm placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/40 focus:border-emerald-500"
       />
 
-      <div className="mt-3 text-xs text-zinc-500 tabular-nums h-4">
-        {loading && "Searching…"}
+      <div className="mt-3 text-xs text-zinc-500 tabular-nums h-4 flex items-center gap-2">
+        {loading && (
+          <>
+            <Spinner />
+            <span>Searching 195k researchers…</span>
+          </>
+        )}
         {!loading && !error && data && query.trim() && (
           <>
             {data.total.toLocaleString()} match{data.total === 1 ? "" : "es"}
@@ -95,48 +100,60 @@ export function SearchAll() {
   );
 }
 
+function Spinner() {
+  return (
+    <svg
+      className="h-3 w-3 animate-spin text-zinc-400"
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      aria-hidden
+    >
+      <circle
+        className="opacity-25"
+        cx="12"
+        cy="12"
+        r="10"
+        stroke="currentColor"
+        strokeWidth="4"
+      />
+      <path
+        className="opacity-75"
+        fill="currentColor"
+        d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
+      />
+    </svg>
+  );
+}
+
 function ResultRow({ r }: { r: Researcher }) {
   const isFeatured = r.tier === "featured";
-  const meta = (
-    <span className="shrink-0 text-xs text-zinc-500 tabular-nums whitespace-nowrap">
-      {r.country}
-      {typeof r.citedBy === "number" && r.citedBy > 0
-        ? ` · ${r.citedBy.toLocaleString()} cites`
-        : ""}
-    </span>
-  );
-  const body = (
-    <div className="min-w-0 flex-1">
-      <span className={`text-sm ${isFeatured ? "font-medium" : ""}`}>
-        {r.name}
-      </span>
-      {r.affiliation && (
-        <span className="ml-2 text-xs text-zinc-500">{r.affiliation}</span>
-      )}
-      {!isFeatured && (
-        <span className="ml-2 text-[10px] uppercase tracking-[0.15em] text-zinc-400">
-          extended
-        </span>
-      )}
-    </div>
-  );
-  if (isFeatured) {
-    return (
-      <li>
-        <Link
-          href={`/researchers/${r.slug}`}
-          className="flex items-baseline justify-between gap-4 py-3 px-3 -mx-3 rounded hover:bg-zinc-50 dark:hover:bg-zinc-900/60"
-        >
-          {body}
-          {meta}
-        </Link>
-      </li>
-    );
-  }
   return (
-    <li className="flex items-baseline justify-between gap-4 py-3">
-      {body}
-      {meta}
+    <li>
+      <Link
+        href={`/researchers/${r.slug}`}
+        className="flex items-baseline justify-between gap-4 py-3 px-3 -mx-3 rounded hover:bg-zinc-50 dark:hover:bg-zinc-900/60"
+      >
+        <div className="min-w-0 flex-1">
+          <span className={`text-sm ${isFeatured ? "font-medium" : ""}`}>
+            {r.name}
+          </span>
+          {r.affiliation && (
+            <span className="ml-2 text-xs text-zinc-500">{r.affiliation}</span>
+          )}
+          {!isFeatured && (
+            <span className="ml-2 text-[10px] uppercase tracking-[0.15em] text-zinc-400">
+              extended
+            </span>
+          )}
+        </div>
+        <span className="shrink-0 text-xs text-zinc-500 tabular-nums whitespace-nowrap">
+          {r.country}
+          {typeof r.citedBy === "number" && r.citedBy > 0
+            ? ` · ${r.citedBy.toLocaleString()} cites`
+            : ""}
+        </span>
+      </Link>
     </li>
   );
 }
