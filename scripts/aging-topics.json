@@ -2,11 +2,9 @@
   "topics": [
     { "id": "T10676", "name": "Genetics, Aging, and Longevity in Model Organisms" },
     { "id": "T10937", "name": "Telomeres, Telomerase, and Senescence" },
-    { "id": "T11265", "name": "Aging and Gerontology Research" },
     { "id": "T11051", "name": "Sirtuins and Resveratrol in Medicine" },
     { "id": "T10587", "name": "Autophagy in Disease and Therapy" },
-    { "id": "T10397", "name": "Nutrition and Health in Aging" },
-    { "id": "T12811", "name": "Aging, Health, and Disability" }
+    { "id": "T10397", "name": "Nutrition and Health in Aging" }
   ],
-  "note": "Hand-picked from top topics assigned by OpenAlex to papers in our 13 aging journals. Excludes T10009 Dementia (338k, mostly clinical neurology), T13695 Elder Care Social Issues (190k, social sciences), T10992 Forensic Anthropology (unrelated age-estimation). Trade-off: T10397 Nutrition and T12811 Aging/Health/Disability add noise but catch major geroscience clinical work."
+  "note": "Scope narrowed to biogerontology (2026-12, S2b cut). Removed T12811 Aging/Health/Disability and T11265 Aging/Gerontology Research — both populated primarily with social, policy, caregiver, and positive-psychology aging research, not biology. Also removed J Gerontology Series B from journals (social sciences arm). T10397 Nutrition kept because it captures sarcopenia and frailty biology (Cederholm, Landi, ESPEN sarcopenia consensus) despite also carrying clinical-nutrition papers. Archived crawl files preserved in scripts/archive/ for future resurrection into a possible social-gerontology product."
 }

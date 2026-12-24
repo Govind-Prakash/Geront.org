@@ -28,6 +28,11 @@ export type Researcher = {
   deathSource?: string; // URL where we verified the death date
   institutionId?: string;
   institutionName?: string;
+  // Full list of current OpenAlex affiliations (last_known_institutions).
+  // Joint appointments / dual-lab PIs have >1 entry. institutionId/Name
+  // mirror the first entry for back-compat.
+  institutionIds?: string[];
+  institutionNames?: string[];
   focusTopicId?: string;
   focusTopicLabel?: string;
   niches?: string[];

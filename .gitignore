@@ -51,3 +51,8 @@ scripts/aging-works-by-topic/
 scripts/candidate-institutes-nih.json
 scripts/candidate-institutes-wikidata.json
 scripts/enrichment.json
+
+# Archived crawl JSONL files moved out of repo to /Users/govindprakash/SAAS/Geront/_archive_crawls/
+# (GitHub 100MB per-file limit; still available locally for future resurrection)
+scripts/archive/
+

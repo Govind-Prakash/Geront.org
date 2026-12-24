@@ -2,9 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
 import { Suspense } from "react";
-import { SectionHeader } from "@/components/SectionHeader";
 import { RESEARCHERS } from "@/data/researchers";
 import { ResearchersSearch } from "./ResearchersSearch";
+import { TopResearchersStack } from "./TopResearchersStack";
 
 // Read extended count at build time (file-size-only would drift; parse is
 // one-off during SSG). Direct `import` of this 177k-record JSON crashes
@@ -27,12 +27,35 @@ export default function Page() {
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
-      <SectionHeader
-        eyebrow="People"
-        title="Biogerontologists"
-        description="Researchers publishing in dedicated aging journals. Default view shows all researchers. Toggle to “PIs” to filter down to principal investigators. Search by name, country, focus, affiliation, or model organism."
-        count={`${pis.toLocaleString()} PIs · ${RESEARCHERS.length.toLocaleString()} total · ${countries.length} countries`}
-      />
+      <header className="border-b border-zinc-200 dark:border-zinc-800 pb-6">
+        <div className="flex items-baseline justify-between gap-6">
+          <p className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500">
+            People
+          </p>
+          <Link
+            href="/"
+            className="text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"
+          >
+            ← Home
+          </Link>
+        </div>
+        <div className="mt-2 flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-4">
+          <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight">
+            Biogerontologists
+          </h1>
+          <TopResearchersStack />
+        </div>
+        <div className="mt-3 flex items-baseline justify-between gap-6">
+          <p className="hidden sm:block max-w-2xl text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">
+            Researchers publishing in dedicated aging journals. Default view shows all researchers.
+            Toggle to &ldquo;PIs&rdquo; to filter down to principal investigators. Search by name,
+            country, focus, affiliation, or model organism.
+          </p>
+          <span className="shrink-0 text-sm text-zinc-500 tabular-nums">
+            {`${pis.toLocaleString()} PIs · ${RESEARCHERS.length.toLocaleString()} total · ${countries.length} countries`}
+          </span>
+        </div>
+      </header>
 
       <div className="mt-4 text-xs text-zinc-500">
         Can&rsquo;t find someone?{" "}

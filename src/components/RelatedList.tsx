@@ -35,23 +35,17 @@ export function RelatedList({
   variant?: "list" | "grid";
 }) {
   const displayCount = totalCount ?? items.length;
+  const showSeeAll =
+    items.length > 0 && seeAllHref && displayCount > items.length;
   return (
     <section>
-      <div className="flex items-baseline justify-between mb-3">
+      <div className="mb-3">
         <h2 className="text-sm font-medium tracking-tight flex items-baseline gap-2">
           {title}
           <span className="text-xs text-zinc-500 tabular-nums">
             {displayCount.toLocaleString()}
           </span>
         </h2>
-        {items.length > 0 && seeAllHref && displayCount > items.length && (
-          <Link
-            href={seeAllHref}
-            className="text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"
-          >
-            {seeAllLabel ?? `See all ${displayCount.toLocaleString()} →`}
-          </Link>
-        )}
       </div>
 
       {items.length === 0 ? (
@@ -109,6 +103,17 @@ export function RelatedList({
             );
           })}
         </ul>
+      )}
+
+      {showSeeAll && (
+        <div className="mt-3">
+          <Link
+            href={seeAllHref!}
+            className="text-xs text-zinc-500 hover:text-emerald-600 dark:hover:text-emerald-400"
+          >
+            {seeAllLabel ?? `See all ${displayCount.toLocaleString()} →`}
+          </Link>
+        </div>
       )}
     </section>
   );

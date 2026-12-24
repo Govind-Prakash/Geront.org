@@ -11,7 +11,6 @@ import {
   matchResearchersByAffiliation,
   matchLabsByInstitute,
   sortByPubs,
-  topN,
 } from "@/lib/matching";
 
 export function generateStaticParams() {
@@ -27,8 +26,6 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   };
 }
 
-const TOP_N = 20;
-
 export default async function Page({ params }: PageProps<"/institutes/[slug]">) {
   const { slug } = await params;
   const institute = INSTITUTES.find((i) => i.slug === slug);
@@ -39,8 +36,6 @@ export default async function Page({ params }: PageProps<"/institutes/[slug]">) 
   const conferences = UPCOMING_CONFERENCES.filter(
     (c) => c.city.toLowerCase() === institute.city.toLowerCase()
   );
-
-  const researchersTop = topN(researchers, TOP_N);
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
@@ -60,7 +55,7 @@ export default async function Page({ params }: PageProps<"/institutes/[slug]">) 
           <RelatedList
             title="Affiliated researchers"
             category="people"
-            items={researchersTop.map<RelatedItem>((r) => ({
+            items={researchers.map<RelatedItem>((r) => ({
               href: `/researchers/${r.slug}`,
               title: r.name,
               meta: [r.focus, r.pubCount ? `${r.pubCount} pubs` : null]
@@ -68,12 +63,6 @@ export default async function Page({ params }: PageProps<"/institutes/[slug]">) 
                 .join(" · "),
               badge: r.citedBy ? `${r.citedBy.toLocaleString()} cites` : undefined,
             }))}
-            seeAllHref={`/researchers?institute=${encodeURIComponent(institute.name)}`}
-            seeAllLabel={
-              researchers.length > TOP_N
-                ? `See all ${researchers.length} →`
-                : "Open directory →"
-            }
             emptyNote={`No researchers currently matched to ${institute.name}.`}
           />
 

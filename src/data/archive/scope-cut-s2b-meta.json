@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-23T17:23:22.138Z",
+  "scenario": "S2b",
+  "cutJournals": [
+    "S2735447094"
+  ],
+  "cutTopics": [
+    "T12811",
+    "T11265"
+  ],
+  "featuredRemoved": 1976,
+  "extendedRemoved": 23910,
+  "rationale": "Scope narrowed to biogerontology (biology of aging). Removed pure social, clinical policy, and positive-psychology aging researchers whose entire footprint was in the cut sources."
+}

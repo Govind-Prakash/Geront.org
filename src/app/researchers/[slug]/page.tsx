@@ -11,11 +11,11 @@ import { LABS } from "@/data/labs";
 import { TOPICS } from "@/data/topics";
 import { getPublications } from "@/lib/publications";
 import { PublicationsTabs, type Work } from "./PublicationsTabs";
+import { CoResearchersList } from "./CoResearchersList";
 import {
   findInstituteForResearcher,
   matchResearchersByAffiliation,
   sortByPubs,
-  topN,
 } from "@/lib/matching";
 
 // Extended tier is loaded LAZILY on first miss in featured. At build
@@ -104,26 +104,36 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
     return synonyms.some((s) => researcher.focus.toLowerCase().includes(s));
   });
 
-  // Co-researchers at same institution — use canonical OpenAlex institutionId
-  // for exact matching (eliminates "UCLA vs USC vs UC Davis" false positives
-  // the old fuzzy-affiliation matcher produced).
-  const coResearchers = researcher.institutionId
-    ? topN(
-        sortByPubs(
-          RESEARCHERS.filter(
-            (r) => r.institutionId === researcher.institutionId && r.slug !== researcher.slug
-          )
-        ),
-        5
-      )
-    : institute
-    ? topN(
-        sortByPubs(matchResearchersByAffiliation(institute, RESEARCHERS)).filter(
+  // Co-researchers: intersection of OpenAlex current affiliations
+  // (last_known_institutions). Two researchers who share ANY current
+  // institution are co-researchers. Handles joint appointments like
+  // Mark Mattson (Johns Hopkins + NIA) who used to show up under only
+  // one of his two labs under the single-institutionId scheme.
+  const myInstitutions = new Set(
+    researcher.institutionIds?.length
+      ? researcher.institutionIds
+      : researcher.institutionId
+      ? [researcher.institutionId]
+      : []
+  );
+  const coResearchersAll =
+    myInstitutions.size > 0
+      ? sortByPubs(
+          RESEARCHERS.filter((r) => {
+            if (r.slug === researcher.slug) return false;
+            const theirIds = r.institutionIds?.length
+              ? r.institutionIds
+              : r.institutionId
+              ? [r.institutionId]
+              : [];
+            return theirIds.some((id) => myInstitutions.has(id));
+          })
+        )
+      : institute
+      ? sortByPubs(matchResearchersByAffiliation(institute, RESEARCHERS)).filter(
           (r) => r.slug !== researcher.slug
-        ),
-        5
-      )
-    : [];
+        )
+      : [];
 
   const externalLinks = [
     ...(researcher.website
@@ -177,7 +187,14 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
       <EntityHero
         eyebrow={researcher.deceased ? "Researcher · People · In memoriam" : "Researcher · People"}
         title={researcher.name}
-        subtitle={[researcher.affiliation, researcher.country].filter(Boolean).join(" · ")}
+        subtitle={[
+          researcher.institutionNames && researcher.institutionNames.length > 0
+            ? researcher.institutionNames.slice(0, 3).join(" · ")
+            : researcher.affiliation,
+          researcher.country,
+        ]
+          .filter(Boolean)
+          .join(" · ")}
         avatar={<Avatar name={researcher.name} photo={researcher.photo} size={88} />}
         stats={[
           ...(typeof researcher.totalWorks === "number"
@@ -319,16 +336,19 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
             </div>
           )}
 
-          <RelatedList
-            title="Co-researchers (same institute)"
-            category="people"
-            items={coResearchers.map<RelatedItem>((r) => ({
-              href: `/researchers/${r.slug}`,
-              title: r.name,
-              meta: r.focus,
+          <CoResearchersList
+            items={coResearchersAll.map((r) => ({
+              slug: r.slug,
+              name: r.name,
+              focus: r.focus,
             }))}
+            totalCount={coResearchersAll.length}
+            instituteHref={institute ? `/institutes/${institute.slug}` : undefined}
+            instituteName={
+              institute ? institute.name : researcher.institutionName
+            }
             emptyNote={
-              institute
+              researcher.institutionId || institute
                 ? "No other matched researchers at this institute in the curated set yet."
                 : "No institute matched — co-researchers come online once affiliation is detected."
             }
@@ -418,7 +438,7 @@ function renderExtendedProfile(researcher: Researcher) {
           directly from OpenAlex; we haven&rsquo;t added a bio, verified an
           institutional affiliation, or compiled a publications list.{" "}
           <Link
-            href="/methodology#tiers"
+            href="/methodology/selection#tiers"
             className="underline underline-offset-2 hover:text-zinc-900 dark:hover:text-zinc-100"
           >
             How tiers work →

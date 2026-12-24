@@ -13,7 +13,19 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const RESEARCHERS = path.join(ROOT, "src/data/researchers-data.json");
-const PUBS = path.join(ROOT, "src/data/publications.json");
+const PUBS_DIR = path.join(ROOT, "src/data/publications");
+
+// Publications live in 27 per-letter shards (a.json ... z.json + _.json).
+// Load them once, merge into a single slug → WorkEntry map.
+async function loadAllPubs() {
+  const files = (await fs.readdir(PUBS_DIR)).filter((f) => f.endsWith(".json"));
+  const merged = {};
+  for (const f of files) {
+    const shard = JSON.parse(await fs.readFile(path.join(PUBS_DIR, f), "utf8"));
+    Object.assign(merged, shard);
+  }
+  return merged;
+}
 
 const NICHES = [
   { name: "Senescence", re: /\b(senescen|SASP|senolytic|p16\s*INK4|p21\s*CIP)/i },
@@ -31,6 +43,11 @@ const NICHES = [
   { name: "Inflammaging", re: /\b(inflammaging|chronic\s*inflammation|NLRP3|inflammasome|aging[-\s]?associated\s*inflammation)/i },
   { name: "Proteostasis", re: /\b(proteostasis|protein\s*quality|heat\s*shock|unfolded\s*protein|protein\s*homeostasis|chaperone)/i },
   { name: "Sirtuins", re: /\b(SIRT[1-7]|sirtuin|resveratrol|NAD[-\s]?dependent\s*deacet)/i },
+  // Reproductive aging — ovarian/oocyte decline, menopause biology, follicular depletion.
+  // Deliberately NOT matching "ovariectom" (used broadly in cardio/bone-density aging studies,
+  // would false-positive). Deliberately NOT matching "fertility" alone (too noisy — includes
+  // IVF clinical work + non-biology uses).
+  { name: "Reproductive aging", re: /\b(ovar(?:y|ian|ies)|oocyte|folliculogenesis|menopaus|perimenopaus|granulosa\s*cell|reproductive\s*(?:aging|lifespan|senescence)|ovarian\s*(?:reserve|senescen))/i },
 ];
 
 const MIN_HITS = 3;
@@ -39,7 +56,7 @@ const MAX_TAGS = 3;
 async function main() {
   console.log("Loading…");
   const researchers = JSON.parse(await fs.readFile(RESEARCHERS, "utf8"));
-  const pubs = JSON.parse(await fs.readFile(PUBS, "utf8"));
+  const pubs = await loadAllPubs();
 
   let tagged = 0;
   let untagged = 0;

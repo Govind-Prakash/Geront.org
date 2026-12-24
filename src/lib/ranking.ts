@@ -1,32 +1,36 @@
 import { RESEARCHERS, type Researcher } from "@/data/researchers";
+import timeScores from "@/data/researcher-time-scores.json";
 
 export type RankedResearcher = Researcher & {
   score: number;
+  secondary: number; // e.g. paper count for the window
   rank: number;
   countryRank: number;
 };
 
+export type RankView = "lifetime" | "5y" | "2025" | "memoriam";
+
+type TimeScore = {
+  score5y: number;
+  paperCount5y: number;
+  score2025: number;
+  paperCount2025: number;
+};
+
+const TIME: Record<string, TimeScore> = timeScores as Record<string, TimeScore>;
+
 /**
- * v1 proxy score — computed from aggregate fields we have today
- * (no per-paper data, no author position, no FWCI).
- *
+ * Lifetime v1 proxy:
  *   score = citedBy × (agingPaperCount / pubCount)
- *
- * Reads as: "if the researcher's citations were distributed evenly
- * across their papers, how many citations would their aging subset
- * have attracted." Rewards both citation success and aging focus.
- *
- * This is NOT the final formula. See /methodology#rank-formula for
- * the target design. Will be replaced once per-paper enrichment
- * (author position, per-paper cites, journal, year) lands.
+ * No per-paper author position / IF / year weighting yet; see
+ * /methodology/ranking#rank-v1 for the target formula.
  */
 export function v1Score(r: Researcher): number {
   const cites = r.citedBy ?? 0;
   const agingPapers = r.agingPaperCount ?? 0;
   const pubs = r.pubCount ?? r.totalWorks ?? 0;
   if (cites <= 0 || agingPapers <= 0 || pubs <= 0) return 0;
-  const agingShare = Math.min(1, agingPapers / pubs);
-  return Math.round(cites * agingShare);
+  return Math.round(cites * Math.min(1, agingPapers / pubs));
 }
 
 function assignRanks(list: RankedResearcher[]): RankedResearcher[] {
@@ -42,17 +46,52 @@ function assignRanks(list: RankedResearcher[]): RankedResearcher[] {
   return list;
 }
 
-export function buildLifetimeRanking(): RankedResearcher[] {
-  const scored: RankedResearcher[] = RESEARCHERS.filter((r) => !r.deceased)
-    .map((r) => ({ ...r, score: v1Score(r), rank: 0, countryRank: 0 }))
+function build(
+  scoreFn: (r: Researcher) => number,
+  secondaryFn: (r: Researcher) => number,
+  includeDeceased: boolean
+): RankedResearcher[] {
+  const scored: RankedResearcher[] = RESEARCHERS.filter((r) =>
+    includeDeceased ? r.deceased : !r.deceased
+  )
+    .map((r) => ({
+      ...r,
+      score: scoreFn(r),
+      secondary: secondaryFn(r),
+      rank: 0,
+      countryRank: 0,
+    }))
     .filter((r) => r.score > 0)
-    .sort((a, b) => b.score - a.score);
+    .sort((a, b) => b.score - a.score || b.secondary - a.secondary);
   return assignRanks(scored);
 }
 
-export function buildMemoriam(): RankedResearcher[] {
-  const scored: RankedResearcher[] = RESEARCHERS.filter((r) => r.deceased)
-    .map((r) => ({ ...r, score: v1Score(r), rank: 0, countryRank: 0 }))
-    .sort((a, b) => b.score - a.score);
-  return assignRanks(scored);
+export function buildRanking(view: RankView): RankedResearcher[] {
+  switch (view) {
+    case "5y":
+      return build(
+        (r) => TIME[r.slug]?.score5y ?? 0,
+        (r) => TIME[r.slug]?.paperCount5y ?? 0,
+        false
+      );
+    case "2025":
+      return build(
+        (r) => TIME[r.slug]?.score2025 ?? 0,
+        (r) => TIME[r.slug]?.paperCount2025 ?? 0,
+        false
+      );
+    case "memoriam":
+      return build(
+        (r) => v1Score(r),
+        (r) => r.agingPaperCount ?? 0,
+        true
+      );
+    case "lifetime":
+    default:
+      return build(
+        (r) => v1Score(r),
+        (r) => r.agingPaperCount ?? 0,
+        false
+      );
+  }
 }
