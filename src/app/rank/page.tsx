@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import { buildRanking, type RankView } from "@/lib/ranking";
 import { RankTable } from "./RankTable";
 import { RankTop3 } from "./RankTop3";
@@ -54,8 +55,26 @@ function viewFrom(sp: SP): RankView {
   return "lifetime";
 }
 
-export default async function Page({ searchParams }: { searchParams: Promise<SP> }) {
-  const sp = await searchParams;
+// Page is a static shell + a Suspense boundary. Next 16 cacheComponents
+// requires any searchParams access to live behind Suspense so the shell
+// can be prerendered while the view-dependent body resolves at request
+// time.
+export default function Page({ searchParams }: { searchParams: Promise<SP> }) {
+  return (
+    <div className="mx-auto max-w-6xl px-6 py-12">
+      <Suspense fallback={<RankSkeleton />}>
+        <RankBody searchParamsPromise={searchParams} />
+      </Suspense>
+    </div>
+  );
+}
+
+async function RankBody({
+  searchParamsPromise,
+}: {
+  searchParamsPromise: Promise<SP>;
+}) {
+  const sp = await searchParamsPromise;
   const view = viewFrom(sp);
   const cfg = VIEWS.find((v) => v.key === view)!;
   const ranked = buildRanking(view);
@@ -70,7 +89,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<SP>
     .map(([name, count]) => ({ name, count }));
 
   return (
-    <div className="mx-auto max-w-6xl px-6 py-12">
+    <>
       <header className="border-b border-zinc-200 pb-6 dark:border-zinc-800">
         <div className="flex items-baseline justify-between gap-6">
           <p className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500">
@@ -131,6 +150,41 @@ export default async function Page({ searchParams }: { searchParams: Promise<SP>
           secondaryLabel={cfg.secondaryLabel}
         />
       </section>
+    </>
+  );
+}
+
+function RankSkeleton() {
+  return (
+    <div className="animate-pulse">
+      <div className="border-b border-zinc-200 pb-6 dark:border-zinc-800">
+        <div className="flex items-baseline justify-between gap-6">
+          <div className="h-3 w-24 rounded bg-zinc-200 dark:bg-zinc-800" />
+          <div className="h-3 w-12 rounded bg-zinc-200 dark:bg-zinc-800" />
+        </div>
+        <div className="mt-2 flex items-center justify-between gap-4">
+          <div className="h-8 w-20 rounded bg-zinc-200 dark:bg-zinc-800" />
+          <div className="flex -space-x-3">
+            {[0, 1, 2].map((i) => (
+              <div
+                key={i}
+                className="h-12 w-12 rounded-xl bg-zinc-200 ring-1 ring-white dark:bg-zinc-800 dark:ring-zinc-900"
+              />
+            ))}
+          </div>
+        </div>
+        <div className="mt-3 h-3 w-96 rounded bg-zinc-200 dark:bg-zinc-800" />
+      </div>
+      <div className="mt-6 flex gap-6 border-b border-zinc-200 py-3 dark:border-zinc-800">
+        {[0, 1, 2, 3].map((i) => (
+          <div key={i} className="h-3 w-16 rounded bg-zinc-200 dark:bg-zinc-800" />
+        ))}
+      </div>
+      <div className="mt-6 space-y-2">
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => (
+          <div key={i} className="h-10 rounded bg-zinc-200 dark:bg-zinc-800" />
+        ))}
+      </div>
     </div>
   );
 }
