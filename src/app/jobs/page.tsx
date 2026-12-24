@@ -1,6 +1,6 @@
 import { SectionHeader } from "@/components/SectionHeader";
 import jobsData from "@/data/jobs.json";
-import { JobsExplorer } from "./JobsExplorer";
+import { JobsExplorer, RelativeTime } from "./JobsExplorer";
 
 type Job = {
   id: string;
@@ -42,25 +42,9 @@ const JOB_TYPES = [
   { key: "other", label: "Other" },
 ];
 
-function relativeDays(iso: string | null): string | null {
-  if (!iso) return null;
-  const then = Date.parse(iso);
-  if (isNaN(then)) return null;
-  const days = Math.floor((Date.now() - then) / (1000 * 60 * 60 * 24));
-  if (days < 1) return "today";
-  if (days === 1) return "1 day ago";
-  if (days < 30) return `${days} days ago`;
-  const months = Math.floor(days / 30);
-  if (months === 1) return "1 month ago";
-  if (months < 12) return `${months} months ago`;
-  const years = Math.floor(days / 365);
-  return years === 1 ? "1 year ago" : `${years} years ago`;
-}
-
 export default function Page() {
   const { meta, jobs } = jobsData as JobsFile;
   const companies = new Set(jobs.map((j) => j.companyName)).size;
-  const freshness = relativeDays(meta.fetchedAt);
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
@@ -68,7 +52,12 @@ export default function Page() {
         eyebrow="Open Calls"
         title="Jobs"
         description="PhDs, postdocs, scientist, engineering, and operations roles in aging biology and longevity biotech. Search and filter below. Each listing links to the company's own application page. Academic sources (Euraxess, Nature Careers) and PI matching coming next."
-        count={`${jobs.length} open · ${companies} companies${freshness ? ` · refreshed ${freshness}` : ""}`}
+        count={
+          <>
+            {jobs.length} open · {companies} companies · refreshed{" "}
+            <RelativeTime iso={meta.fetchedAt} />
+          </>
+        }
       />
 
       <JobsExplorer jobs={jobs} types={JOB_TYPES} />

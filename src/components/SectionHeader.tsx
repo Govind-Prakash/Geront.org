@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 
 export function SectionHeader({
   eyebrow,
@@ -9,7 +10,7 @@ export function SectionHeader({
   eyebrow?: string;
   title: string;
   description: string;
-  count?: string;
+  count?: ReactNode;
 }) {
   return (
     <header className="border-b border-zinc-200 dark:border-zinc-800 pb-6">

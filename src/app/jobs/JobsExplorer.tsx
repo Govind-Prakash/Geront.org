@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 
 type Job = {
@@ -30,7 +30,7 @@ const POSTED_WINDOWS: { key: string; label: string; days: number | null }[] = [
   { key: "90d", label: "Last 90 days", days: 90 },
 ];
 
-function relativeDays(iso: string | null): string | null {
+function computeRelative(iso: string | null): string | null {
   if (!iso) return null;
   const then = Date.parse(iso);
   if (isNaN(then)) return null;
@@ -43,6 +43,17 @@ function relativeDays(iso: string | null): string | null {
   if (months < 12) return `${months} months ago`;
   const years = Math.floor(days / 365);
   return years === 1 ? "1 year ago" : `${years} years ago`;
+}
+
+// Client-only relative time. Next 16 with cacheComponents treats Date.now()
+// as unstable during prerender; computing after mount avoids the build error
+// and the SSR/CSR hydration mismatch that would otherwise occur.
+export function RelativeTime({ iso }: { iso: string | null }) {
+  const [label, setLabel] = useState<string | null>(null);
+  useEffect(() => {
+    setLabel(computeRelative(iso));
+  }, [iso]);
+  return label ? <>{label}</> : null;
 }
 
 export function JobsExplorer({ jobs, types }: Props) {
@@ -323,7 +334,6 @@ const TYPE_LABEL: Record<string, string> = {
 };
 
 function JobRow({ job }: { job: Job }) {
-  const posted = relativeDays(job.postedAt);
   return (
     <li>
       <a
@@ -360,9 +370,9 @@ function JobRow({ job }: { job: Job }) {
               )}
             </div>
           </div>
-          {posted && (
+          {job.postedAt && (
             <div className="shrink-0 text-xs text-zinc-500 tabular-nums">
-              {posted}
+              <RelativeTime iso={job.postedAt} />
             </div>
           )}
         </div>
