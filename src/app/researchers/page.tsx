@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
 import { Suspense } from "react";
-import { RESEARCHERS } from "@/data/researchers";
+import { RESEARCHERS_LIST as RESEARCHERS } from "@/data/researchers-list";
 import { ResearchersSearch } from "./ResearchersSearch";
 import { TopResearchersStack } from "./TopResearchersStack";
 

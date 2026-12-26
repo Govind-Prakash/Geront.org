@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/build-researchers-list.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build:list": "node scripts/build-researchers-list.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

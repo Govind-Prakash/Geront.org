@@ -4,7 +4,10 @@ import Link from "next/link";
 import { useCallback, useMemo, useState } from "react";
 import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import { Combobox, type ComboboxOption } from "@/components/Combobox";
-import { RESEARCHERS, type Researcher } from "@/data/researchers";
+import {
+  RESEARCHERS_LIST as RESEARCHERS,
+  type ResearcherListItem as Researcher,
+} from "@/data/researchers-list";
 import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 import timeScores from "@/data/researcher-time-scores.json";
 

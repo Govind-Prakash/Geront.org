@@ -1,4 +1,7 @@
-import { RESEARCHERS, type Researcher } from "@/data/researchers";
+import {
+  RESEARCHERS_LIST as RESEARCHERS,
+  type ResearcherListItem as Researcher,
+} from "@/data/researchers-list";
 import timeScores from "@/data/researcher-time-scores.json";
 
 export type RankedResearcher = Researcher & {

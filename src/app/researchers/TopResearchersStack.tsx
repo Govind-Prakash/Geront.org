@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { RESEARCHERS, type Researcher } from "@/data/researchers";
+import {
+  RESEARCHERS_LIST as RESEARCHERS,
+  type ResearcherListItem as Researcher,
+} from "@/data/researchers-list";
 
 function v1Score(r: Researcher): number {
   const c = r.citedBy ?? 0;
