@@ -8,7 +8,7 @@
   "theme_color": "#0a0a0a",
   "icons": [
     {
-      "src": "/geront-images/geront.org.png",
+      "src": "/geront-images/geront-g-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
