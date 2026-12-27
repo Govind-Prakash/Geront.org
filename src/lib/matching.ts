@@ -38,44 +38,85 @@ function tokenOverlap(a: string, b: string): number {
 
 // ---------- Researchers → Institute ----------
 
-const AFFILIATION_MATCH_THRESHOLD = 0.5;
-
-export function matchResearchersByAffiliation(
+// Exact OpenAlex ID intersection. A researcher matches if ANY of their
+// OpenAlex current affiliation IDs (institutionIds[], populated from
+// last_known_institutions) is in the institute's canonical ID set.
+//
+// Replaces the previous fuzzy tokenOverlap matcher which produced 30-70%
+// false positives (Buck Institute's page listed NIA + FLI; MIT Glenn
+// Center listed 0 real MIT researchers). The fuzzy approach matched on
+// any shared stem word ("aging", "biology", "max", "planck").
+//
+// Institutes without openAlexIds (sub-centers OpenAlex doesn't model as
+// distinct entities: Harvard Glenn, MIT Glenn, Nathan Shock Centers, UCL
+// Healthy Ageing, etc.) return [] — honest empty state. We deliberately
+// don't fall back to a parent-university ID because that would list
+// every parent-university researcher (the exact problem being fixed).
+export function matchResearchersByInstitute(
   institute: Institute,
   researchers: Researcher[]
 ): Researcher[] {
+  const ids = new Set(institute.openAlexIds ?? []);
+  if (ids.size === 0) return [];
   return researchers.filter((r) => {
-    if (!r.affiliation) return false;
-    return tokenOverlap(r.affiliation, institute.name) >= AFFILIATION_MATCH_THRESHOLD;
+    const rids =
+      r.institutionIds && r.institutionIds.length > 0
+        ? r.institutionIds
+        : r.institutionId
+        ? [r.institutionId]
+        : [];
+    return rids.some((id) => ids.has(id));
   });
 }
 
+// Back-compat alias so existing imports (institutes/[slug] and
+// researchers/[slug] pages) keep working until their next edit.
+export const matchResearchersByAffiliation = matchResearchersByInstitute;
+
 // ---------- Labs → Institute ----------
 
+// Labs still carry an institute-name string, not an OpenAlex ID. Keep
+// token-based matching but switch divisor from min() to max() to cut
+// false positives. Future: add openAlexId to the Lab schema and use
+// exact intersection here too.
 export function matchLabsByInstitute(
   institute: Institute,
   labs: Lab[]
 ): Lab[] {
-  return labs.filter((l) => tokenOverlap(l.institute, institute.name) >= AFFILIATION_MATCH_THRESHOLD);
+  return labs.filter((l) => strictTokenOverlap(l.institute, institute.name) >= 0.6);
+}
+
+function strictTokenOverlap(a: string, b: string): number {
+  const ta = tokenize(a);
+  const tb = tokenize(b);
+  if (!ta.size || !tb.size) return 0;
+  let hits = 0;
+  for (const t of ta) if (tb.has(t)) hits++;
+  return hits / Math.max(ta.size, tb.size);
 }
 
 // ---------- Researchers → Institute (reverse: find the institute for a researcher) ----------
 
+// Finds the first curated institute whose openAlexIds intersects with
+// researcher.institutionIds[]. Used for the "Institute (matched)" sidebar
+// badge on researcher profiles.
 export function findInstituteForResearcher(
   researcher: Researcher,
   institutes: Institute[]
 ): Institute | null {
-  if (!researcher.affiliation) return null;
-  let best: Institute | null = null;
-  let bestScore = 0;
+  const rids =
+    researcher.institutionIds && researcher.institutionIds.length > 0
+      ? researcher.institutionIds
+      : researcher.institutionId
+      ? [researcher.institutionId]
+      : [];
+  if (rids.length === 0) return null;
+  const rset = new Set(rids);
   for (const inst of institutes) {
-    const score = tokenOverlap(researcher.affiliation, inst.name);
-    if (score > bestScore && score >= AFFILIATION_MATCH_THRESHOLD) {
-      best = inst;
-      bestScore = score;
-    }
+    if (!inst.openAlexIds) continue;
+    if (inst.openAlexIds.some((id) => rset.has(id))) return inst;
   }
-  return best;
+  return null;
 }
 
 export function findInstituteForLab(

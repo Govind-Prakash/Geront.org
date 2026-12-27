@@ -8,7 +8,7 @@ import { RESEARCHERS } from "@/data/researchers";
 import { LABS } from "@/data/labs";
 import { UPCOMING_CONFERENCES } from "@/data/conferences";
 import {
-  matchResearchersByAffiliation,
+  matchResearchersByInstitute,
   matchLabsByInstitute,
   sortByPubs,
 } from "@/lib/matching";
@@ -17,8 +17,13 @@ export function generateStaticParams() {
   return INSTITUTES.map((i) => ({ slug: i.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const inst = INSTITUTES.find((i) => i.slug === params.slug);
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const inst = INSTITUTES.find((i) => i.slug === slug);
   if (!inst) return { title: "Institute" };
   return {
     title: inst.name,
@@ -31,11 +36,12 @@ export default async function Page({ params }: PageProps<"/institutes/[slug]">) 
   const institute = INSTITUTES.find((i) => i.slug === slug);
   if (!institute) notFound();
 
-  const researchers = sortByPubs(matchResearchersByAffiliation(institute, RESEARCHERS));
+  const researchers = sortByPubs(matchResearchersByInstitute(institute, RESEARCHERS));
   const labs = matchLabsByInstitute(institute, LABS);
   const conferences = UPCOMING_CONFERENCES.filter(
     (c) => c.city.toLowerCase() === institute.city.toLowerCase()
   );
+  const hasOpenAlexIds = (institute.openAlexIds?.length ?? 0) > 0;
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
@@ -63,7 +69,11 @@ export default async function Page({ params }: PageProps<"/institutes/[slug]">) 
                 .join(" · "),
               badge: r.citedBy ? `${r.citedBy.toLocaleString()} cites` : undefined,
             }))}
-            emptyNote={`No researchers currently matched to ${institute.name}.`}
+            emptyNote={
+              hasOpenAlexIds
+                ? `No researchers in our dataset currently have an active OpenAlex affiliation with ${institute.name}.`
+                : `${institute.name} isn't yet mapped to a canonical OpenAlex institution ID — many centers-within-universities (Harvard Glenn, MIT Glenn, Nathan Shock Centers, etc.) aren't modeled as distinct entities by OpenAlex. Affiliated researchers will populate once the ID is set.`
+            }
           />
 
           <RelatedList

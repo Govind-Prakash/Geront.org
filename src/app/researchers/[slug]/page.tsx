@@ -14,7 +14,7 @@ import { PublicationsTabs, type Work } from "./PublicationsTabs";
 import { CoResearchersList } from "./CoResearchersList";
 import {
   findInstituteForResearcher,
-  matchResearchersByAffiliation,
+  matchResearchersByInstitute,
   sortByPubs,
 } from "@/lib/matching";
 
@@ -130,7 +130,7 @@ export default async function Page({ params }: PageProps<"/researchers/[slug]">)
           })
         )
       : institute
-      ? sortByPubs(matchResearchersByAffiliation(institute, RESEARCHERS)).filter(
+      ? sortByPubs(matchResearchersByInstitute(institute, RESEARCHERS)).filter(
           (r) => r.slug !== researcher.slug
         )
       : [];
