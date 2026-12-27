@@ -126,8 +126,8 @@ export function findInstituteForLab(
   let best: Institute | null = null;
   let bestScore = 0;
   for (const inst of institutes) {
-    const score = tokenOverlap(lab.institute, inst.name);
-    if (score > bestScore && score >= AFFILIATION_MATCH_THRESHOLD) {
+    const score = strictTokenOverlap(lab.institute, inst.name);
+    if (score > bestScore && score >= 0.6) {
       best = inst;
       bestScore = score;
     }
