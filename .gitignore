@@ -56,3 +56,8 @@ scripts/enrichment.json
 # (GitHub 100MB per-file limit; still available locally for future resurrection)
 scripts/archive/
 
+# Discovery/debug scratchpads — large files, kept local only.
+scripts/stage1-filter-report.json
+scripts/stage2-discovered-researchers.json
+scripts/institute-openalex-candidates.json
+

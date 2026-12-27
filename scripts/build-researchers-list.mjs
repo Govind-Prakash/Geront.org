@@ -36,6 +36,7 @@ const KEEP = [
   "pubCount",
   "totalWorks",
   "citedBy",
+  "isAgingFocused",
 ];
 
 async function main() {

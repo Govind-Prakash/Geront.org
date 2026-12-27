@@ -24,6 +24,14 @@ export type ResearcherListItem = {
   pubCount?: number;
   totalWorks?: number;
   citedBy?: number;
+  // Stage 1 aging-focus filter result: true if the researcher meets at
+  // least one strong aging-field signal (published in one of our 12
+  // aging journals OR tagged in ≥2 of our 5 aging topics). False means
+  // their only aging footprint is in a single adjacent topic (most
+  // common: Autophagy or Senescence in a non-aging research context —
+  // cancer, neurodegeneration, infection).
+  // See scripts/stage1-aging-focus-filter.mjs.
+  isAgingFocused?: boolean;
 };
 
 export const RESEARCHERS_LIST = data as ResearcherListItem[];

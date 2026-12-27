@@ -84,6 +84,10 @@ export function ResearchersSearch() {
   const qFromUrl = searchParams.get("q") ?? "";
   const piOnly = searchParams.get("pi") === "1";
   const showDeceased = searchParams.get("status") === "all";
+  // Strict aging-focus filter is ON by default. User can opt-in to seeing
+  // aging-adjacent researchers (single-topic-only, no journal publications)
+  // by setting ?scope=all.
+  const includeAdjacent = searchParams.get("scope") === "all";
   const countryParam = searchParams.get("country") || "";
   const nicheParam = (searchParams.get("niches") || searchParams.get("niche") || "")
     .split(",")
@@ -132,8 +136,14 @@ export function ResearchersSearch() {
     let base = RESEARCHERS as Researcher[];
     if (!showDeceased) base = base.filter((r) => !r.deceased);
     if (piOnly) base = base.filter((r) => r.isPI);
+    if (!includeAdjacent) {
+      // Default: show only aging-focused (Stage 1 filter passed). Researchers
+      // without the flag set (hand-curated with no openAlexId, or edge cases)
+      // are kept conservatively — only explicit false drops.
+      base = base.filter((r) => r.isAgingFocused !== false);
+    }
     return base;
-  }, [piOnly, showDeceased]);
+  }, [piOnly, showDeceased, includeAdjacent]);
 
   // Facet counts computed off pool so they update as filters are applied
   const countryOptions: ComboboxOption[] = useMemo(() => {
@@ -201,6 +211,7 @@ export function ResearchersSearch() {
   const activeFilterCount =
     (piOnly ? 1 : 0) +
     (showDeceased ? 1 : 0) +
+    (includeAdjacent ? 1 : 0) +
     (countryParam ? 1 : 0) +
     nicheParam.length +
     modelParam.length;
@@ -261,6 +272,7 @@ export function ResearchersSearch() {
         <FiltersSidebar
           piOnly={piOnly}
           showDeceased={showDeceased}
+          includeAdjacent={includeAdjacent}
           country={countryParam}
           countryOptions={countryOptions}
           selectedNiches={nicheParam}
@@ -270,6 +282,7 @@ export function ResearchersSearch() {
           activeCount={activeFilterCount}
           onPiToggle={() => updateParams({ pi: piOnly ? null : "1", page: null })}
           onStatusChange={(v) => updateParams({ status: v === "alive" ? null : v, page: null })}
+          onScopeChange={(v) => updateParams({ scope: v === "all" ? "all" : null, page: null })}
           onCountryChange={(v) => updateParams({ country: v || null, page: null })}
           onNicheToggle={(v) => toggleListParam("niches", v)}
           onModelToggle={(v) => toggleListParam("model", v)}
@@ -364,6 +377,7 @@ function ViewToggle({ view, onChange }: { view: View; onChange: (v: View) => voi
 type SidebarProps = {
   piOnly: boolean;
   showDeceased: boolean;
+  includeAdjacent: boolean;
   country: string;
   countryOptions: ComboboxOption[];
   selectedNiches: string[];
@@ -373,6 +387,7 @@ type SidebarProps = {
   activeCount: number;
   onPiToggle: () => void;
   onStatusChange: (v: "alive" | "all") => void;
+  onScopeChange: (v: "focused" | "all") => void;
   onCountryChange: (v: string) => void;
   onNicheToggle: (v: string) => void;
   onModelToggle: (v: string) => void;
@@ -401,6 +416,35 @@ function FiltersSidebar(props: SidebarProps) {
           </button>
         )}
       </div>
+
+      <FacetGroup title="Scope">
+        <div className="inline-flex items-center rounded-md border border-zinc-200 dark:border-zinc-800 p-0.5 text-xs">
+          <button
+            type="button"
+            onClick={() => props.onScopeChange("focused")}
+            className={`px-2.5 py-1 rounded transition-colors ${
+              !props.includeAdjacent
+                ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-black"
+                : "text-zinc-600 dark:text-zinc-400"
+            }`}
+            title="Only researchers with strong aging-field signal: publishes in our 12 aging journals, or tagged in ≥2 of our 5 aging topics"
+          >
+            Aging-focused
+          </button>
+          <button
+            type="button"
+            onClick={() => props.onScopeChange("all")}
+            className={`px-2.5 py-1 rounded transition-colors ${
+              props.includeAdjacent
+                ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-black"
+                : "text-zinc-600 dark:text-zinc-400"
+            }`}
+            title="Include aging-adjacent researchers (single aging-topic footprint only — mostly cancer-autophagy, cancer-senescence, neuro-autophagy researchers)"
+          >
+            Include adjacent
+          </button>
+        </div>
+      </FacetGroup>
 
       <FacetGroup title="Role">
         <label className="flex items-center gap-2 py-1 cursor-pointer">

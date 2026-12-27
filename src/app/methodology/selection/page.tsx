@@ -51,11 +51,58 @@ export default function Page() {
                 A researcher&rsquo;s{" "}
                 <code className="font-mono text-[13px]">agingPaperCount</code> is the
                 number of unique papers across <em>both</em> crawls combined — papers
-                in the 13 dedicated aging journals plus aging-topic-tagged papers in
+                in the 12 dedicated aging journals plus aging-topic-tagged papers in
                 general journals (Nature, Cell, PNAS, Nature Communications, Cell
                 Reports, PLoS Genetics, etc.), deduped by OpenAlex work ID. Someone
                 whose aging work appears mostly in general journals is counted as
                 fairly as someone who publishes in Aging Cell.
+              </p>
+
+              <p className="mt-6">
+                <span className="font-medium">Aging-focus filter (Stage 1).</span>{" "}
+                A second pass classifies each researcher as{" "}
+                <em>aging-focused</em> or <em>aging-adjacent</em> via the{" "}
+                <code className="font-mono text-[13px]">isAgingFocused</code>{" "}
+                flag, computed by{" "}
+                <code className="font-mono text-[13px]">
+                  scripts/stage1-aging-focus-filter.mjs
+                </code>
+                . The rule:
+              </p>
+              <pre className="mt-3 overflow-x-auto rounded border border-zinc-200 bg-zinc-50 p-4 font-mono text-[12px] text-zinc-800 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200">
+{`isAgingFocused =
+  journalPaperCount >= 1     // in any of our 12 aging journals
+  OR topicCount >= 2          // tagged in >=2 of our 5 aging topics`}
+              </pre>
+              <p className="mt-3">
+                Researchers whose only aging footprint is a single topic
+                (most commonly Autophagy or Senescence) are marked
+                aging-adjacent. These are overwhelmingly cancer,
+                neurodegeneration, or infection researchers who incidentally
+                touch an aging-adjacent mechanism without actually focusing on
+                aging biology.
+              </p>
+              <p className="mt-3">
+                <code className="font-mono text-[13px]">/researchers</code>{" "}
+                defaults to showing only{" "}
+                <code className="font-mono text-[13px]">
+                  isAgingFocused: true
+                </code>
+                . A &ldquo;Scope&rdquo; toggle in the filter sidebar opts into
+                the full dataset when you want to see aging-adjacent
+                researchers (e.g., for a specific mechanism survey that
+                deliberately includes cancer-autophagy work).
+              </p>
+              <p className="mt-3">
+                Trade-off: this filter drops ~3,800 of 16,300 Featured
+                researchers (~24%). The two-signal rule deliberately accepts
+                some cancer/neuro noise to protect against false negatives:
+                requiring stricter signals (title keyword counts, three-topic
+                coverage) dropped canonical aging biologists like Noboru
+                Mizushima and Michael Hall, which is unacceptable. The known
+                trade-off is a small amount of noise from researchers tagged
+                in two aging-adjacent topics for non-aging reasons (e.g.,
+                cancer-autophagy + cancer-senescence).
               </p>
             </Section>
 

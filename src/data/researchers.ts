@@ -38,6 +38,10 @@ export type Researcher = {
   niches?: string[];
   agingPaperCount?: number;
   careerSpanYears?: number;
+  // Stage 1 aging-focus filter (see scripts/stage1-aging-focus-filter.mjs).
+  // True if researcher has ≥1 paper in one of our 12 aging journals OR
+  // is tagged in ≥2 of our 5 OpenAlex aging topics.
+  isAgingFocused?: boolean;
 };
 
 // Hand-curated entries from geront.org/biogerontologists, enriched with
