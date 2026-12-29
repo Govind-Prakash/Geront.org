@@ -61,3 +61,9 @@ scripts/stage1-filter-report.json
 scripts/stage2-discovered-researchers.json
 scripts/institute-openalex-candidates.json
 
+# Per-researcher abstract cache (16k JSON files) + LLM verdict cache.
+# Verdicts are applied directly into src/data/researchers-data.json; the
+# cache is only for resumability of the classifier pipeline. ~1 GB combined.
+scripts/researcher-abstracts/
+scripts/llm-classifications.json
+
