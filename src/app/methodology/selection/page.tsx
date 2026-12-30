@@ -59,28 +59,72 @@ export default function Page() {
               </p>
 
               <p className="mt-6">
-                <span className="font-medium">Aging-focus filter (Stage 1).</span>{" "}
+                <span className="font-medium">Aging-focus classification.</span>{" "}
                 A second pass classifies each researcher as{" "}
                 <em>aging-focused</em> or <em>aging-adjacent</em> via the{" "}
                 <code className="font-mono text-[13px]">isAgingFocused</code>{" "}
-                flag, computed by{" "}
-                <code className="font-mono text-[13px]">
-                  scripts/stage1-aging-focus-filter.mjs
-                </code>
-                . The rule:
+                flag. Two layers:
               </p>
-              <pre className="mt-3 overflow-x-auto rounded border border-zinc-200 bg-zinc-50 p-4 font-mono text-[12px] text-zinc-800 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200">
-{`isAgingFocused =
-  journalPaperCount >= 1     // in any of our 12 aging journals
-  OR topicCount >= 2          // tagged in >=2 of our 5 aging topics`}
-              </pre>
+              <ol className="mt-3 ml-5 list-decimal space-y-3">
+                <li>
+                  <span className="font-medium">LLM verdict (preferred).</span>{" "}
+                  For each researcher with abstracts available, Gemini 2.5
+                  Flash Lite or Claude Haiku 4.5 reads their top-cited and
+                  most-recent paper titles + abstract excerpts and classifies
+                  whether their research program addresses aging. Each verdict
+                  stores{" "}
+                  <code className="font-mono text-[13px]">agingFocusSource: &quot;llm&quot;</code>{" "}
+                  plus a short reason and confidence level for audit.
+                </li>
+                <li>
+                  <span className="font-medium">Rule-based fallback.</span>{" "}
+                  For researchers not yet LLM-classified (abstract fetch
+                  pending, hand-curated entries without openAlexId, or
+                  classifier credit-exhausted mid-run): fall back to{" "}
+                  <code className="font-mono text-[12px]">
+                    journalPaperCount &ge; 1 || topicCount &ge; 2
+                  </code>
+                  .
+                </li>
+              </ol>
+              <p className="mt-4">
+                <span className="font-medium">Current coverage:</span>{" "}
+                10,755 of 16,313 Featured researchers (66%) are LLM-verified,
+                96.4% at high confidence. The remaining 34% carry the
+                rule-based fallback, which is known to under-filter (it marks
+                some mechanism biologists as aging-focused when they study the
+                mechanism in non-aging contexts). As LLM budget allows, the
+                remainder will be reclassified.
+              </p>
+              <p className="mt-4">
+                The LLM prompt distinguishes three in-scope categories:
+              </p>
+              <ul className="mt-2 ml-5 list-disc space-y-1">
+                <li>
+                  Direct aging biologists (lifespan, healthspan, aging
+                  biomarkers, longevity interventions)
+                </li>
+                <li>
+                  Clinical / epidemiological aging research (BLSA, Framingham,
+                  UK Biobank aging cohorts)
+                </li>
+                <li>
+                  Mechanism researchers with demonstrated aging-phenotype
+                  link (e.g., autophagy KO mice showing premature aging)
+                </li>
+              </ul>
               <p className="mt-3">
-                Researchers whose only aging footprint is a single topic
-                (most commonly Autophagy or Senescence) are marked
-                aging-adjacent. These are overwhelmingly cancer,
-                neurodegeneration, or infection researchers who incidentally
-                touch an aging-adjacent mechanism without actually focusing on
-                aging biology.
+                And excludes: pure mechanism biochemists whose work never
+                addresses aging directly (e.g., ubiquitin-proteasome
+                biochemistry → aging-adjacent, not aging-focused), cancer
+                researchers studying senescence as tumor suppression,
+                development/cell-biology work in C. elegans that doesn&rsquo;t
+                address lifespan or aging. Examples of the distinction: Noboru
+                Mizushima (autophagy mechanism, no aging-phenotype work in his
+                papers) → aging-adjacent. Luigi Ferrucci (BLSA, clinical
+                geroscience) → aging-focused. Aaron Ciechanover (UPS
+                biochemistry) → aging-adjacent. Cynthia Kenyon (daf-2
+                longevity mutants) → aging-focused.
               </p>
               <p className="mt-3">
                 <code className="font-mono text-[13px]">/researchers</code>{" "}
@@ -92,17 +136,6 @@ export default function Page() {
                 the full dataset when you want to see aging-adjacent
                 researchers (e.g., for a specific mechanism survey that
                 deliberately includes cancer-autophagy work).
-              </p>
-              <p className="mt-3">
-                Trade-off: this filter drops ~3,800 of 16,300 Featured
-                researchers (~24%). The two-signal rule deliberately accepts
-                some cancer/neuro noise to protect against false negatives:
-                requiring stricter signals (title keyword counts, three-topic
-                coverage) dropped canonical aging biologists like Noboru
-                Mizushima and Michael Hall, which is unacceptable. The known
-                trade-off is a small amount of noise from researchers tagged
-                in two aging-adjacent topics for non-aging reasons (e.g.,
-                cancer-autophagy + cancer-senescence).
               </p>
             </Section>
 
