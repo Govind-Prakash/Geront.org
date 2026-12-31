@@ -12,7 +12,6 @@ import { normalizeSearch, tokenize, matchesTokens } from "@/lib/search-text";
 import timeScores from "@/data/researcher-time-scores.json";
 
 type SortKey = "5y" | "lifetime" | "2025" | "name" | "citations" | "aging";
-type View = "table" | "grouped";
 
 const PAGE_SIZE = 50;
 const DEFAULT_SORT: SortKey = "5y";
@@ -102,7 +101,6 @@ export function ResearchersSearch() {
     SORT_LABEL[searchParams.get("sort") as SortKey]
       ? (searchParams.get("sort") as SortKey)
       : DEFAULT_SORT;
-  const view = (searchParams.get("view") as View) || "table";
   const page = Math.max(1, parseInt(searchParams.get("page") || "1", 10));
 
   const [query, setQuery] = useState(qFromUrl);
@@ -258,10 +256,6 @@ export function ResearchersSearch() {
               updateParams({ sort: s === DEFAULT_SORT ? null : s, page: null })
             }
           />
-          <ViewToggle
-            view={view}
-            onChange={(v) => updateParams({ view: v === "table" ? null : v, page: null })}
-          />
           <span className="text-xs text-zinc-500 whitespace-nowrap tabular-nums">
             {sorted.length.toLocaleString("en-US")} / {pool.length.toLocaleString("en-US")}
           </span>
@@ -302,8 +296,6 @@ export function ResearchersSearch() {
               </button>
               .
             </div>
-          ) : view === "grouped" ? (
-            <GroupedResults rows={sorted} query={query} />
           ) : (
             <>
               <FlatTable
@@ -341,35 +333,6 @@ function SortControl({ sort, onChange }: { sort: SortKey; onChange: (s: SortKey)
         onChange={(v) => onChange(v as SortKey)}
         buttonClassName="min-w-[130px]"
       />
-    </div>
-  );
-}
-
-function ViewToggle({ view, onChange }: { view: View; onChange: (v: View) => void }) {
-  return (
-    <div className="inline-flex items-center rounded-md border border-zinc-200 dark:border-zinc-800 p-0.5 text-xs">
-      <button
-        type="button"
-        onClick={() => onChange("table")}
-        className={`px-3 py-1 rounded transition-colors ${
-          view === "table"
-            ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-black"
-            : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"
-        }`}
-      >
-        Table
-      </button>
-      <button
-        type="button"
-        onClick={() => onChange("grouped")}
-        className={`px-3 py-1 rounded transition-colors ${
-          view === "grouped"
-            ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-black"
-            : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"
-        }`}
-      >
-        Grouped
-      </button>
     </div>
   );
 }
@@ -633,57 +596,6 @@ function FlatTable({
   );
 }
 
-function GroupedResults({ rows, query }: { rows: Researcher[]; query: string }) {
-  const byCountry = useMemo(() => {
-    return rows.reduce<Record<string, Researcher[]>>((acc, r) => {
-      (acc[r.country] ??= []).push(r);
-      return acc;
-    }, {});
-  }, [rows]);
-  const countries = useMemo(
-    () => Object.keys(byCountry).sort((a, b) => byCountry[b].length - byCountry[a].length || a.localeCompare(b)),
-    [byCountry]
-  );
-
-  return (
-    <div className="space-y-10">
-      {countries.map((c) => (
-        <section key={c}>
-          <h2 className="text-xs font-medium uppercase tracking-[0.15em] text-zinc-500 mb-3 flex items-baseline justify-between">
-            <span>
-              <Highlight text={c} query={query} />
-            </span>
-            <span className="text-zinc-400">{byCountry[c].length}</span>
-          </h2>
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <tbody className="divide-y divide-zinc-200 dark:divide-zinc-800 border-y border-zinc-200 dark:border-zinc-800">
-                {byCountry[c].map((r) => (
-                  <tr key={r.slug} className="hover:bg-zinc-50 dark:hover:bg-zinc-900/60">
-                    <td className="py-3 pr-4 align-top font-medium w-1/3">
-                      <Link
-                        href={`/researchers/${r.slug}`}
-                        className="hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline underline-offset-2"
-                      >
-                        <Highlight text={r.name} query={query} />
-                      </Link>
-                    </td>
-                    <td className="py-3 pr-4 align-top text-zinc-600 dark:text-zinc-400 w-1/2">
-                      <Highlight text={r.focus} query={query} />
-                    </td>
-                    <td className="py-3 pr-0 align-top text-zinc-500 text-xs hidden sm:table-cell whitespace-nowrap">
-                      <Highlight text={r.model} query={query} />
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      ))}
-    </div>
-  );
-}
 
 function Pagination({
   page,
