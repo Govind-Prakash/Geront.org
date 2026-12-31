@@ -54,9 +54,21 @@ function build(
   secondaryFn: (r: Researcher) => number,
   includeDeceased: boolean
 ): RankedResearcher[] {
-  const scored: RankedResearcher[] = RESEARCHERS.filter((r) =>
-    includeDeceased ? r.deceased : !r.deceased
-  )
+  const scored: RankedResearcher[] = RESEARCHERS.filter((r) => {
+    if (includeDeceased ? !r.deceased : r.deceased) return false;
+    // Rank is a declarative leaderboard of the top aging-focused
+    // researchers. Aging-adjacent researchers (mechanism biologists
+    // whose work underlies aging-relevant Hallmarks but who don't
+    // study aging as their primary research program — Mizushima,
+    // Horvitz, Ciechanover, Beth Levine, etc.) do not belong in a
+    // leaderboard about aging research even though they remain
+    // discoverable via /researchers (Scope toggle) and direct URLs.
+    //
+    // Keep researchers whose flag was never set (61 hand-curated
+    // entries without openAlexId). Exclude only explicit `false`.
+    if (r.isAgingFocused === false) return false;
+    return true;
+  })
     .map((r) => ({
       ...r,
       score: scoreFn(r),
