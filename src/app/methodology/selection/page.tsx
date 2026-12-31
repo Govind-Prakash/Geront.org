@@ -89,12 +89,10 @@ export default function Page() {
               </ol>
               <p className="mt-4">
                 <span className="font-medium">Current coverage:</span>{" "}
-                10,755 of 16,313 Featured researchers (66%) are LLM-verified,
-                96.4% at high confidence. The remaining 34% carry the
-                rule-based fallback, which is known to under-filter (it marks
-                some mechanism biologists as aging-focused when they study the
-                mechanism in non-aging contexts). As LLM budget allows, the
-                remainder will be reclassified.
+                16,252 of 16,313 Featured researchers (99.6%) are LLM-verified,
+                97% at high confidence. The remaining 61 are hand-curated
+                entries without an OpenAlex ID (no abstracts to feed the
+                classifier); they retain the rule-based fallback.
               </p>
               <p className="mt-4">
                 The LLM prompt distinguishes three in-scope categories:
